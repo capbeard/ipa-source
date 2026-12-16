@@ -8,8 +8,8 @@
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
-      "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
+      "subtitle": "免费看短剧、视频和漫画的播放器",
+      "localizedDescription": "一个免费的播放器 App，可以看短剧、视频、漫画，也能看 Telegram 频道内容。App 本身不带片源，需要自己导入插件或配置后才能看。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
       "versions": [
         {
           "version": "1.0.34",
@@ -35,8 +35,8 @@
       "name": "红果果",
       "bundleIdentifier": "com.capbeard.ipasource.a54731037-hg-ios",
       "developerName": "a54731037",
-      "subtitle": "红果果 · iOS 26 液态玻璃短剧客户端",
-      "localizedDescription": "红果果 · iOS 26 液态玻璃短剧客户端\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109",
+      "subtitle": "看红果短剧的手机 App",
+      "localizedDescription": "用来在 iPhone 上看红果短剧的 App，界面用了 iOS 新的液态玻璃样式，比较好看。\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109",
       "versions": [
         {
           "version": "1.3.75",
@@ -57,8 +57,8 @@
       "name": "XMGO",
       "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
       "developerName": "juzinailao",
-      "subtitle": "XMGO iOS 第三方喜马拉雅免费听书 App，跳过广告，直接听书",
-      "localizedDescription": "XMGO iOS 第三方喜马拉雅免费听书 App，跳过广告，直接听书\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.0",
+      "subtitle": "免费听喜马拉雅的 App",
+      "localizedDescription": "第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.0",
       "versions": [
         {
           "version": "0.1.0",
@@ -79,8 +79,8 @@
       "name": "OpenUU",
       "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
       "developerName": "onekb",
-      "subtitle": "OpenUU（GitHub 开源项目，详情见项目主页）",
-      "localizedDescription": "OpenUU（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.12.1",
+      "subtitle": "开源小工具，详情看项目主页",
+      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.12.1",
       "versions": [
         {
           "version": "0.12.1",
@@ -101,8 +101,8 @@
       "name": "Relay",
       "bundleIdentifier": "com.capbeard.ipasource.gideonsenku-relay",
       "developerName": "gideonsenku",
-      "subtitle": "iOS App for BoxJS",
-      "localizedDescription": "iOS App for BoxJS\n\n项目主页：https://github.com/gideonsenku/Relay\n当前 Release：https://github.com/gideonsenku/Relay/releases/tag/v1.0.1",
+      "subtitle": "在手机上管理 BoxJS 的工具",
+      "localizedDescription": "配合 BoxJS 使用的 iOS 工具 App，方便在手机上查看和管理 BoxJS 的数据。\n\n项目主页：https://github.com/gideonsenku/Relay\n当前 Release：https://github.com/gideonsenku/Relay/releases/tag/v1.0.1",
       "versions": [
         {
           "version": "1.0.1",
@@ -123,8 +123,8 @@
       "name": "GestaltX",
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
-      "subtitle": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份",
-      "localizedDescription": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份\n\n项目主页：https://github.com/huami1314/GestaltX\n当前 Release：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
+      "subtitle": "改手机地区和机型标识的工具",
+      "localizedDescription": "可以修改 iPhone 的地区代码等系统标识信息，带设备预设和备份功能。属于系统级修改工具，不懂的话不要乱改，改之前先备份。\n\n项目主页：https://github.com/huami1314/GestaltX\n当前 Release：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
       "versions": [
         {
           "version": "1.1.1",
@@ -145,8 +145,8 @@
       "name": "sphere.",
       "bundleIdentifier": "com.capbeard.ipasource.gholts-sphere",
       "developerName": "gholts",
-      "subtitle": "Sphere：iOS 代理后端控制 App，简洁原生设计",
-      "localizedDescription": "Sphere：iOS 代理后端控制 App，简洁原生设计\n\n项目主页：https://github.com/gholts/sphere.\n当前 Release：https://github.com/gholts/sphere./releases/tag/v1.6.2",
+      "subtitle": "在手机上控制代理软件的 App",
+      "localizedDescription": "用来在 iPhone 上查看和控制你的代理后端（比如开关节点、看流量），界面简洁好看。\n\n项目主页：https://github.com/gholts/sphere.\n当前 Release：https://github.com/gholts/sphere./releases/tag/v1.6.2",
       "versions": [
         {
           "version": "1.6.2",
@@ -167,8 +167,8 @@
       "name": "Clash-Dash",
       "bundleIdentifier": "com.capbeard.ipasource.nowubh-clash-dash",
       "developerName": "nowubh",
-      "subtitle": "原生 SwiftUI 开发的 OpenClash/Nikki (MihomoTProxy) 管理工具",
-      "localizedDescription": "原生 SwiftUI 开发的 OpenClash/Nikki (MihomoTProxy) 管理工具\n\n项目主页：https://github.com/nowubh/Clash-Dash\n当前 Release：https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3",
+      "subtitle": "在手机上管理路由器代理的工具",
+      "localizedDescription": "用来在 iPhone 上管理家里路由器上的 OpenClash / Mihomo 代理，比如切换节点、看连接情况。\n\n项目主页：https://github.com/nowubh/Clash-Dash\n当前 Release：https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3",
       "versions": [
         {
           "version": "1.4.3",
@@ -189,8 +189,8 @@
       "name": "GitVault",
       "bundleIdentifier": "com.capbeard.ipasource.yfgqh-gitvault",
       "developerName": "yfgqh",
-      "subtitle": "GitVault - 面向中文开发者的 GitHub 精选（SwiftUI + SwiftData）",
-      "localizedDescription": "GitVault - 面向中文开发者的 GitHub 精选（SwiftUI + SwiftData）\n\n项目主页：https://github.com/yfgqh/gitvault\n当前 Release：https://github.com/yfgqh/gitvault/releases/tag/v3.7.1",
+      "subtitle": "在手机上逛 GitHub 精选项目",
+      "localizedDescription": "一个浏览 GitHub 精选开源项目的 App，内容对中文开发者比较友好。\n\n项目主页：https://github.com/yfgqh/gitvault\n当前 Release：https://github.com/yfgqh/gitvault/releases/tag/v3.7.1",
       "versions": [
         {
           "version": "3.7.1",
@@ -211,8 +211,8 @@
       "name": "Provenance",
       "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
       "developerName": "Provenance-Emu",
-      "subtitle": "iOS & tvOS 多模拟器前端，支持 Atari、Bandai、NEC、Nintendo、Sega、SNK、Sony…",
-      "localizedDescription": "iOS & tvOS 多模拟器前端，支持 Atari、Bandai、NEC、Nintendo、Sega、SNK、Sony 等主机系统\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha",
+      "subtitle": "在 iPhone 上玩老游戏机的模拟器",
+      "localizedDescription": "游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha",
       "versions": [
         {
           "version": "alpha",
@@ -233,8 +233,8 @@
       "name": "Spotube",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
-      "subtitle": "开源音乐流媒体 App，支持桌面与移动端",
-      "localizedDescription": "开源音乐流媒体 App，支持桌面与移动端\n\n项目主页：https://github.com/team-spotube/spotube\n当前 Release：https://github.com/team-spotube/spotube/releases/tag/v6.2.0",
+      "subtitle": "免费听音乐的 App",
+      "localizedDescription": "开源音乐播放器，可以听歌、看同步歌词，支持手机和电脑。\n\n项目主页：https://github.com/team-spotube/spotube\n当前 Release：https://github.com/team-spotube/spotube/releases/tag/v6.2.0",
       "versions": [
         {
           "version": "6.2.0",
@@ -259,8 +259,8 @@
       "name": "PiliPalaX",
       "bundleIdentifier": "com.capbeard.ipasource.orz12-pilipalax",
       "developerName": "orz12",
-      "subtitle": "PiliPalaX（GitHub 开源项目，详情见项目主页）",
-      "localizedDescription": "PiliPalaX（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/orz12/PiliPalaX\n当前 Release：https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187",
+      "subtitle": "开源视频 App，详情看项目主页",
+      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/orz12/PiliPalaX\n当前 Release：https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187",
       "versions": [
         {
           "version": "1.1.2-beta+187",
@@ -281,8 +281,8 @@
       "name": "eso",
       "bundleIdentifier": "com.capbeard.ipasource.mabdc-eso",
       "developerName": "mabDc",
-      "subtitle": "亦搜，亦看，亦闻：漫画与小说阅读、音频与视频播放一体 App（Flutter）",
-      "localizedDescription": "亦搜，亦看，亦闻：漫画与小说阅读、音频与视频播放一体 App（Flutter）\n\n项目主页：https://github.com/mabDc/eso\n当前 Release：https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203",
+      "subtitle": "看漫画、小说、视频听音频一体的 App",
+      "localizedDescription": "一个 App 里可以看漫画、读小说、听音频、看视频，内容来源需要自己添加规则。\n\n项目主页：https://github.com/mabDc/eso\n当前 Release：https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203",
       "versions": [
         {
           "version": "1.22.3",
@@ -303,8 +303,8 @@
       "name": "文析助手",
       "bundleIdentifier": "com.capbeard.ipasource.z7786-wenxi",
       "developerName": "z7786",
-      "subtitle": "文析助手：跨平台聚合网盘解析与管理软件，支持 17 家主流网盘解析，覆盖 Android、iOS、Windows、mac…",
-      "localizedDescription": "文析助手：跨平台聚合网盘解析与管理软件，支持 17 家主流网盘解析，覆盖 Android、iOS、Windows、macOS\n\n项目主页：https://github.com/z7786/wenxi\n当前 Release：https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260",
+      "subtitle": "解析网盘链接、不用开会员的工具",
+      "localizedDescription": "可以解析 17 家主流网盘的分享链接，方便直接下载或转存，支持手机和电脑。\n\n项目主页：https://github.com/z7786/wenxi\n当前 Release：https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260",
       "versions": [
         {
           "version": "2.6.0+260",
@@ -325,8 +325,8 @@
       "name": "Selene",
       "bundleIdentifier": "com.capbeard.ipasource.moontechlab-selene",
       "developerName": "MoonTechLab",
-      "subtitle": "以 MoonTV / Helios 为后端的客户端，支持 iOS、Android、macOS 和 Windows",
-      "localizedDescription": "以 MoonTV / Helios 为后端的客户端，支持 iOS、Android、macOS 和 Windows\n\n项目主页：https://github.com/MoonTechLab/Selene\n当前 Release：https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8",
+      "subtitle": "看影视的客户端 App",
+      "localizedDescription": "配合 MoonTV 后端使用的看影视 App，支持 iPhone、安卓、Mac 和 Windows。需要有可用的后端服务才能看。\n\n项目主页：https://github.com/MoonTechLab/Selene\n当前 Release：https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8",
       "versions": [
         {
           "version": "1.6.8",
@@ -347,8 +347,8 @@
       "name": "随身听书",
       "bundleIdentifier": "com.capbeard.ipasource.whykang-ssts-android",
       "developerName": "whykang",
-      "subtitle": "随身听书 Android 和 iOS 版——聚合听书工具，支持自定义源",
-      "localizedDescription": "随身听书 Android 和 iOS 版——聚合听书工具，支持自定义源\n\n项目主页：https://github.com/whykang/ssts--Android\n当前 Release：https://github.com/whykang/ssts--Android/releases/tag/v6.0",
+      "subtitle": "聚合听书 App，可自己加书源",
+      "localizedDescription": "把多个听书来源合在一起的听书 App，可以自己添加书源，安卓和 iOS 都能用。\n\n项目主页：https://github.com/whykang/ssts--Android\n当前 Release：https://github.com/whykang/ssts--Android/releases/tag/v6.0",
       "versions": [
         {
           "version": "6.0",
@@ -369,8 +369,8 @@
       "name": "azusa-player",
       "bundleIdentifier": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
       "developerName": "lovegaoshi",
-      "subtitle": "移动端的 B 站音乐播放器",
-      "localizedDescription": "移动端的 B 站音乐播放器\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-15",
+      "subtitle": "听 B 站音乐的播放器",
+      "localizedDescription": "用来听哔哩哔哩上音乐的播放器 App。\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-15",
       "versions": [
         {
           "version": "2026.12.15",
@@ -391,8 +391,8 @@
       "name": "HGhubX",
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
-      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2",
+      "subtitle": "纯壳视频客户端，自己加插件和站点",
+      "localizedDescription": "一个视频播放器外壳，本身不带任何视频源，需要自己接入插件或站点订阅后才能看，支持手机和电脑。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2",
       "versions": [
         {
           "version": "3.8.2",
@@ -415,8 +415,8 @@
       "name": "yidaRule",
       "bundleIdentifier": "com.capbeard.ipasource.xiaohucode-yidarule",
       "developerName": "xiaohucode",
-      "subtitle": "益达规则仓库",
-      "localizedDescription": "益达规则仓库\n\n项目主页：https://github.com/xiaohucode/yidaRule\n当前 Release：https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4",
+      "subtitle": "益达规则配套 App",
+      "localizedDescription": "益达规则仓库的配套 App，详情请点下面链接到项目主页查看。\n\n项目主页：https://github.com/xiaohucode/yidaRule\n当前 Release：https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4",
       "versions": [
         {
           "version": "1.4.4",
@@ -437,8 +437,8 @@
       "name": "Hentai-Park",
       "bundleIdentifier": "com.capbeard.ipasource.twobirdsfly-hentai-park",
       "developerName": "twobirdsfly",
-      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
-      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1",
+      "subtitle": "成人内容聚合客户端",
+      "localizedDescription": "聚合图集、视频、音声、小说和游戏资源的成人内容客户端，支持搜索、排行榜、离线下载和隐私保护。未成年人不要使用。\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1",
       "versions": [
         {
           "version": "0.17.1",
@@ -459,8 +459,8 @@
       "name": "dsh-Go",
       "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
       "developerName": "ccch1mneyyy",
-      "subtitle": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑",
-      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
+      "subtitle": "在手机上用 DeepSeek 编程助手",
+      "localizedDescription": "把 DeepSeek Harness 编程助手装进手机，可以在手机本机运行，也能遥控你的电脑干活。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
       "versions": [
         {
           "version": "2.0.0",
@@ -481,8 +481,8 @@
       "name": "OneApp",
       "bundleIdentifier": "com.capbeard.ipasource.oneapp2020-oneapp",
       "developerName": "oneApp2020",
-      "subtitle": "OneApp（GitHub 开源项目，详情见项目主页）",
-      "localizedDescription": "OneApp（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/oneApp2020/OneApp\n当前 Release：https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1",
+      "subtitle": "开源 App，详情看项目主页",
+      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/oneApp2020/OneApp\n当前 Release：https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1",
       "versions": [
         {
           "version": "2.6.3.1",
@@ -507,7 +507,7 @@
       "appID": "com.capbeard.ipasource.provenance-emu-provenance",
       "title": "Provenance alpha · 2026-12-16",
       "identifier": "Provenance-Emu-Provenance-release-alpha",
-      "caption": "iOS & tvOS 多模拟器前端，支持 Atari、Bandai、NEC、Nintendo、Sega、SNK、Sony…",
+      "caption": "在 iPhone 上玩老游戏机的模拟器",
       "date": "2026-12-16T04:19:00Z",
       "tintColor": "#FF9500",
       "imageURL": "https://opengraph.githubassets.com/1/Provenance-Emu/Provenance",
@@ -518,7 +518,7 @@
       "appID": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
       "title": "dsh-Go 2.0.0 · 2026-12-15",
       "identifier": "ccch1mneyyy-dsh-Go-release-v2.0.0",
-      "caption": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑",
+      "caption": "在手机上用 DeepSeek 编程助手",
       "date": "2026-12-15T20:36:00Z",
       "tintColor": "#AF52DE",
       "imageURL": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
@@ -529,221 +529,12 @@
       "appID": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
       "title": "azusa-player 2026.12.15 · 2026-12-15",
       "identifier": "lovegaoshi-azusa-player-mobile-release-master-build-2026-12-15",
-      "caption": "移动端的 B 站音乐播放器",
+      "caption": "听 B 站音乐的播放器",
       "date": "2026-12-15T17:55:00Z",
       "tintColor": "#F05060",
       "imageURL": "https://opengraph.githubassets.com/1/lovegaoshi/azusa-player-mobile",
       "notify": true,
       "url": "https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-15"
-    },
-    {
-      "appID": "com.local.STV",
-      "title": "i短剧 1.0.34 · 2026-12-15",
-      "identifier": "my-name-is-alan-iDuanJu-release-v1.0.34-release",
-      "caption": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
-      "date": "2026-12-15T12:42:00Z",
-      "tintColor": "#F05060",
-      "imageURL": "https://opengraph.githubassets.com/1/my-name-is-alan/iDuanJu",
-      "notify": true,
-      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release"
-    },
-    {
-      "appID": "com.capbeard.ipasource.onekb-openuu",
-      "title": "OpenUU 0.12.1 · 2026-12-15",
-      "identifier": "onekb-OpenUU-release-v0.12.1",
-      "caption": "OpenUU（GitHub 开源项目，详情见项目主页）",
-      "date": "2026-12-15T11:26:00Z",
-      "tintColor": "#007AFF",
-      "imageURL": "https://opengraph.githubassets.com/1/onekb/OpenUU",
-      "notify": true,
-      "url": "https://github.com/onekb/OpenUU/releases/tag/v0.12.1"
-    },
-    {
-      "appID": "com.capbeard.ipasource.a54731037-hg-ios",
-      "title": "红果果 1.3.75 · 2026-12-15",
-      "identifier": "a54731037-HG-ios-release-v1.3.75-109",
-      "caption": "红果果 · iOS 26 液态玻璃短剧客户端",
-      "date": "2026-12-15T09:06:00Z",
-      "tintColor": "#FF9500",
-      "imageURL": "https://opengraph.githubassets.com/1/a54731037/HG-ios",
-      "notify": true,
-      "url": "https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109"
-    },
-    {
-      "appID": "com.capbeard.ipasource.twobirdsfly-hentai-park",
-      "title": "Hentai-Park 0.17.1 · 2026-12-15",
-      "identifier": "twobirdsfly-Hentai-Park-release-v0.17.1",
-      "caption": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
-      "date": "2026-12-15T05:45:00Z",
-      "tintColor": "#007AFF",
-      "imageURL": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
-      "notify": true,
-      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1"
-    },
-    {
-      "appID": "com.hghubx.app",
-      "title": "HGhubX 3.8.2 · 2026-12-11",
-      "identifier": "zxsos-HGhubX-release-v3.8.2",
-      "caption": "按需接入第三方插件与站点订阅的纯壳视频客户端",
-      "date": "2026-12-11T17:11:25Z",
-      "tintColor": "#60CDFF",
-      "imageURL": "https://opengraph.githubassets.com/1/zxsos/HGhubX",
-      "notify": true,
-      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.8.2"
-    },
-    {
-      "appID": "com.capbeard.ipasource.whykang-ssts-android",
-      "title": "随身听书 6.0 · 2026-12-08",
-      "identifier": "whykang-ssts--Android-release-v6.0",
-      "caption": "随身听书 Android 和 iOS 版——聚合听书工具，支持自定义源",
-      "date": "2026-12-08T08:15:39Z",
-      "tintColor": "#FFCC00",
-      "imageURL": "https://opengraph.githubassets.com/1/whykang/ssts--Android",
-      "notify": true,
-      "url": "https://github.com/whykang/ssts--Android/releases/tag/v6.0"
-    },
-    {
-      "appID": "org.spotube.spotube.Spotube",
-      "title": "Spotube 6.2.0 · 2026-12-08",
-      "identifier": "team-spotube-spotube-release-v6.2.0",
-      "caption": "开源音乐流媒体 App，支持桌面与移动端",
-      "date": "2026-12-08T03:28:41Z",
-      "tintColor": "#4C7EEB",
-      "imageURL": "https://opengraph.githubassets.com/1/team-spotube/spotube",
-      "notify": true,
-      "url": "https://github.com/team-spotube/spotube/releases/tag/v6.2.0"
-    },
-    {
-      "appID": "com.capbeard.ipasource.juzinailao-xmgo",
-      "title": "XMGO 0.1.0 · 2026-12-08",
-      "identifier": "juzinailao-XMGO-release-v0.1.0",
-      "caption": "XMGO iOS 第三方喜马拉雅免费听书 App，跳过广告，直接听书",
-      "date": "2026-12-08T01:51:22Z",
-      "tintColor": "#34C759",
-      "imageURL": "https://opengraph.githubassets.com/1/juzinailao/XMGO",
-      "notify": true,
-      "url": "https://github.com/juzinailao/XMGO/releases/tag/v0.1.0"
-    },
-    {
-      "appID": "com.capbeard.ipasource.z7786-wenxi",
-      "title": "文析助手 2.6.0+260 · 2026-12-05",
-      "identifier": "z7786-wenxi-release-v2.6.0+260",
-      "caption": "文析助手：跨平台聚合网盘解析与管理软件，支持 17 家主流网盘解析，覆盖 Android、iOS、Windows、mac…",
-      "date": "2026-12-05T09:08:01Z",
-      "tintColor": "#FF2D55",
-      "imageURL": "https://opengraph.githubassets.com/1/z7786/wenxi",
-      "notify": true,
-      "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
-    },
-    {
-      "appID": "com.capbeard.ipasource.gideonsenku-relay",
-      "title": "Relay 1.0.1 · 2026-11-29",
-      "identifier": "gideonsenku-Relay-release-v1.0.1",
-      "caption": "iOS App for BoxJS",
-      "date": "2026-11-29T12:17:52Z",
-      "tintColor": "#AF52DE",
-      "imageURL": "https://opengraph.githubassets.com/1/gideonsenku/Relay",
-      "notify": true,
-      "url": "https://github.com/gideonsenku/Relay/releases/tag/v1.0.1"
-    },
-    {
-      "appID": "com.capbeard.ipasource.yfgqh-gitvault",
-      "title": "GitVault 3.7.1 · 2026-11-28",
-      "identifier": "yfgqh-gitvault-release-v3.7.1",
-      "caption": "GitVault - 面向中文开发者的 GitHub 精选（SwiftUI + SwiftData）",
-      "date": "2026-11-28T13:50:56Z",
-      "tintColor": "#F05060",
-      "imageURL": "https://opengraph.githubassets.com/1/yfgqh/gitvault",
-      "notify": true,
-      "url": "https://github.com/yfgqh/gitvault/releases/tag/v3.7.1"
-    },
-    {
-      "appID": "com.huami.gestultx",
-      "title": "GestaltX 1.1.1 · 2026-11-13",
-      "identifier": "huami1314-GestaltX-release-v1.1.1",
-      "caption": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份",
-      "date": "2026-11-13T16:46:05Z",
-      "tintColor": "#007AFF",
-      "imageURL": "https://opengraph.githubassets.com/1/huami1314/GestaltX",
-      "notify": true,
-      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
-    },
-    {
-      "appID": "com.capbeard.ipasource.gholts-sphere",
-      "title": "sphere. 1.6.2 · 2026-08-04",
-      "identifier": "gholts-sphere.-release-v1.6.2",
-      "caption": "Sphere：iOS 代理后端控制 App，简洁原生设计",
-      "date": "2026-08-04T15:56:48Z",
-      "tintColor": "#5AC8FA",
-      "imageURL": "https://opengraph.githubassets.com/1/gholts/sphere.",
-      "notify": true,
-      "url": "https://github.com/gholts/sphere./releases/tag/v1.6.2"
-    },
-    {
-      "appID": "com.capbeard.ipasource.xiaohucode-yidarule",
-      "title": "yidaRule 1.4.4 · 2026-06-12",
-      "identifier": "xiaohucode-yidaRule-release-1.4.4",
-      "caption": "益达规则仓库",
-      "date": "2026-06-12T17:30:21Z",
-      "tintColor": "#34C759",
-      "imageURL": "https://opengraph.githubassets.com/1/xiaohucode/yidaRule",
-      "notify": true,
-      "url": "https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4"
-    },
-    {
-      "appID": "com.capbeard.ipasource.moontechlab-selene",
-      "title": "Selene 1.6.8 · 2026-05-25",
-      "identifier": "MoonTechLab-Selene-release-v1.6.8",
-      "caption": "以 MoonTV / Helios 为后端的客户端，支持 iOS、Android、macOS 和 Windows",
-      "date": "2026-05-25T10:26:26Z",
-      "tintColor": "#5AC8FA",
-      "imageURL": "https://opengraph.githubassets.com/1/MoonTechLab/Selene",
-      "notify": true,
-      "url": "https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8"
-    },
-    {
-      "appID": "com.capbeard.ipasource.oneapp2020-oneapp",
-      "title": "OneApp 2.6.3.1 · 2026-03-11",
-      "identifier": "oneApp2020-OneApp-release-v2.6.3.1",
-      "caption": "OneApp（GitHub 开源项目，详情见项目主页）",
-      "date": "2026-03-11T08:27:00Z",
-      "tintColor": "#FF2D55",
-      "imageURL": "https://opengraph.githubassets.com/1/oneApp2020/OneApp",
-      "notify": true,
-      "url": "https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1"
-    },
-    {
-      "appID": "com.capbeard.ipasource.nowubh-clash-dash",
-      "title": "Clash-Dash 1.4.3 · 2025-12-23",
-      "identifier": "nowubh-Clash-Dash-release-v1.4.3",
-      "caption": "原生 SwiftUI 开发的 OpenClash/Nikki (MihomoTProxy) 管理工具",
-      "date": "2025-12-23T03:22:11Z",
-      "tintColor": "#FFCC00",
-      "imageURL": "https://opengraph.githubassets.com/1/nowubh/Clash-Dash",
-      "notify": true,
-      "url": "https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3"
-    },
-    {
-      "appID": "com.capbeard.ipasource.orz12-pilipalax",
-      "title": "PiliPalaX 1.1.2-beta+187 · 2025-02-24",
-      "identifier": "orz12-PiliPalaX-release-1.1.2-beta+187",
-      "caption": "PiliPalaX（GitHub 开源项目，详情见项目主页）",
-      "date": "2025-02-24T19:18:23Z",
-      "tintColor": "#007AFF",
-      "imageURL": "https://opengraph.githubassets.com/1/orz12/PiliPalaX",
-      "notify": true,
-      "url": "https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187"
-    },
-    {
-      "appID": "com.capbeard.ipasource.mabdc-eso",
-      "title": "eso 1.22.3 · 2022-03-04",
-      "identifier": "mabDc-eso-release-ESO-1.22.3-12203",
-      "caption": "亦搜，亦看，亦闻：漫画与小说阅读、音频与视频播放一体 App（Flutter）",
-      "date": "2022-03-04T11:39:33Z",
-      "tintColor": "#AF52DE",
-      "imageURL": "https://opengraph.githubassets.com/1/mabDc/eso",
-      "notify": true,
-      "url": "https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203"
     }
   ]
 }
