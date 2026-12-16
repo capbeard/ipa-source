@@ -9,14 +9,14 @@
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
       "subtitle": "免费看短剧、视频和漫画的播放器",
-      "localizedDescription": "一个免费的播放器 App，可以看短剧、视频、漫画，也能看 Telegram 频道内容。App 本身不带片源，需要自己导入插件或配置后才能看。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.36-release",
+      "localizedDescription": "一个免费的播放器 App，可以看短剧、视频、漫画，也能看 Telegram 频道内容。App 本身不带片源，需要自己导入插件或配置后才能看。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.36-release\n\n【最新版更新内容】\n### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退\n…",
       "versions": [
         {
           "version": "1.0.36",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.36-release/STV-1.0.36b37-unsigned.ipa",
           "size": 55789135,
-          "localizedDescription": "项目主页：https://github.com/my-name-is-alan/iDuanJu"
+          "localizedDescription": "### 更新内容\n\n- **全三端插件 Cloudflare 显式人机验证修复（iOS / Android 含 TV / Desktop）**：\n  - iOS：补齐插件请求遇到 Cloudflare 挑战后的显式验证协调与可视化验证弹窗，并在首页、详情、播放页及通用错误态接入「立即验证」入口；验证完成后同步更新 `User-Agent` 与 Cookie 自动重试，取消时返回结构化验证目标以便手动再试。\n  - Android（含 TV）：新增共享 Cloudflare 挑战识别逻辑，支持插件授权域名自动唤起系统 WebView 验证页（并为 Android TV 挂载独立验证浮层），修复重试计数重置与 15 秒冷却防重复弹窗，补齐错误态手动触发验证入口。\n  - Desktop（Rust）：在插件运行时 `http.fetch` 中补齐 Cloudflare 挑战页检测与 `E_CF_REQUIRED` 结构化错误透传，统一三端验证触发行为。\n- **修复 PC 与 Android 自动连播重复播放同一集的问题**：\n  - PC 端恢复 `mpv` `keep-open=yes` 确保 `stream.completed` 播完回调稳定触发，移除易导致曲目错位重复的播放列表原地增删与并发重复预缓冲，改用本地预缓冲缓存 + 确定性单集切换，同时保留自动连播时的连续虚拟弹幕舞台。\n  - Android 端移除 `PlayerSession` 中不稳定的 ExoPlayer 播放列表原地追加/移除逻辑，改为播完回调中结合 `EpisodeCache` 预加载缓存确定性切换至下一集，彻底修复“集数往下走但画面重复播上一集”的问题，并保持流畅无黑屏衔接与连续虚拟弹幕。\n- **修复 iOS 切集时进度条与屏幕「第 X 集」闪烁**：\n  - 移除 iOS 18+ 自动连播时多余的「第 X 集」居中提示及随带触发的 `flashChrome()` 控件显隐闪烁，限制被动提示不再自动拉起底栏控件，并移除进度条 `PlayerTimelineV3` 的 `.id(i)` 强制重建，改为按集数变化平滑重置拖动态，切集画面干净无闪动。\n- **修复 iOS 键盘弹出误判小屏导致整页缩小的问题**：\n  - 在 `RootTabView` 引入忽略键盘安全区的稳定视口高度测量，当软件键盘弹出导致可用高度跌破 `740pt` 但屏幕宽度未变时锁定原有高度，不再误触紧凑小屏模式引起标题、卡片与间距整页缩小；横竖屏旋转、分屏及台前调度等宽度变化仍即时适配。\n\n---\n- **iOS**：包内版本 1.0.36 build 37（IPA 未签名，最低 iOS 16，请自签或巨魔安装）。\n- **Android**：包内版本 1.0.36-android（versionCode 136）。使用统一分发证书签名，可直接覆盖同签名旧版。\n- **macOS (Apple Silicon)**：下载文件名含 `arm64` 的 `.dmg`，将「i短剧」拖入「应用程序」；首次启动如提示已损坏，在终端运行一次 `xattr -cr /Applications/i短剧.app`。\n- **macOS (Intel)**：下载文件名含 `x86_64` 的 `.dmg`，安装方式同上。请根据芯片选择对应安装包，两者不可混用。\n- **Windows (x64 安装版，推荐)**：下载 `*-windows-x64-setup.exe` 双击安装，支持应用内自动更新与历史版本一键回退。- **Windows (x64 便携版)**：下载 `.zip` 解压后直接双击 `iduanju_desktop.exe` 运行（绿色便携包，内置 Rust 核心 `idj_core.dll` 与 `libmpv`）。\n\n请选择 Assets 中的对应平台安装包（IPA / APK / DMG / EXE / ZIP），不要下载 Source code。SHA-256 见附件。\n构建源码：a4f1ff38c399e797d0c2fbda51858aa1fbfc7455\n自动构建：https://github.com/my-name-is-alan/iDuanJu/actions/runs/49782198045"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
@@ -36,14 +36,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.a54731037-hg-ios",
       "developerName": "a54731037",
       "subtitle": "看红果短剧的手机 App",
-      "localizedDescription": "用来在 iPhone 上看红果短剧的 App，界面用了 iOS 新的液态玻璃样式，比较好看。\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109",
+      "localizedDescription": "用来在 iPhone 上看红果短剧的 App，界面用了 iOS 新的液态玻璃样式，比较好看。\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109\n\n【最新版更新内容】\n## 本次更新\n\n- 修复部分剧集直接打开后停在暂停状态、点播放也没有反应的问题\n- 修复播放出错时自动重新获取播放地址后不会接着播的问题\n- 让自动恢复在反复失败时及时给出可重试的提示，不再一直卡着\n- 提升加密片源加载的稳定性",
       "versions": [
         {
           "version": "1.3.75",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/a54731037/HG-ios/releases/download/v1.3.75-109/Hongguo-1.3.75-109-unsigned.ipa",
           "size": 10187955,
-          "localizedDescription": "项目主页：https://github.com/a54731037/HG-ios"
+          "localizedDescription": "## 本次更新\n\n- 修复部分剧集直接打开后停在暂停状态、点播放也没有反应的问题\n- 修复播放出错时自动重新获取播放地址后不会接着播的问题\n- 让自动恢复在反复失败时及时给出可重试的提示，不再一直卡着\n- 提升加密片源加载的稳定性"
         }
       ],
       "iconURL": "https://github.com/a54731037.png?size=256",
@@ -60,14 +60,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
       "developerName": "juzinailao",
       "subtitle": "免费听喜马拉雅的 App",
-      "localizedDescription": "第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.0",
+      "localizedDescription": "第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.0\n\n【最新版更新内容】\n# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
       "versions": [
         {
           "version": "0.1.0",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
           "size": 27988910,
-          "localizedDescription": "项目主页：https://github.com/juzinailao/XMGO"
+          "localizedDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
@@ -83,14 +83,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
       "developerName": "onekb",
       "subtitle": "开源小工具，详情看项目主页",
-      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.12.3",
+      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.12.3\n\n【最新版更新内容】\n### English\n\n**Upgrading from v0.12.1?** Update the **host** for multi-pass post-motion text refinement, ultra-long GOP (no periodic keyframe pulses), deterministic clipboard paste barriers, and Linux KDE Wayland startup fixes. Update the **controller** for Windows D3D11VA hardware decode, pre-connection clipboard catch-up on Paste, mobile pinch-zoom cursor alignment, and HarmonyOS NEXT system Tailscale. Update **both ends** for QUIC BBR congestion control and cross-subnet private IP direct probing. WebGL2 upscaling and sharpening are live [online](https://openuu.1kb.ren/web/) and in `OpenUU-v0.12.3-Web-Client.zip`.\n\n#### 1. Multi-pass post-motion text refinement, ultra-long GOP & QUIC BBR\n\n- **6-pass post-motion residual text refinement (macOS, Windows, and Linux Hosts).** After fast scrolling, window dragging, or app switching stops (`160–250 ms`), Hosts re-encode the final static frame across up to **6 progressive P-frame residual passes** at the active frame cadence. Refinement terminates early as soon as an encoded pass drops below `512 B` and then drops to **`0 fps` complete silence** (also removing the Windows Host's previous unconditional `250 ms` idle re-encode loop on static desktops), restoring crisp UI text after motion without wasting idle bandwidth or CPU.\n- **Ultra-long GOP without periodic IDR pulses.** Replaced periodic forced keyframe timers (`60 s` on macOS VideoToolbox and Windows Media Foundation; `2 s` on Linux GStreamer `x264enc` / `vah264enc` / `nvh264\n…",
       "versions": [
         {
           "version": "0.12.3",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.3/OpenUU-v0.12.3-iOS-unsigned.ipa",
           "size": 13090463,
-          "localizedDescription": "项目主页：https://github.com/onekb/OpenUU"
+          "localizedDescription": "### English\n\n**Upgrading from v0.12.1?** Update the **host** for multi-pass post-motion text refinement, ultra-long GOP (no periodic keyframe pulses), deterministic clipboard paste barriers, and Linux KDE Wayland startup fixes. Update the **controller** for Windows D3D11VA hardware decode, pre-connection clipboard catch-up on Paste, mobile pinch-zoom cursor alignment, and HarmonyOS NEXT system Tailscale. Update **both ends** for QUIC BBR congestion control and cross-subnet private IP direct probing. WebGL2 upscaling and sharpening are live [online](https://openuu.1kb.ren/web/) and in `OpenUU-v0.12.3-Web-Client.zip`.\n\n#### 1. Multi-pass post-motion text refinement, ultra-long GOP & QUIC BBR\n\n- **6-pass post-motion residual text refinement (macOS, Windows, and Linux Hosts).** After fast scrolling, window dragging, or app switching stops (`160–250 ms`), Hosts re-encode the final static frame across up to **6 progressive P-frame residual passes** at the active frame cadence. Refinement terminates early as soon as an encoded pass drops below `512 B` and then drops to **`0 fps` complete silence** (also removing the Windows Host's previous unconditional `250 ms` idle re-encode loop on static desktops), restoring crisp UI text after motion without wasting idle bandwidth or CPU.\n- **Ultra-long GOP without periodic IDR pulses.** Replaced periodic forced keyframe timers (`60 s` on macOS VideoToolbox and Windows Media Foundation; `2 s` on Linux GStreamer `x264enc` / `vah264enc` / `nvh264enc`) with ultra-long GOP intervals (`86,400 s` / `2,147,483,647` frames) and `AllowFrameReordering = false` low-latency P-frames. Full IDR keyframes are now emitted strictly on stream start, resolution/codec changes, or explicit `request_keyframe` decoder recovery—eliminating periodic bitrate spikes and text sharpness pulsing.\n- **QUIC BBR congestion control.** Switched `openuu-core` LAN, Tailscale, and direct WAN QUIC transport profiles from Cubic to **BBR**, preventing sporadic Wi-Fi channel-scan jitter or cross-ISP packet loss from multiplicatively halving the congestion window during high-resolution streaming.\n\n#### 2. Web Client WebGL2 anti-ringing upscaling & luma-only CAS sharpening\n\n- **Zero-bandwidth GPU post-processing (`enhance.js`).** Added a client-side WebGL2 rendering pipeline across the main workbench, Document Picture-in-Picture (PiP), and pop-out OS windows combining **`4×4` Catmull-Rom bicubic upscaling** (clamped strictly to the local `2×2` texel min/max neighborhood to eliminate text halo/ringing) with **`BT.709` luma-only Contrast-Adaptive Sharpening (CAS)** so `YUV 4:2:0` chroma subsampling edges do not color-fringe.\n- **Live Sharpen controls & logical stage sizing.** Added a **Sharpen (`Off` / `Standard` / `Strong`)** selector in the workbench toolbar and pop-out window header (`Standard` enabled by default whenever display pixels exceed stream pixels or `devicePixelRatio > 1`, with automatic zero-overhead 2D canvas fallback if WebGL2 is unavailable o\n…（更新内容较长，完整版见 Release 页面）"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -106,14 +106,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.gideonsenku-relay",
       "developerName": "gideonsenku",
       "subtitle": "在手机上管理 BoxJS 的工具",
-      "localizedDescription": "配合 BoxJS 使用的 iOS 工具 App，方便在手机上查看和管理 BoxJS 的数据。\n\n项目主页：https://github.com/gideonsenku/Relay\n当前 Release：https://github.com/gideonsenku/Relay/releases/tag/v1.0.1",
+      "localizedDescription": "配合 BoxJS 使用的 iOS 工具 App，方便在手机上查看和管理 BoxJS 的数据。\n\n项目主页：https://github.com/gideonsenku/Relay\n当前 Release：https://github.com/gideonsenku/Relay/releases/tag/v1.0.1\n\n【最新版更新内容】\n## 新功能\n\n- **AI 助手**：新增「AI」标签页，接入你自己的模型服务（OpenAI 兼容接口 / Anthropic），用自然语言查询和修改 BoxJS 数据、调整设置、运行和编写脚本\n- AI 助手可以发送图片、PDF 和文本文件，也能把数据、备份或脚本导出成文件，直接预览、分享或存到「文件」\n- 写入数据、运行脚本等操作会先请你确认，可选允许一次、总是允许或拒绝；AI 设置 ›「工具权限」里可以按操作单独设置\n- **iCloud 同步**：备份自动存到 iCloud，换设备或重装代理工具后可一键恢复；AI 助手配置、工具权限和头像在设备间同步，API Key 可通过 iCloud 钥匙串同步\n- 新设备首次连接时自动填入你在其他设备上使用的 BoxJS 地址\n- 支持 BoxJS 壁纸和主题色，浅色 / 深色外观分别适配\n- 订阅可以直接粘贴 JSON 内容或导入 JSON 文件来添加\n- 「我的」页面新增反馈入口，可附带运行日志发送邮件\n\n## 改进\n\n- 导航栏改用系统样式，iOS 26 上滚动时顶部柔和淡出\n- 应用详情页重新设计，设置项按卡片分组；底部「保存」「运行」按钮加上文字\n- 全新的底部标签栏，进入详情页时随页面一起滑走\n- 滚动页面时自动收起键盘\n\n## 修复\n\n- 修复订阅或数据中个别字段格式不规范时，整个应用列表、订阅或收藏无法显示的问题\n- 修复调整主题色时颜色乱跳的问题\n\n## 安装\n\n`Relay-1.0.1.ipa` 未签名，需要用 AltStore、Sideloadly、TrollStore 等工具签名后安装，要求 iOS 15 及以上。\n\n自签安装的版本无法使用 iCloud 同步（iCloud 容器只属于官方签名），其他功能不受影响。",
       "versions": [
         {
           "version": "1.0.1",
           "date": "2026-11-29",
           "downloadURL": "https://github.com/gideonsenku/Relay/releases/download/v1.0.1/Relay-1.0.1.ipa",
           "size": 4079832,
-          "localizedDescription": "项目主页：https://github.com/gideonsenku/Relay"
+          "localizedDescription": "## 新功能\n\n- **AI 助手**：新增「AI」标签页，接入你自己的模型服务（OpenAI 兼容接口 / Anthropic），用自然语言查询和修改 BoxJS 数据、调整设置、运行和编写脚本\n- AI 助手可以发送图片、PDF 和文本文件，也能把数据、备份或脚本导出成文件，直接预览、分享或存到「文件」\n- 写入数据、运行脚本等操作会先请你确认，可选允许一次、总是允许或拒绝；AI 设置 ›「工具权限」里可以按操作单独设置\n- **iCloud 同步**：备份自动存到 iCloud，换设备或重装代理工具后可一键恢复；AI 助手配置、工具权限和头像在设备间同步，API Key 可通过 iCloud 钥匙串同步\n- 新设备首次连接时自动填入你在其他设备上使用的 BoxJS 地址\n- 支持 BoxJS 壁纸和主题色，浅色 / 深色外观分别适配\n- 订阅可以直接粘贴 JSON 内容或导入 JSON 文件来添加\n- 「我的」页面新增反馈入口，可附带运行日志发送邮件\n\n## 改进\n\n- 导航栏改用系统样式，iOS 26 上滚动时顶部柔和淡出\n- 应用详情页重新设计，设置项按卡片分组；底部「保存」「运行」按钮加上文字\n- 全新的底部标签栏，进入详情页时随页面一起滑走\n- 滚动页面时自动收起键盘\n\n## 修复\n\n- 修复订阅或数据中个别字段格式不规范时，整个应用列表、订阅或收藏无法显示的问题\n- 修复调整主题色时颜色乱跳的问题\n\n## 安装\n\n`Relay-1.0.1.ipa` 未签名，需要用 AltStore、Sideloadly、TrollStore 等工具签名后安装，要求 iOS 15 及以上。\n\n自签安装的版本无法使用 iCloud 同步（iCloud 容器只属于官方签名），其他功能不受影响。"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/gideonsenku/Relay/main/icon.png",
@@ -128,14 +128,14 @@
       "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
       "subtitle": "改手机地区和机型标识的工具",
-      "localizedDescription": "可以修改 iPhone 的地区代码等系统标识信息，带设备预设和备份功能。属于系统级修改工具，不懂的话不要乱改，改之前先备份。\n\n项目主页：https://github.com/huami1314/GestaltX\n当前 Release：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
+      "localizedDescription": "可以修改 iPhone 的地区代码等系统标识信息，带设备预设和备份功能。属于系统级修改工具，不懂的话不要乱改，改之前先备份。\n\n项目主页：https://github.com/huami1314/GestaltX\n当前 Release：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1\n\n【最新版更新内容】\nEnglish | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.",
       "versions": [
         {
           "version": "1.1.1",
           "date": "2026-11-13",
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
           "size": 6774794,
-          "localizedDescription": "项目主页：https://github.com/huami1314/GestaltX"
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect."
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
@@ -150,14 +150,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.gholts-sphere",
       "developerName": "gholts",
       "subtitle": "在手机上控制代理软件的 App",
-      "localizedDescription": "用来在 iPhone 上查看和控制你的代理后端（比如开关节点、看流量），界面简洁好看。\n\n项目主页：https://github.com/gholts/sphere.\n当前 Release：https://github.com/gholts/sphere./releases/tag/v1.6.2",
+      "localizedDescription": "用来在 iPhone 上查看和控制你的代理后端（比如开关节点、看流量），界面简洁好看。\n\n项目主页：https://github.com/gholts/sphere.\n当前 Release：https://github.com/gholts/sphere./releases/tag/v1.6.2\n\n【最新版更新内容】\n**Full Changelog**: https://github.com/gholts/sphere./compare/v1.6.1...v1.6.2",
       "versions": [
         {
           "version": "1.6.2",
           "date": "2026-08-04",
           "downloadURL": "https://github.com/gholts/sphere./releases/download/v1.6.2/sphere-v1.6.2.ipa",
           "size": 3603023,
-          "localizedDescription": "项目主页：https://github.com/gholts/sphere."
+          "localizedDescription": "**Full Changelog**: https://github.com/gholts/sphere./compare/v1.6.1...v1.6.2"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/gholts/sphere./main/Sphere/Assets.xcassets/AppIcon.appiconset/AppIcon-iOS-Default-1024x1024@1x.png",
@@ -172,14 +172,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.nowubh-clash-dash",
       "developerName": "nowubh",
       "subtitle": "在手机上管理路由器代理的工具",
-      "localizedDescription": "用来在 iPhone 上管理家里路由器上的 OpenClash / Mihomo 代理，比如切换节点、看连接情况。\n\n项目主页：https://github.com/nowubh/Clash-Dash\n当前 Release：https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3",
+      "localizedDescription": "用来在 iPhone 上管理家里路由器上的 OpenClash / Mihomo 代理，比如切换节点、看连接情况。\n\n项目主页：https://github.com/nowubh/Clash-Dash\n当前 Release：https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3\n\n【最新版更新内容】\n本地编译上传。",
       "versions": [
         {
           "version": "1.4.3",
           "date": "2025-12-23",
           "downloadURL": "https://github.com/nowubh/Clash-Dash/releases/download/v1.4.3/Clash.Dash.ipa",
           "size": 4734393,
-          "localizedDescription": "项目主页：https://github.com/nowubh/Clash-Dash"
+          "localizedDescription": "本地编译上传。"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/nowubh/Clash-Dash/main/Clash%20Dash/Assets.xcassets/AppIcon.appiconset/1024.png",
@@ -194,14 +194,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.yfgqh-gitvault",
       "developerName": "yfgqh",
       "subtitle": "在手机上逛 GitHub 精选项目",
-      "localizedDescription": "一个浏览 GitHub 精选开源项目的 App，内容对中文开发者比较友好。\n\n项目主页：https://github.com/yfgqh/gitvault\n当前 Release：https://github.com/yfgqh/gitvault/releases/tag/v3.7.1",
+      "localizedDescription": "一个浏览 GitHub 精选开源项目的 App，内容对中文开发者比较友好。\n\n项目主页：https://github.com/yfgqh/gitvault\n当前 Release：https://github.com/yfgqh/gitvault/releases/tag/v3.7.1\n\n【最新版更新内容】\n## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在",
       "versions": [
         {
           "version": "3.7.1",
           "date": "2026-11-28",
           "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
           "size": 2677959,
-          "localizedDescription": "项目主页：https://github.com/yfgqh/gitvault"
+          "localizedDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/yfgqh/gitvault/main/GitVault/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
@@ -218,14 +218,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
       "developerName": "Provenance-Emu",
       "subtitle": "在 iPhone 上玩老游戏机的模拟器",
-      "localizedDescription": "游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha",
+      "localizedDescription": "游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `e001dff`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`e001dff`](https://github.com/Provenance-Emu/Provenance/commit/e001dff14368588f3e20fa1ac6245db5671f56a9) |\n| **Built** | 2026-12-16 09:34 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/49758820729) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\ne001dff14 Update the Plus prices in the README (#4041)\n```\n\n### Merged PRs\n- #4041: Update the Plus prices in the README\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly qu\n…",
       "versions": [
         {
           "version": "alpha",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
           "size": 1210118703,
-          "localizedDescription": "项目主页：https://github.com/Provenance-Emu/Provenance"
+          "localizedDescription": "## Alpha Build `e001dff`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`e001dff`](https://github.com/Provenance-Emu/Provenance/commit/e001dff14368588f3e20fa1ac6245db5671f56a9) |\n| **Built** | 2026-12-16 09:34 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/49758820729) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\ne001dff14 Update the Plus prices in the README (#4041)\n```\n\n### Merged PRs\n- #4041: Update the Plus prices in the README\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 110 |\n| **Support frameworks** | 99 (113.4 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 776.5 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5\n…（更新内容较长，完整版见 Release 页面）"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
@@ -242,14 +242,14 @@
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
       "subtitle": "免费听音乐的 App",
-      "localizedDescription": "开源音乐播放器，可以听歌、看同步歌词，支持手机和电脑。\n\n项目主页：https://github.com/team-spotube/spotube\n当前 Release：https://github.com/team-spotube/spotube/releases/tag/v6.2.0",
+      "localizedDescription": "开源音乐播放器，可以听歌、看同步歌词，支持手机和电脑。\n\n项目主页：https://github.com/team-spotube/spotube\n当前 Release：https://github.com/team-spotube/spotube/releases/tag/v6.2.0\n\n【最新版更新内容】\n# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 **Plugins**: a guided first-run tutorial, plus a WebSocket API for plugin developers\r\n\r\n### Features\r\n\r\n- Context menus, queue actions, alternative track search, scroll/sheet/download fixes\r\n- **playlist**: Single & bulk playlist import/export (M3U8, JSPF, CSV) ([#3288](https://github.com/team-spotube/spotube/issues/3288))\r\n- **player**: 10-band equalizer on all platforms ([#3289](https://github.com/team-spotube/spotube/issues/3289))\r\n- **player**: Crossfade between tracks on all platforms ([#3291](https://github.com/team-spotube/spotube/issues/3291))\r\n- **player**: Smart transitions, loudness normalization and audio output switching ([#3295](https://github.com/team-spotube/spotube/issues/3295))\r\n- **github**: Add support for fetching custom social preview images from GitHub repositories\r\n- **audio**: Add support for accessing current audio route in iOS\r\n- **welcome**: Add Appearance tab \n…",
       "versions": [
         {
           "version": "6.2.0",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
           "size": 47659467,
-          "localizedDescription": "项目主页：https://github.com/team-spotube/spotube"
+          "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 **Plugins**: a guided first-run tutorial, plus a WebSocket API for plugin developers\r\n\r\n### Features\r\n\r\n- Context menus, queue actions, alternative track search, scroll/sheet/download fixes\r\n- **playlist**: Single & bulk playlist import/export (M3U8, JSPF, CSV) ([#3288](https://github.com/team-spotube/spotube/issues/3288))\r\n- **player**: 10-band equalizer on all platforms ([#3289](https://github.com/team-spotube/spotube/issues/3289))\r\n- **player**: Crossfade between tracks on all platforms ([#3291](https://github.com/team-spotube/spotube/issues/3291))\r\n- **player**: Smart transitions, loudness normalization and audio output switching ([#3295](https://github.com/team-spotube/spotube/issues/3295))\r\n- **github**: Add support for fetching custom social preview images from GitHub repositories\r\n- **audio**: Add support for accessing current audio route in iOS\r\n- **welcome**: Add Appearance tab to onboarding\r\n- **plugin**: Add first-run guided plugin tutorial and unify install dialog\r\n- **plugin**: Add WebSocketAPI and Spotr WebSocket client ([#3300](https://github.com/team-spotube/spotube/issues/3300))\r\n- **normalization**: Enhance loudness normalization with smooth gain ramping and improved fallback logic\r\n- **flatpak**: Update release asset fetching to use GitHub API with new tag pattern\r\n\r\n### Bug Fixes\r\n\r\n- Resolve pending v6 Compose Multiplatform bugs\r\n- Resolve Jam button visibility and WebView JS bridge bugs\r\n- **local-tracks**: Fix search filtering inside folders and at root\r\n- **player**: Use Iconsax icons and open audio output menu above player bar\r\n\r\n**Release Notes**: https://spotube.org/blog/release-note-v6.2.0\r\n**Full Changelog**: https://github.com/team-spotube/spotube/compare/v6.1.0...v6.2.0"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
@@ -268,14 +268,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.orz12-pilipalax",
       "developerName": "orz12",
       "subtitle": "开源视频 App，详情看项目主页",
-      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/orz12/PiliPalaX\n当前 Release：https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187",
+      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/orz12/PiliPalaX\n当前 Release：https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187\n\n【最新版更新内容】\n## 1.1.2-beta+187\r\n- 修复关注操作权限不足、个人主页读取用户信息失败",
       "versions": [
         {
           "version": "1.1.2-beta+187",
           "date": "2025-02-24",
           "downloadURL": "https://github.com/orz12/PiliPalaX/releases/download/1.1.2-beta%2B187/Pili-1.1.2-beta.ipa",
           "size": 19877549,
-          "localizedDescription": "项目主页：https://github.com/orz12/PiliPalaX"
+          "localizedDescription": "## 1.1.2-beta+187\r\n- 修复关注操作权限不足、个人主页读取用户信息失败"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/orz12/PiliPalaX/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
@@ -292,14 +292,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.mabdc-eso",
       "developerName": "mabDc",
       "subtitle": "看漫画、小说、视频听音频一体的 App",
-      "localizedDescription": "一个 App 里可以看漫画、读小说、听音频、看视频，内容来源需要自己添加规则。\n\n项目主页：https://github.com/mabDc/eso\n当前 Release：https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203",
+      "localizedDescription": "一个 App 里可以看漫画、读小说、听音频、看视频，内容来源需要自己添加规则。\n\n项目主页：https://github.com/mabDc/eso\n当前 Release：https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203\n\n【最新版更新内容】\n### 增加 macOS 包\r\n\r\n### 增加ipa包\r\n- 使用Sideloadly自签名或者越狱使用\r\n\r\n### 2022.3.4\r\n- 桌面端音频播放器暂时使用视频播放器\r\n- 导入导出全部用编码\r\n- xpath支持/html()来获取html文本\r\n- 修复window对象\r\n- 修复某些开关不刷新问题\r\n\r\n### 2022.2.24\r\n- add xpath 结尾用node()时返回html字符串\r\n- fix 安装包解析失败 适配安卓12\r\n\r\n### 2022.2.24\r\n- window端播放并入统一的缓存器\r\n- fix 图片正文加载\r\n- fix windows端播放切换地址\r\n\r\n### 2022.2.23\r\n- 多项更新\r\n- add 图片类型也使用统一的缓存器\r\n- add 图片`@headers`统一解析和管理\r\n- add @webview: js部分将会重复执行 当返回`null`或者`空字符串`时将重复执行\r\n- fix @webview: 实装baseUrl@@和result@@\r\n- fix `searchItem`中`id`重复问题 使用新的生成方法 解决cache重复问题\r\n- fix 等待图默认宽高改到400\r\n- fix 保存图片\r\n- fix 调试时可以使用print(...args)打印结果，如`print(\"test js result\")` `print(\"/1.html\", true)`\r\n- remove 图片类正文中去掉position列表\r\n- 版本号修改至`1.22.3+12203`\r\n \r\n### 2022.2.19\r\n- 额外编译关闭avx2的版本 尝试兼容老旧cpu （文件名带noavx2）\r\n\r\n### 2022.2.19\r\n- 增加webview规则\r\n- `@web:[(baseUrl|result)@@]script0[\\n\\s*@@\\s*\\nscript1]`\r\n- `@webview:[(baseUrl|result)@@]script0[\\n\\s*@@\\s*\\nscript1]`\r\n- 示例：\r\n   ``` \r\n      @web:\r\n      var x = document.querySelectorAll(\".mh_comicpic img\");\r\n      var y = x[0].src.split(\"0001\");\r\n      var a = [];\r\n      for(var i = 1; i <= x.length; i++)\r\n         a.push(y[0] + (\"0000\" + i).slice(-4) + y[1])\r\n   \r\n      a[0] += \"@headers\" + JSON.stringify({\"referrer\": \"https://www.cocomanga.com/\"})\r\n      a\r\n   ```\r\n - 版本号修改至`1.22.2+12202`\r\n - 增加桌面版按住滑动，类似移动版的操作逻辑\r\n\r\n### 2022.2.17\r\n- fix 主题`appbar`前景色\r\n- pc播放器改进\r\n   - https链接（可以不解析，直接网页）调用在线解析器 播放器更好用\r\n   - 解决视频全屏问题\r\n   - pc播放器剧集列表 在右下角和左上角\r\n- 修复书架某些bug\r\n- 更详细的解析日志\r\n- 版本号修改至`1.22.1+12201` （对应2022年）\r\n- 修复地\n…",
       "versions": [
         {
           "version": "1.22.3",
           "date": "2022-03-04",
           "downloadURL": "https://github.com/mabDc/eso/releases/download/ESO-1.22.3-12203/eso.ipa",
           "size": 92856064,
-          "localizedDescription": "项目主页：https://github.com/mabDc/eso"
+          "localizedDescription": "### 增加 macOS 包\r\n\r\n### 增加ipa包\r\n- 使用Sideloadly自签名或者越狱使用\r\n\r\n### 2022.3.4\r\n- 桌面端音频播放器暂时使用视频播放器\r\n- 导入导出全部用编码\r\n- xpath支持/html()来获取html文本\r\n- 修复window对象\r\n- 修复某些开关不刷新问题\r\n\r\n### 2022.2.24\r\n- add xpath 结尾用node()时返回html字符串\r\n- fix 安装包解析失败 适配安卓12\r\n\r\n### 2022.2.24\r\n- window端播放并入统一的缓存器\r\n- fix 图片正文加载\r\n- fix windows端播放切换地址\r\n\r\n### 2022.2.23\r\n- 多项更新\r\n- add 图片类型也使用统一的缓存器\r\n- add 图片`@headers`统一解析和管理\r\n- add @webview: js部分将会重复执行 当返回`null`或者`空字符串`时将重复执行\r\n- fix @webview: 实装baseUrl@@和result@@\r\n- fix `searchItem`中`id`重复问题 使用新的生成方法 解决cache重复问题\r\n- fix 等待图默认宽高改到400\r\n- fix 保存图片\r\n- fix 调试时可以使用print(...args)打印结果，如`print(\"test js result\")` `print(\"/1.html\", true)`\r\n- remove 图片类正文中去掉position列表\r\n- 版本号修改至`1.22.3+12203`\r\n \r\n### 2022.2.19\r\n- 额外编译关闭avx2的版本 尝试兼容老旧cpu （文件名带noavx2）\r\n\r\n### 2022.2.19\r\n- 增加webview规则\r\n- `@web:[(baseUrl|result)@@]script0[\\n\\s*@@\\s*\\nscript1]`\r\n- `@webview:[(baseUrl|result)@@]script0[\\n\\s*@@\\s*\\nscript1]`\r\n- 示例：\r\n   ``` \r\n      @web:\r\n      var x = document.querySelectorAll(\".mh_comicpic img\");\r\n      var y = x[0].src.split(\"0001\");\r\n      var a = [];\r\n      for(var i = 1; i <= x.length; i++)\r\n         a.push(y[0] + (\"0000\" + i).slice(-4) + y[1])\r\n   \r\n      a[0] += \"@headers\" + JSON.stringify({\"referrer\": \"https://www.cocomanga.com/\"})\r\n      a\r\n   ```\r\n - 版本号修改至`1.22.2+12202`\r\n - 增加桌面版按住滑动，类似移动版的操作逻辑\r\n\r\n### 2022.2.17\r\n- fix 主题`appbar`前景色\r\n- pc播放器改进\r\n   - https链接（可以不解析，直接网页）调用在线解析器 播放器更好用\r\n   - 解决视频全屏问题\r\n   - pc播放器剧集列表 在右下角和左上角\r\n- 修复书架某些bug\r\n- 更详细的解析日志\r\n- 版本号修改至`1.22.1+12201` （对应2022年）\r\n- 修复地址编码\r\n\r\n### 2022.2.16\r\n- PC端视频播放器\r\n- 如果没反应请尝试滑动到页面底部下载微软的运行时\r\n   - 用于嗅探和视频播放(任意安装一个都可以，win11已经内置不需要安装)\r\n   - edge https://www.microsoftedgeinsider.com/zh-cn/\r\n   - webview2 https://developer.microsoft.com/zh-cn/microsoft-edge/webview2/\r\n- 下版本增加剧集 预解析 缓存\r\n- fix bug 中文路径\r\n- 优化视频按钮\r\n\r\n### 2022.2.14\r\n\r\n- 质量更新\r\n- 更新多个插件库\r\n- 增加请求测试与解析辅助工具\r\n- `xpath`支持更复杂的规则 如 `//*[@class=\"r\"][2]` `//*[@class=\"playlist\"]/parent::*`\r\n\r\n### 2022.1.25\r\n\r\n- 尝试修复权限问题 还需要修改\r\n- 增加视频支持headers，和图片写法一致: `url@headersjson`\r\n- 更新部分插件版本\r\n- js支持`css`方法：`var r = await css(html, selector)`"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/mabDc/eso/eso_from_gitlab/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-AppStore-1024.png",
@@ -316,14 +316,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.z7786-wenxi",
       "developerName": "z7786",
       "subtitle": "解析网盘链接、不用开会员的工具",
-      "localizedDescription": "可以解析 17 家主流网盘的分享链接，方便直接下载或转存，支持手机和电脑。\n\n项目主页：https://github.com/z7786/wenxi\n当前 Release：https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260",
+      "localizedDescription": "可以解析 17 家主流网盘的分享链接，方便直接下载或转存，支持手机和电脑。\n\n项目主页：https://github.com/z7786/wenxi\n当前 Release：https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260\n\n【最新版更新内容】\n- 播放保留双指缩放，三指和四指触摸立即撤回本轮变换。播放器新增字幕文字颜色设置，同目录下一集可延续手动音轨和内嵌字幕选择。\r\n- WebDAV 上传成功后清理 Android 文件选择器的缓存副本，失败时保留供重试。FTP、SMB 支持文件浏览、上传、下载和分类备份恢复。\r\n- 收藏恢复后显示内容和分类，缺少账号的收藏可从收藏页关联后打开。\r\n- 整文件夹下载按文件夹显示整体进度，点击后查看和管理各个文件，重启后保留分组。\r\n- 夸克账号下载优先使用快传，实验性功能新增默认开启的“夸克下载新接口”开关，关闭后重新取链和失败重试使用普通接口。\r\n- 更新夸克与 UC 游客下载受限提示，引导登录对应网盘并重新解析分享链接后下载。\r\n- 推荐资源预览支持文件下载与转存，优化搜索及解析页面的操作体验。\r\n- 优化播放器横竖屏切换、双击暂停和画面控制，改进下载管理布局。\r\n- 修复文件夹上传、跨盘传输和 Android 局域网传输的兼容问题。\r\n\r\n包含 Android ARM64 APK、Windows x64/ARM64 安装版与便携版、macOS Apple 芯片/Intel DMG 与 ZIP，以及 iOS ARM64 IPA。iOS IPA 需自行签名，macOS 为未公证测试包。校验值见 `SHA256SUMS.txt`。\r\n\r\n各平台产物来自同一源码提交 `a2d9f036608aab9079f560b9b7a861eaf2c095f5`，由 GitHub Actions 构建并通过对应检查。Android 签名与上一版一致。尚未进行全部平台真机覆盖安装验收。",
       "versions": [
         {
           "version": "2.6.0+260",
           "date": "2026-12-05",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
           "size": 40347377,
-          "localizedDescription": "项目主页：https://github.com/z7786/wenxi"
+          "localizedDescription": "- 播放保留双指缩放，三指和四指触摸立即撤回本轮变换。播放器新增字幕文字颜色设置，同目录下一集可延续手动音轨和内嵌字幕选择。\r\n- WebDAV 上传成功后清理 Android 文件选择器的缓存副本，失败时保留供重试。FTP、SMB 支持文件浏览、上传、下载和分类备份恢复。\r\n- 收藏恢复后显示内容和分类，缺少账号的收藏可从收藏页关联后打开。\r\n- 整文件夹下载按文件夹显示整体进度，点击后查看和管理各个文件，重启后保留分组。\r\n- 夸克账号下载优先使用快传，实验性功能新增默认开启的“夸克下载新接口”开关，关闭后重新取链和失败重试使用普通接口。\r\n- 更新夸克与 UC 游客下载受限提示，引导登录对应网盘并重新解析分享链接后下载。\r\n- 推荐资源预览支持文件下载与转存，优化搜索及解析页面的操作体验。\r\n- 优化播放器横竖屏切换、双击暂停和画面控制，改进下载管理布局。\r\n- 修复文件夹上传、跨盘传输和 Android 局域网传输的兼容问题。\r\n\r\n包含 Android ARM64 APK、Windows x64/ARM64 安装版与便携版、macOS Apple 芯片/Intel DMG 与 ZIP，以及 iOS ARM64 IPA。iOS IPA 需自行签名，macOS 为未公证测试包。校验值见 `SHA256SUMS.txt`。\r\n\r\n各平台产物来自同一源码提交 `a2d9f036608aab9079f560b9b7a861eaf2c095f5`，由 GitHub Actions 构建并通过对应检查。Android 签名与上一版一致。尚未进行全部平台真机覆盖安装验收。"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/z7786/wenxi/main/docs/images/app-icon.png",
@@ -340,14 +340,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.moontechlab-selene",
       "developerName": "MoonTechLab",
       "subtitle": "看影视的客户端 App",
-      "localizedDescription": "配合 MoonTV 后端使用的看影视 App，支持 iPhone、安卓、Mac 和 Windows。需要有可用的后端服务才能看。\n\n项目主页：https://github.com/MoonTechLab/Selene\n当前 Release：https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8",
+      "localizedDescription": "配合 MoonTV 后端使用的看影视 App，支持 iPhone、安卓、Mac 和 Windows。需要有可用的后端服务才能看。\n\n项目主页：https://github.com/MoonTechLab/Selene\n当前 Release：https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8\n\n【最新版更新内容】\n修复长按视频卡片弹出菜单时遮罩失效，导致菜单无法关闭、点击与滑动穿透到下层页面的问题。",
       "versions": [
         {
           "version": "1.6.8",
           "date": "2026-05-25",
           "downloadURL": "https://github.com/MoonTechLab/Selene/releases/download/v1.6.8/selene-1.6.8.ipa",
           "size": 21844544,
-          "localizedDescription": "项目主页：https://github.com/MoonTechLab/Selene"
+          "localizedDescription": "修复长按视频卡片弹出菜单时遮罩失效，导致菜单无法关闭、点击与滑动穿透到下层页面的问题。"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/MoonTechLab/Selene/main/logo.jpg",
@@ -364,14 +364,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.whykang-ssts-android",
       "developerName": "whykang",
       "subtitle": "聚合听书 App，可自己加书源",
-      "localizedDescription": "把多个听书来源合在一起的听书 App，可以自己添加书源，安卓和 iOS 都能用。\n\n项目主页：https://github.com/whykang/ssts--Android\n当前 Release：https://github.com/whykang/ssts--Android/releases/tag/v6.0",
+      "localizedDescription": "把多个听书来源合在一起的听书 App，可以自己添加书源，安卓和 iOS 都能用。\n\n项目主页：https://github.com/whykang/ssts--Android\n当前 Release：https://github.com/whykang/ssts--Android/releases/tag/v6.0\n\n【最新版更新内容】\n# 随身听书 6.0（Android / iOS）\r\n\r\n## 下载与电子书插件\r\n\r\n- **Android 6.0**（Android 7.0 及以上）：[ssts-v6.0.apk](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-v6.0.apk)\r\n- **iOS 6.0 插件版**（iOS 15 及以上，未签名，需自行签名安装）：[ssts-ios-6.0-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa)\r\n- **ebook 电子书插件合集**（9 个书源供参考）：[电子书插件直链](https://gitee.com/whykan/ssxz/raw/master/ebook.zip)\r\n\r\n电子书插件导入地址：\r\n\r\n```text\r\nhttps://gitee.com/whykan/ssxz/raw/master/ebook.zip\r\n```\r\n\r\n在“插件”页选择“从网址导入”，粘贴上述地址即可；也可下载 ZIP 后从文件导入。书源可用性受网站访问限制及规则变化影响。\r\n\r\n## 新增功能\r\n\r\n- 新增**网盘支持显示电子书**，并增加**电子书插件支持**，提供 9 个电子书书源供参考。\r\n- 新增**单曲循环 / 列表循环**切换，每本书独立记忆，默认顺序播放，并支持云同步。\r\n- 新增**详细听书统计页面**，支持按书排行、24 小时时段、星期分布、连续打卡与 12 周热力图，并修复热力图星期标签对齐。\r\n- 新增**首次预缓存延迟**设置，默认播放满 2 分钟后开始；试听选书时不立刻下载，也不误删旧缓存。\r\n- 新增**外部打开 / 导入单本电子书**，支持 TXT / EPUB / PDF / MOBI / AZW3 / AZW。\r\n- 新增**书架书籍信息编辑**功能，支持编辑书名、作者和演播。\r\n\r\n## 修复与优化\r\n\r\n- 修复**本地音频与网盘章节排序错乱**，支持中文数字、全角数字、上 / 中 / 下分集、去后缀与忽略大小写。\r\n- 修复**插件版 iOS 本地文件夹无法选择**的问题。\r\n- 修复**“已下载”列表不同步书架最新封面**的问题。\r\n- 修复**定时按集关闭**播完重开后仍从上一集重播的 Bug。\r\n- 修复**Android 13 无封面时通知栏播放器背景发白**的问题。\r\n- 优化**倍速滑块与刻度对齐**，修复**安卓书签 / 已下载页居中错位**的问题。\r\n\r\n本次附件提供 Android APK 和插件版 iOS 未签名 IPA，iOS 安装前需要自行签名。",
       "versions": [
         {
           "version": "6.0",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa",
           "size": 8471925,
-          "localizedDescription": "项目主页：https://github.com/whykang/ssts--Android"
+          "localizedDescription": "# 随身听书 6.0（Android / iOS）\r\n\r\n## 下载与电子书插件\r\n\r\n- **Android 6.0**（Android 7.0 及以上）：[ssts-v6.0.apk](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-v6.0.apk)\r\n- **iOS 6.0 插件版**（iOS 15 及以上，未签名，需自行签名安装）：[ssts-ios-6.0-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa)\r\n- **ebook 电子书插件合集**（9 个书源供参考）：[电子书插件直链](https://gitee.com/whykan/ssxz/raw/master/ebook.zip)\r\n\r\n电子书插件导入地址：\r\n\r\n```text\r\nhttps://gitee.com/whykan/ssxz/raw/master/ebook.zip\r\n```\r\n\r\n在“插件”页选择“从网址导入”，粘贴上述地址即可；也可下载 ZIP 后从文件导入。书源可用性受网站访问限制及规则变化影响。\r\n\r\n## 新增功能\r\n\r\n- 新增**网盘支持显示电子书**，并增加**电子书插件支持**，提供 9 个电子书书源供参考。\r\n- 新增**单曲循环 / 列表循环**切换，每本书独立记忆，默认顺序播放，并支持云同步。\r\n- 新增**详细听书统计页面**，支持按书排行、24 小时时段、星期分布、连续打卡与 12 周热力图，并修复热力图星期标签对齐。\r\n- 新增**首次预缓存延迟**设置，默认播放满 2 分钟后开始；试听选书时不立刻下载，也不误删旧缓存。\r\n- 新增**外部打开 / 导入单本电子书**，支持 TXT / EPUB / PDF / MOBI / AZW3 / AZW。\r\n- 新增**书架书籍信息编辑**功能，支持编辑书名、作者和演播。\r\n\r\n## 修复与优化\r\n\r\n- 修复**本地音频与网盘章节排序错乱**，支持中文数字、全角数字、上 / 中 / 下分集、去后缀与忽略大小写。\r\n- 修复**插件版 iOS 本地文件夹无法选择**的问题。\r\n- 修复**“已下载”列表不同步书架最新封面**的问题。\r\n- 修复**定时按集关闭**播完重开后仍从上一集重播的 Bug。\r\n- 修复**Android 13 无封面时通知栏播放器背景发白**的问题。\r\n- 优化**倍速滑块与刻度对齐**，修复**安卓书签 / 已下载页居中错位**的问题。\r\n\r\n本次附件提供 Android APK 和插件版 iOS 未签名 IPA，iOS 安装前需要自行签名。"
         }
       ],
       "iconURL": "https://github.com/whykang.png?size=256",
@@ -412,14 +412,14 @@
       "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
       "subtitle": "纯壳视频客户端，自己加插件和站点",
-      "localizedDescription": "一个视频播放器外壳，本身不带任何视频源，需要自己接入插件或站点订阅后才能看，支持手机和电脑。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2",
+      "localizedDescription": "一个视频播放器外壳，本身不带任何视频源，需要自己接入插件或站点订阅后才能看，支持手机和电脑。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2\n\n【最新版更新内容】\n# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。",
       "versions": [
         {
           "version": "3.8.2",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
           "size": 8061957,
-          "localizedDescription": "项目主页：https://github.com/zxsos/HGhubX"
+          "localizedDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
@@ -436,14 +436,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.xiaohucode-yidarule",
       "developerName": "xiaohucode",
       "subtitle": "益达规则配套 App",
-      "localizedDescription": "益达规则仓库的配套 App，详情请点下面链接到项目主页查看。\n\n项目主页：https://github.com/xiaohucode/yidaRule\n当前 Release：https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4",
+      "localizedDescription": "益达规则仓库的配套 App，详情请点下面链接到项目主页查看。\n\n项目主页：https://github.com/xiaohucode/yidaRule\n当前 Release：https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4\n\n【最新版更新内容】\n## 1.4.4\r\n- fix: xpath css 多个规则解析闪退 #306",
       "versions": [
         {
           "version": "1.4.4",
           "date": "2026-06-12",
           "downloadURL": "https://github.com/xiaohucode/yidaRule/releases/download/1.4.4/yidaApp-1.4.4-release-nosign.ipa",
           "size": 37340273,
-          "localizedDescription": "项目主页：https://github.com/xiaohucode/yidaRule"
+          "localizedDescription": "## 1.4.4\r\n- fix: xpath css 多个规则解析闪退 #306"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/xiaohucode/yidaRule/main/screenshot/logo.png",
@@ -460,14 +460,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.twobirdsfly-hentai-park",
       "developerName": "twobirdsfly",
       "subtitle": "成人内容聚合客户端",
-      "localizedDescription": "聚合图集、视频、音声、小说和游戏资源的成人内容客户端，支持搜索、排行榜、离线下载和隐私保护。未成年人不要使用。\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.2",
+      "localizedDescription": "聚合图集、视频、音声、小说和游戏资源的成人内容客户端，支持搜索、排行榜、离线下载和隐私保护。未成年人不要使用。\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.2\n\n【最新版更新内容】\n## 中文\n\n### 新功能\n\n- Android 聚合搜索支持按内容范围、媒体类型和分类缩小搜索范围，也可以在浏览站点时直接打开站点设置。\n- Linux 首次使用时可以设置封面模糊、窗口失焦时隐藏内容和应用锁，并选择首页展示的分类。\n\n### 改进\n\n- Android、iOS、iPadOS、macOS、Windows 和 Web 优化首次使用引导，支持全选或清空兴趣分类，并显示已选数量。\n- Android 改进首页书架的刷新、分页和横向滑动，优化详情页标签排版，并为缺少封面的音频作品提供默认封面。\n- Android 和 Windows 在站点需要登录、限制访问或内容已删除时显示更明确的提示。\n- 翻译服务遇到临时网络故障时会尝试备用地址，Android 翻译长文本时也会分成更短的段落。\n\n### 修复\n\n- 修复 Web 首次设置时，窗口高度不足或译文较长导致无法点击完成按钮的问题。\n- 修复 Android 快速切换首页栏目时部分选择未保存，以及整页作品被筛选隐藏后书架不再加载的问题。\n\n## English\n\n### New\n\n- Android now lets you narrow cross-site searches by content scope, media type and category, and open site settings while browsing.\n- On Linux, you can now set up cover blurring, hide content when the window loses focus, enable the app lock and choose home categories during first launch.\n\n### Improvements\n\n- First-run setup on Android, iOS, iPadOS, macOS, Windows and the web now lets you select or clear all categories and shows how many are selected.\n- Android improves home shelf refresh, pagination and horizontal scrolling, refines tag layouts on detail pages and adds a default cover for audio works without artwork.\n- Android and Windows now provide clearer messages when a site requires sign-in, restricts access or no longer has the requested content.\n- Translation now tries a fallback address after temporary network failures. Android also splits long passages into smaller chunks for translation.\n\n### Fixes\n\n- Fixed an issue that could put the Finish button out of reach during web setup in short windows or\n…",
       "versions": [
         {
           "version": "0.17.2",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.2/HentaiPark-0.17.2-93-ios-arm64-unsigned.ipa",
           "size": 19575055,
-          "localizedDescription": "项目主页：https://github.com/twobirdsfly/Hentai-Park"
+          "localizedDescription": "## 中文\n\n### 新功能\n\n- Android 聚合搜索支持按内容范围、媒体类型和分类缩小搜索范围，也可以在浏览站点时直接打开站点设置。\n- Linux 首次使用时可以设置封面模糊、窗口失焦时隐藏内容和应用锁，并选择首页展示的分类。\n\n### 改进\n\n- Android、iOS、iPadOS、macOS、Windows 和 Web 优化首次使用引导，支持全选或清空兴趣分类，并显示已选数量。\n- Android 改进首页书架的刷新、分页和横向滑动，优化详情页标签排版，并为缺少封面的音频作品提供默认封面。\n- Android 和 Windows 在站点需要登录、限制访问或内容已删除时显示更明确的提示。\n- 翻译服务遇到临时网络故障时会尝试备用地址，Android 翻译长文本时也会分成更短的段落。\n\n### 修复\n\n- 修复 Web 首次设置时，窗口高度不足或译文较长导致无法点击完成按钮的问题。\n- 修复 Android 快速切换首页栏目时部分选择未保存，以及整页作品被筛选隐藏后书架不再加载的问题。\n\n## English\n\n### New\n\n- Android now lets you narrow cross-site searches by content scope, media type and category, and open site settings while browsing.\n- On Linux, you can now set up cover blurring, hide content when the window loses focus, enable the app lock and choose home categories during first launch.\n\n### Improvements\n\n- First-run setup on Android, iOS, iPadOS, macOS, Windows and the web now lets you select or clear all categories and shows how many are selected.\n- Android improves home shelf refresh, pagination and horizontal scrolling, refines tag layouts on detail pages and adds a default cover for audio works without artwork.\n- Android and Windows now provide clearer messages when a site requires sign-in, restricts access or no longer has the requested content.\n- Translation now tries a fallback address after temporary network failures. Android also splits long passages into smaller chunks for translation.\n\n### Fixes\n\n- Fixed an issue that could put the Finish button out of reach during web setup in short windows or languages with longer labels.\n- Fixed Android home shelf choices sometimes failing to save after rapid changes and shelves stopping pagination when filters hid an entire page."
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
@@ -484,14 +484,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
       "developerName": "ccch1mneyyy",
       "subtitle": "在手机上用 DeepSeek 编程助手",
-      "localizedDescription": "把 DeepSeek Harness 编程助手装进手机，可以在手机本机运行，也能遥控你的电脑干活。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
+      "localizedDescription": "把 DeepSeek Harness 编程助手装进手机，可以在手机本机运行，也能遥控你的电脑干活。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0\n\n【最新版更新内容】\n**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，\n…",
       "versions": [
         {
           "version": "2.0.0",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
           "size": 166595323,
-          "localizedDescription": "项目主页：https://github.com/ccch1mneyyy/dsh-Go"
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - \n…（更新内容较长，完整版见 Release 页面）"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
@@ -506,14 +506,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.oneapp2020-oneapp",
       "developerName": "oneApp2020",
       "subtitle": "开源 App，详情看项目主页",
-      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/oneApp2020/OneApp\n当前 Release：https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1",
+      "localizedDescription": "一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/oneApp2020/OneApp\n当前 Release：https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1\n\n【最新版更新内容】\n🚀  新版本上线啦！\r\n\r\n✨ 全新分享口令功能上线，分享体验全面升级\r\n\r\n📧 登录验证码获取异常，支持邮箱验证\r\n\r\n🎁 抽奖中奖可晒图，快乐一起分享\r\n\r\n🏷 点播内容新增限免标识，福利一眼可见\r\n\r\n👑 永久会员专属 Icon 上线，尊贵身份展示\r\n\r\n⚡️ 修复已知问题，全面提升稳定性与流畅度\r\n\r\n🛜 下载后建议断网安装，若断网仍无法安装，请前往 官网下载最新安装包。\r\n👉 获取官网方式：发送邮件至 oneapp888@pm.me联系即可📩",
       "versions": [
         {
           "version": "2.6.3.1",
           "date": "2026-03-11",
           "downloadURL": "https://github.com/oneApp2020/OneApp/releases/download/v2.6.3.1/One_v2.6.3.1_release.ipa",
           "size": 33973664,
-          "localizedDescription": "项目主页：https://github.com/oneApp2020/OneApp"
+          "localizedDescription": "🚀  新版本上线啦！\r\n\r\n✨ 全新分享口令功能上线，分享体验全面升级\r\n\r\n📧 登录验证码获取异常，支持邮箱验证\r\n\r\n🎁 抽奖中奖可晒图，快乐一起分享\r\n\r\n🏷 点播内容新增限免标识，福利一眼可见\r\n\r\n👑 永久会员专属 Icon 上线，尊贵身份展示\r\n\r\n⚡️ 修复已知问题，全面提升稳定性与流畅度\r\n\r\n🛜 下载后建议断网安装，若断网仍无法安装，请前往 官网下载最新安装包。\r\n👉 获取官网方式：发送邮件至 oneapp888@pm.me联系即可📩"
         }
       ],
       "iconURL": "https://github.com/oneApp2020.png?size=256",
