@@ -92,22 +92,32 @@ def main():
             rel, asset = latest
             version = clean_version(rel["tag_name"], full)
             old = app["versions"][0]
+            notes = (rel.get("body") or "").strip()
+            if len(notes) > 3000:
+                notes = notes[:3000] + "\n…（更新内容较长，完整版见 Release 页面）"
             new = {
                 "version": version,
                 "date": (rel.get("published_at") or "")[:10],
                 "downloadURL": asset["browser_download_url"],
                 "size": asset.get("size") or 0,
-                "localizedDescription": f"项目主页：https://github.com/{full}",
+                "localizedDescription": notes
+                or f"项目主页：https://github.com/{full}",
             }
             if old.get("downloadURL") != new["downloadURL"] or old.get("version") != version:
                 changed.append(f"{app['name']} {old.get('version')} -> {version}")
             app["versions"] = [new]
-            # Keep description release link current.
-            app["localizedDescription"] = re.sub(
+            # Keep description release link current, and append the latest
+            # release notes under a marker (replaced on every run).
+            desc = re.sub(
                 r"当前 Release：\S+",
                 "当前 Release：" + rel["html_url"],
                 app.get("localizedDescription", ""),
             )
+            desc = desc.split("\n\n【最新版更新内容】")[0]
+            if notes:
+                short = notes if len(notes) <= 1500 else notes[:1500] + "\n…"
+                desc += f"\n\n【最新版更新内容】\n{short}"
+            app["localizedDescription"] = desc
             news.append(
                 {
                     "appID": app["bundleIdentifier"],
