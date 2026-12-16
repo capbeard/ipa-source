@@ -3,6 +3,10 @@
 
 Metadata (icon, description, category, screenshots) is preserved from the
 existing apps.json; only version/date/downloadURL/size and news are updated.
+Membership is synced with the owner's GitHub stars: newly starred repos
+whose releases carry an IPA are added with placeholder metadata (avatar
+icon, repo description), and repos no longer starred are removed. Set
+IPA_SOURCE_SYNC=0 to keep the app list fixed.
 Runs in GitHub Actions with GITHUB_TOKEN; no external dependencies.
 """
 import json
@@ -12,8 +16,10 @@ import sys
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APPS_JSON = os.path.join(ROOT, "apps.json")
+APPS_JSON = os.environ.get("IPA_SOURCE_APPS_JSON") or os.path.join(ROOT, "apps.json")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
+STARRED_USER = os.environ.get("IPA_SOURCE_USER", "capbeard")
+SYNC_MEMBERSHIP = os.environ.get("IPA_SOURCE_SYNC", "1") != "0"
 
 
 def api(path):
@@ -66,9 +72,96 @@ def repo_of(app):
     return m.group(1) if m else None
 
 
+def latest_ipa_release(full):
+    """(release, asset) of the newest non-draft release carrying an IPA.
+
+    Returns None when the repo has no IPA release; raises on API errors so
+    callers can tell "no IPA" apart from "could not check".
+    """
+    for rel in api(f"/repos/{full}/releases?per_page=10"):
+        if rel.get("draft"):
+            continue
+        asset = pick_asset(rel.get("assets", []), full)
+        if asset:
+            return rel, asset
+    return None
+
+
+def fetch_starred():
+    """All starred repos of STARRED_USER; raises if any page fails."""
+    repos = []
+    page = 1
+    while True:
+        batch = api(f"/users/{STARRED_USER}/starred?per_page=100&page={page}")
+        repos.extend(batch)
+        if len(batch) < 100:
+            return repos
+        page += 1
+
+
+def placeholder_app(repo):
+    full = repo["full_name"]
+    owner, name = full.split("/", 1)
+    desc = (repo.get("description") or "").strip()
+    slug = re.sub(r"[^a-z0-9]+", "-", full.lower()).strip("-")
+    return {
+        "name": name,
+        "bundleIdentifier": f"com.capbeard.ipasource.{slug}",
+        "developerName": owner,
+        "subtitle": desc[:60] if desc else "开源项目，详情看项目主页",
+        "localizedDescription": (
+            (desc or "一个开源项目，具体功能请点下面链接到项目主页查看。")
+            + f"\n\n项目主页：https://github.com/{full}"
+        ),
+        # Filled in by the version refresh below in the same run.
+        "versions": [{"version": "0", "date": "", "downloadURL": "", "size": 0}],
+        "iconURL": (repo.get("owner") or {}).get("avatar_url", ""),
+        "category": "utilities",
+        "tintColor": "#3B82F6",
+        "screenshots": ["https://opengraph.githubassets.com/1/" + full],
+    }
+
+
+def sync_membership(src):
+    """Add newly starred IPA repos, drop repos no longer starred.
+
+    A failed starred fetch leaves the list untouched; a repo whose
+    releases cannot be checked is skipped this run, never removed.
+    """
+    try:
+        starred = fetch_starred()
+    except Exception as e:
+        print(f"WARN starred fetch failed, keeping app list: {e}", file=sys.stderr)
+        return
+    starred_names = {r["full_name"] for r in starred}
+    kept = []
+    for app in src["apps"]:
+        full = repo_of(app)
+        if full and full not in starred_names:
+            print(f"removed (no longer starred): {full}")
+        else:
+            kept.append(app)
+    src["apps"] = kept
+    known = {repo_of(app) for app in kept}
+    for repo in starred:
+        full = repo["full_name"]
+        if full in known:
+            continue
+        try:
+            found = latest_ipa_release(full)
+        except Exception as e:
+            print(f"WARN {full}: {e}", file=sys.stderr)
+            continue
+        if found:
+            src["apps"].append(placeholder_app(repo))
+            print(f"added (newly starred IPA repo): {full}")
+
+
 def main():
     with open(APPS_JSON, encoding="utf-8") as f:
         src = json.load(f)
+    if SYNC_MEMBERSHIP:
+        sync_membership(src)
     changed = []
     news = []
     for app in src["apps"]:
@@ -135,7 +228,18 @@ def main():
             print(f"WARN {full}: no IPA release found, keeping existing entry", file=sys.stderr)
     # No source news: Getipa's layout puts news above the app list, and the
     # owner wants apps first, so announcements are omitted entirely.
+    # A just-added placeholder whose refresh failed has no download URL
+    # yet; leave it out this run rather than publish a broken entry.
+    src["apps"] = [
+        app
+        for app in src["apps"]
+        if app.get("versions") and app["versions"][0].get("downloadURL")
+    ]
     src.pop("news", None)
+    if "subtitle" in src:
+        src["subtitle"] = re.sub(
+            r"（\d+ 个）", f"（{len(src['apps'])} 个）", src["subtitle"]
+        )
     with open(APPS_JSON, "w", encoding="utf-8") as f:
         json.dump(src, f, ensure_ascii=False, indent=2)
         f.write("\n")
