@@ -525,40 +525,5 @@
     }
   ],
   "iconURL": "https://github.com/capbeard.png?size=256",
-  "website": "https://github.com/capbeard/ipa-source",
-  "news": [
-    {
-      "appID": "com.capbeard.ipasource.provenance-emu-provenance",
-      "title": "Provenance alpha · 2026-12-16",
-      "identifier": "Provenance-Emu-Provenance-release-alpha",
-      "caption": "在 iPhone 上玩老游戏机的模拟器",
-      "date": "2026-12-16T04:19:00Z",
-      "tintColor": "#FF9500",
-      "imageURL": "https://opengraph.githubassets.com/1/Provenance-Emu/Provenance",
-      "notify": true,
-      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
-    },
-    {
-      "appID": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
-      "title": "dsh-Go 2.0.0 · 2026-12-15",
-      "identifier": "ccch1mneyyy-dsh-Go-release-v2.0.0",
-      "caption": "在手机上用 DeepSeek 编程助手",
-      "date": "2026-12-15T20:36:00Z",
-      "tintColor": "#AF52DE",
-      "imageURL": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
-      "notify": true,
-      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0"
-    },
-    {
-      "appID": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
-      "title": "azusa-player 2026.12.15 · 2026-12-15",
-      "identifier": "lovegaoshi-azusa-player-mobile-release-master-build-2026-12-15",
-      "caption": "听 B 站音乐的播放器",
-      "date": "2026-12-15T17:55:00Z",
-      "tintColor": "#F05060",
-      "imageURL": "https://opengraph.githubassets.com/1/lovegaoshi/azusa-player-mobile",
-      "notify": true,
-      "url": "https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-15"
-    }
-  ]
+  "website": "https://github.com/capbeard/ipa-source"
 }

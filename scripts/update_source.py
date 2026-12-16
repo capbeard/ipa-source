@@ -123,11 +123,9 @@ def main():
             )
         else:
             print(f"WARN {full}: no IPA release found, keeping existing entry", file=sys.stderr)
-    if news:
-        news.sort(key=lambda x: x["date"] or "", reverse=True)
-        # Keep only the 3 latest announcements so the app list stays near
-        # the top in Getipa (its layout puts news above apps).
-        src["news"] = news[:3]
+    # No source news: Getipa's layout puts news above the app list, and the
+    # owner wants apps first, so announcements are omitted entirely.
+    src.pop("news", None)
     with open(APPS_JSON, "w", encoding="utf-8") as f:
         json.dump(src, f, ensure_ascii=False, indent=2)
         f.write("\n")
