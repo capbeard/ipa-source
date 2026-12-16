@@ -2,14 +2,14 @@
   "name": "capbeard IPA 源",
   "subtitle": "GitHub 星标 IPA 项目精选（22 个）",
   "description": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
-  "tintColor": "#000000",
+  "tintColor": "#3B82F6",
   "apps": [
     {
       "name": "i短剧",
-      "bundleIdentifier": "com.capbeard.ipasource.my-name-is-alan-iduanju",
+      "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件…",
-      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
+      "subtitle": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
+      "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
       "versions": [
         {
           "version": "1.0.34",
@@ -19,7 +19,17 @@
           "localizedDescription": "项目主页：https://github.com/my-name-is-alan/iDuanJu"
         }
       ],
-      "iconURL": "https://github.com/my-name-is-alan.png?size=256"
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
+      "category": "entertainment",
+      "tintColor": "#F05060",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/04-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
+      ]
     },
     {
       "name": "红果果",
@@ -36,7 +46,12 @@
           "localizedDescription": "项目主页：https://github.com/a54731037/HG-ios"
         }
       ],
-      "iconURL": "https://github.com/a54731037.png?size=256"
+      "iconURL": "https://github.com/a54731037.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#FF9500",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/a54731037/HG-ios"
+      ]
     },
     {
       "name": "XMGO",
@@ -53,7 +68,12 @@
           "localizedDescription": "项目主页：https://github.com/juzinailao/XMGO"
         }
       ],
-      "iconURL": "https://github.com/juzinailao.png?size=256"
+      "iconURL": "https://github.com/juzinailao.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#34C759",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/juzinailao/XMGO"
+      ]
     },
     {
       "name": "OpenUU",
@@ -70,7 +90,12 @@
           "localizedDescription": "项目主页：https://github.com/onekb/OpenUU"
         }
       ],
-      "iconURL": "https://github.com/onekb.png?size=256"
+      "iconURL": "https://github.com/onekb.png?size=256",
+      "category": "utilities",
+      "tintColor": "#007AFF",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/onekb/OpenUU"
+      ]
     },
     {
       "name": "Relay",
@@ -87,11 +112,16 @@
           "localizedDescription": "项目主页：https://github.com/gideonsenku/Relay"
         }
       ],
-      "iconURL": "https://github.com/gideonsenku.png?size=256"
+      "iconURL": "https://github.com/gideonsenku.png?size=256",
+      "category": "utilities",
+      "tintColor": "#AF52DE",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/gideonsenku/Relay"
+      ]
     },
     {
       "name": "GestaltX",
-      "bundleIdentifier": "com.capbeard.ipasource.huami1314-gestaltx",
+      "bundleIdentifier": "com.huami.gestultx",
       "developerName": "huami1314",
       "subtitle": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份",
       "localizedDescription": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份\n\n项目主页：https://github.com/huami1314/GestaltX\n当前 Release：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
@@ -104,7 +134,12 @@
           "localizedDescription": "项目主页：https://github.com/huami1314/GestaltX"
         }
       ],
-      "iconURL": "https://github.com/huami1314.png?size=256"
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
+      "category": "utilities",
+      "tintColor": "#007AFF",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
+      ]
     },
     {
       "name": "sphere.",
@@ -121,7 +156,12 @@
           "localizedDescription": "项目主页：https://github.com/gholts/sphere."
         }
       ],
-      "iconURL": "https://github.com/gholts.png?size=256"
+      "iconURL": "https://github.com/gholts.png?size=256",
+      "category": "utilities",
+      "tintColor": "#5AC8FA",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/gholts/sphere."
+      ]
     },
     {
       "name": "Clash-Dash",
@@ -138,7 +178,12 @@
           "localizedDescription": "项目主页：https://github.com/nowubh/Clash-Dash"
         }
       ],
-      "iconURL": "https://github.com/nowubh.png?size=256"
+      "iconURL": "https://github.com/nowubh.png?size=256",
+      "category": "utilities",
+      "tintColor": "#FFCC00",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/nowubh/Clash-Dash"
+      ]
     },
     {
       "name": "GitVault",
@@ -155,7 +200,12 @@
           "localizedDescription": "项目主页：https://github.com/yfgqh/gitvault"
         }
       ],
-      "iconURL": "https://github.com/yfgqh.png?size=256"
+      "iconURL": "https://github.com/yfgqh.png?size=256",
+      "category": "developer",
+      "tintColor": "#F05060",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/yfgqh/gitvault"
+      ]
     },
     {
       "name": "Provenance",
@@ -172,11 +222,16 @@
           "localizedDescription": "项目主页：https://github.com/Provenance-Emu/Provenance"
         }
       ],
-      "iconURL": "https://github.com/Provenance-Emu.png?size=256"
+      "iconURL": "https://github.com/Provenance-Emu.png?size=256",
+      "category": "games",
+      "tintColor": "#FF9500",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/Provenance-Emu/Provenance"
+      ]
     },
     {
       "name": "Spotube",
-      "bundleIdentifier": "com.capbeard.ipasource.team-spotube-spotube",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
       "developerName": "team-spotube",
       "subtitle": "开源音乐流媒体 App，支持桌面与移动端",
       "localizedDescription": "开源音乐流媒体 App，支持桌面与移动端\n\n项目主页：https://github.com/team-spotube/spotube\n当前 Release：https://github.com/team-spotube/spotube/releases/tag/v6.2.0",
@@ -189,7 +244,16 @@
           "localizedDescription": "项目主页：https://github.com/team-spotube/spotube"
         }
       ],
-      "iconURL": "https://github.com/team-spotube.png?size=256"
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
+      "category": "entertainment",
+      "tintColor": "#4C7EEB",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-3.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-4.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-5.webp"
+      ]
     },
     {
       "name": "PiliPalaX",
@@ -206,7 +270,12 @@
           "localizedDescription": "项目主页：https://github.com/orz12/PiliPalaX"
         }
       ],
-      "iconURL": "https://github.com/orz12.png?size=256"
+      "iconURL": "https://github.com/orz12.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#007AFF",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/orz12/PiliPalaX"
+      ]
     },
     {
       "name": "eso",
@@ -223,7 +292,12 @@
           "localizedDescription": "项目主页：https://github.com/mabDc/eso"
         }
       ],
-      "iconURL": "https://github.com/mabDc.png?size=256"
+      "iconURL": "https://github.com/mabDc.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#AF52DE",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/mabDc/eso"
+      ]
     },
     {
       "name": "文析助手",
@@ -240,7 +314,12 @@
           "localizedDescription": "项目主页：https://github.com/z7786/wenxi"
         }
       ],
-      "iconURL": "https://github.com/z7786.png?size=256"
+      "iconURL": "https://github.com/z7786.png?size=256",
+      "category": "utilities",
+      "tintColor": "#FF2D55",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/z7786/wenxi"
+      ]
     },
     {
       "name": "Selene",
@@ -257,7 +336,12 @@
           "localizedDescription": "项目主页：https://github.com/MoonTechLab/Selene"
         }
       ],
-      "iconURL": "https://github.com/MoonTechLab.png?size=256"
+      "iconURL": "https://github.com/MoonTechLab.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#5AC8FA",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/MoonTechLab/Selene"
+      ]
     },
     {
       "name": "随身听书",
@@ -274,7 +358,12 @@
           "localizedDescription": "项目主页：https://github.com/whykang/ssts--Android"
         }
       ],
-      "iconURL": "https://github.com/whykang.png?size=256"
+      "iconURL": "https://github.com/whykang.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#FFCC00",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/whykang/ssts--Android"
+      ]
     },
     {
       "name": "azusa-player",
@@ -291,14 +380,19 @@
           "localizedDescription": "项目主页：https://github.com/lovegaoshi/azusa-player-mobile"
         }
       ],
-      "iconURL": "https://github.com/lovegaoshi.png?size=256"
+      "iconURL": "https://github.com/lovegaoshi.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#F05060",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/lovegaoshi/azusa-player-mobile"
+      ]
     },
     {
       "name": "HGhubX",
-      "bundleIdentifier": "com.capbeard.ipasource.zxsos-hghubx",
+      "bundleIdentifier": "com.hghubx.app",
       "developerName": "zxsos",
-      "subtitle": "HGhubX（GitHub 开源项目，详情见项目主页）",
-      "localizedDescription": "HGhubX（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2",
+      "subtitle": "按需接入第三方插件与站点订阅的纯壳视频客户端",
+      "localizedDescription": "HGhubX 是一个基于 Tauri 2 的跨平台纯壳视频客户端，不内置任何视频源，支持按需接入 HGhubX v1 插件与 MacCMS/TVBox 站点订阅，覆盖 iOS、Android、macOS、Windows、Linux 等平台。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2",
       "versions": [
         {
           "version": "3.8.2",
@@ -308,7 +402,14 @@
           "localizedDescription": "项目主页：https://github.com/zxsos/HGhubX"
         }
       ],
-      "iconURL": "https://github.com/zxsos.png?size=256"
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "category": "entertainment",
+      "tintColor": "#60CDFF",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
+      ]
     },
     {
       "name": "yidaRule",
@@ -325,7 +426,12 @@
           "localizedDescription": "项目主页：https://github.com/xiaohucode/yidaRule"
         }
       ],
-      "iconURL": "https://github.com/xiaohucode.png?size=256"
+      "iconURL": "https://github.com/xiaohucode.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#34C759",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/xiaohucode/yidaRule"
+      ]
     },
     {
       "name": "Hentai-Park",
@@ -342,7 +448,12 @@
           "localizedDescription": "项目主页：https://github.com/twobirdsfly/Hentai-Park"
         }
       ],
-      "iconURL": "https://github.com/twobirdsfly.png?size=256"
+      "iconURL": "https://github.com/twobirdsfly.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#007AFF",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park"
+      ]
     },
     {
       "name": "dsh-Go",
@@ -359,7 +470,12 @@
           "localizedDescription": "项目主页：https://github.com/ccch1mneyyy/dsh-Go"
         }
       ],
-      "iconURL": "https://github.com/ccch1mneyyy.png?size=256"
+      "iconURL": "https://github.com/ccch1mneyyy.png?size=256",
+      "category": "developer",
+      "tintColor": "#AF52DE",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go"
+      ]
     },
     {
       "name": "OneApp",
@@ -376,8 +492,258 @@
           "localizedDescription": "项目主页：https://github.com/oneApp2020/OneApp"
         }
       ],
-      "iconURL": "https://github.com/oneApp2020.png?size=256"
+      "iconURL": "https://github.com/oneApp2020.png?size=256",
+      "category": "entertainment",
+      "tintColor": "#FF2D55",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/oneApp2020/OneApp"
+      ]
     }
   ],
-  "iconURL": "https://github.com/capbeard.png?size=256"
+  "iconURL": "https://github.com/capbeard.png?size=256",
+  "website": "https://github.com/capbeard/ipa-source",
+  "news": [
+    {
+      "appID": "com.capbeard.ipasource.provenance-emu-provenance",
+      "title": "Provenance alpha · 2026-12-16",
+      "identifier": "Provenance-Emu-Provenance-release-alpha",
+      "caption": "iOS & tvOS 多模拟器前端，支持 Atari、Bandai、NEC、Nintendo、Sega、SNK、Sony…",
+      "date": "2026-12-16T04:19:00Z",
+      "tintColor": "#FF9500",
+      "imageURL": "https://opengraph.githubassets.com/1/Provenance-Emu/Provenance",
+      "notify": true,
+      "url": "https://github.com/Provenance-Emu/Provenance/releases/tag/alpha"
+    },
+    {
+      "appID": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
+      "title": "dsh-Go 2.0.0 · 2026-12-15",
+      "identifier": "ccch1mneyyy-dsh-Go-release-v2.0.0",
+      "caption": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑",
+      "date": "2026-12-15T20:36:00Z",
+      "tintColor": "#AF52DE",
+      "imageURL": "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go",
+      "notify": true,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0"
+    },
+    {
+      "appID": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
+      "title": "azusa-player 2026.12.15 · 2026-12-15",
+      "identifier": "lovegaoshi-azusa-player-mobile-release-master-build-2026-12-15",
+      "caption": "移动端的 B 站音乐播放器",
+      "date": "2026-12-15T17:55:00Z",
+      "tintColor": "#F05060",
+      "imageURL": "https://opengraph.githubassets.com/1/lovegaoshi/azusa-player-mobile",
+      "notify": true,
+      "url": "https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-15"
+    },
+    {
+      "appID": "com.local.STV",
+      "title": "i短剧 1.0.34 · 2026-12-15",
+      "identifier": "my-name-is-alan-iDuanJu-release-v1.0.34-release",
+      "caption": "免费开源的多源短剧/视频/漫画/Telegram 聚合播放器",
+      "date": "2026-12-15T12:42:00Z",
+      "tintColor": "#F05060",
+      "imageURL": "https://opengraph.githubassets.com/1/my-name-is-alan/iDuanJu",
+      "notify": true,
+      "url": "https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release"
+    },
+    {
+      "appID": "com.capbeard.ipasource.onekb-openuu",
+      "title": "OpenUU 0.12.1 · 2026-12-15",
+      "identifier": "onekb-OpenUU-release-v0.12.1",
+      "caption": "OpenUU（GitHub 开源项目，详情见项目主页）",
+      "date": "2026-12-15T11:26:00Z",
+      "tintColor": "#007AFF",
+      "imageURL": "https://opengraph.githubassets.com/1/onekb/OpenUU",
+      "notify": true,
+      "url": "https://github.com/onekb/OpenUU/releases/tag/v0.12.1"
+    },
+    {
+      "appID": "com.capbeard.ipasource.a54731037-hg-ios",
+      "title": "红果果 1.3.75 · 2026-12-15",
+      "identifier": "a54731037-HG-ios-release-v1.3.75-109",
+      "caption": "红果果 · iOS 26 液态玻璃短剧客户端",
+      "date": "2026-12-15T09:06:00Z",
+      "tintColor": "#FF9500",
+      "imageURL": "https://opengraph.githubassets.com/1/a54731037/HG-ios",
+      "notify": true,
+      "url": "https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109"
+    },
+    {
+      "appID": "com.capbeard.ipasource.twobirdsfly-hentai-park",
+      "title": "Hentai-Park 0.17.1 · 2026-12-15",
+      "identifier": "twobirdsfly-Hentai-Park-release-v0.17.1",
+      "caption": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
+      "date": "2026-12-15T05:45:00Z",
+      "tintColor": "#007AFF",
+      "imageURL": "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park",
+      "notify": true,
+      "url": "https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1"
+    },
+    {
+      "appID": "com.hghubx.app",
+      "title": "HGhubX 3.8.2 · 2026-12-11",
+      "identifier": "zxsos-HGhubX-release-v3.8.2",
+      "caption": "按需接入第三方插件与站点订阅的纯壳视频客户端",
+      "date": "2026-12-11T17:11:25Z",
+      "tintColor": "#60CDFF",
+      "imageURL": "https://opengraph.githubassets.com/1/zxsos/HGhubX",
+      "notify": true,
+      "url": "https://github.com/zxsos/HGhubX/releases/tag/v3.8.2"
+    },
+    {
+      "appID": "com.capbeard.ipasource.whykang-ssts-android",
+      "title": "随身听书 6.0 · 2026-12-08",
+      "identifier": "whykang-ssts--Android-release-v6.0",
+      "caption": "随身听书 Android 和 iOS 版——聚合听书工具，支持自定义源",
+      "date": "2026-12-08T08:15:39Z",
+      "tintColor": "#FFCC00",
+      "imageURL": "https://opengraph.githubassets.com/1/whykang/ssts--Android",
+      "notify": true,
+      "url": "https://github.com/whykang/ssts--Android/releases/tag/v6.0"
+    },
+    {
+      "appID": "org.spotube.spotube.Spotube",
+      "title": "Spotube 6.2.0 · 2026-12-08",
+      "identifier": "team-spotube-spotube-release-v6.2.0",
+      "caption": "开源音乐流媒体 App，支持桌面与移动端",
+      "date": "2026-12-08T03:28:41Z",
+      "tintColor": "#4C7EEB",
+      "imageURL": "https://opengraph.githubassets.com/1/team-spotube/spotube",
+      "notify": true,
+      "url": "https://github.com/team-spotube/spotube/releases/tag/v6.2.0"
+    },
+    {
+      "appID": "com.capbeard.ipasource.juzinailao-xmgo",
+      "title": "XMGO 0.1.0 · 2026-12-08",
+      "identifier": "juzinailao-XMGO-release-v0.1.0",
+      "caption": "XMGO iOS 第三方喜马拉雅免费听书 App，跳过广告，直接听书",
+      "date": "2026-12-08T01:51:22Z",
+      "tintColor": "#34C759",
+      "imageURL": "https://opengraph.githubassets.com/1/juzinailao/XMGO",
+      "notify": true,
+      "url": "https://github.com/juzinailao/XMGO/releases/tag/v0.1.0"
+    },
+    {
+      "appID": "com.capbeard.ipasource.z7786-wenxi",
+      "title": "文析助手 2.6.0+260 · 2026-12-05",
+      "identifier": "z7786-wenxi-release-v2.6.0+260",
+      "caption": "文析助手：跨平台聚合网盘解析与管理软件，支持 17 家主流网盘解析，覆盖 Android、iOS、Windows、mac…",
+      "date": "2026-12-05T09:08:01Z",
+      "tintColor": "#FF2D55",
+      "imageURL": "https://opengraph.githubassets.com/1/z7786/wenxi",
+      "notify": true,
+      "url": "https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260"
+    },
+    {
+      "appID": "com.capbeard.ipasource.gideonsenku-relay",
+      "title": "Relay 1.0.1 · 2026-11-29",
+      "identifier": "gideonsenku-Relay-release-v1.0.1",
+      "caption": "iOS App for BoxJS",
+      "date": "2026-11-29T12:17:52Z",
+      "tintColor": "#AF52DE",
+      "imageURL": "https://opengraph.githubassets.com/1/gideonsenku/Relay",
+      "notify": true,
+      "url": "https://github.com/gideonsenku/Relay/releases/tag/v1.0.1"
+    },
+    {
+      "appID": "com.capbeard.ipasource.yfgqh-gitvault",
+      "title": "GitVault 3.7.1 · 2026-11-28",
+      "identifier": "yfgqh-gitvault-release-v3.7.1",
+      "caption": "GitVault - 面向中文开发者的 GitHub 精选（SwiftUI + SwiftData）",
+      "date": "2026-11-28T13:50:56Z",
+      "tintColor": "#F05060",
+      "imageURL": "https://opengraph.githubassets.com/1/yfgqh/gitvault",
+      "notify": true,
+      "url": "https://github.com/yfgqh/gitvault/releases/tag/v3.7.1"
+    },
+    {
+      "appID": "com.huami.gestultx",
+      "title": "GestaltX 1.1.1 · 2026-11-13",
+      "identifier": "huami1314-GestaltX-release-v1.1.1",
+      "caption": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份",
+      "date": "2026-11-13T16:46:05Z",
+      "tintColor": "#007AFF",
+      "imageURL": "https://opengraph.githubassets.com/1/huami1314/GestaltX",
+      "notify": true,
+      "url": "https://github.com/huami1314/GestaltX/releases/tag/v1.1.1"
+    },
+    {
+      "appID": "com.capbeard.ipasource.gholts-sphere",
+      "title": "sphere. 1.6.2 · 2026-08-04",
+      "identifier": "gholts-sphere.-release-v1.6.2",
+      "caption": "Sphere：iOS 代理后端控制 App，简洁原生设计",
+      "date": "2026-08-04T15:56:48Z",
+      "tintColor": "#5AC8FA",
+      "imageURL": "https://opengraph.githubassets.com/1/gholts/sphere.",
+      "notify": true,
+      "url": "https://github.com/gholts/sphere./releases/tag/v1.6.2"
+    },
+    {
+      "appID": "com.capbeard.ipasource.xiaohucode-yidarule",
+      "title": "yidaRule 1.4.4 · 2026-06-12",
+      "identifier": "xiaohucode-yidaRule-release-1.4.4",
+      "caption": "益达规则仓库",
+      "date": "2026-06-12T17:30:21Z",
+      "tintColor": "#34C759",
+      "imageURL": "https://opengraph.githubassets.com/1/xiaohucode/yidaRule",
+      "notify": true,
+      "url": "https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4"
+    },
+    {
+      "appID": "com.capbeard.ipasource.moontechlab-selene",
+      "title": "Selene 1.6.8 · 2026-05-25",
+      "identifier": "MoonTechLab-Selene-release-v1.6.8",
+      "caption": "以 MoonTV / Helios 为后端的客户端，支持 iOS、Android、macOS 和 Windows",
+      "date": "2026-05-25T10:26:26Z",
+      "tintColor": "#5AC8FA",
+      "imageURL": "https://opengraph.githubassets.com/1/MoonTechLab/Selene",
+      "notify": true,
+      "url": "https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8"
+    },
+    {
+      "appID": "com.capbeard.ipasource.oneapp2020-oneapp",
+      "title": "OneApp 2.6.3.1 · 2026-03-11",
+      "identifier": "oneApp2020-OneApp-release-v2.6.3.1",
+      "caption": "OneApp（GitHub 开源项目，详情见项目主页）",
+      "date": "2026-03-11T08:27:00Z",
+      "tintColor": "#FF2D55",
+      "imageURL": "https://opengraph.githubassets.com/1/oneApp2020/OneApp",
+      "notify": true,
+      "url": "https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1"
+    },
+    {
+      "appID": "com.capbeard.ipasource.nowubh-clash-dash",
+      "title": "Clash-Dash 1.4.3 · 2025-12-23",
+      "identifier": "nowubh-Clash-Dash-release-v1.4.3",
+      "caption": "原生 SwiftUI 开发的 OpenClash/Nikki (MihomoTProxy) 管理工具",
+      "date": "2025-12-23T03:22:11Z",
+      "tintColor": "#FFCC00",
+      "imageURL": "https://opengraph.githubassets.com/1/nowubh/Clash-Dash",
+      "notify": true,
+      "url": "https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3"
+    },
+    {
+      "appID": "com.capbeard.ipasource.orz12-pilipalax",
+      "title": "PiliPalaX 1.1.2-beta+187 · 2025-02-24",
+      "identifier": "orz12-PiliPalaX-release-1.1.2-beta+187",
+      "caption": "PiliPalaX（GitHub 开源项目，详情见项目主页）",
+      "date": "2025-02-24T19:18:23Z",
+      "tintColor": "#007AFF",
+      "imageURL": "https://opengraph.githubassets.com/1/orz12/PiliPalaX",
+      "notify": true,
+      "url": "https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187"
+    },
+    {
+      "appID": "com.capbeard.ipasource.mabdc-eso",
+      "title": "eso 1.22.3 · 2022-03-04",
+      "identifier": "mabDc-eso-release-ESO-1.22.3-12203",
+      "caption": "亦搜，亦看，亦闻：漫画与小说阅读、音频与视频播放一体 App（Flutter）",
+      "date": "2022-03-04T11:39:33Z",
+      "tintColor": "#AF52DE",
+      "imageURL": "https://opengraph.githubassets.com/1/mabDc/eso",
+      "notify": true,
+      "url": "https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203"
+    }
+  ]
 }
