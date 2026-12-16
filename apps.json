@@ -8,331 +8,376 @@
       "name": "i短剧",
       "bundleIdentifier": "com.capbeard.ipasource.my-name-is-alan-iduanju",
       "developerName": "my-name-is-alan",
-      "subtitle": "my-name-is-alan/iDuanJu",
-      "localizedDescription": "GitHub: https://github.com/my-name-is-alan/iDuanJu（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件…",
+      "localizedDescription": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。\n\n项目主页：https://github.com/my-name-is-alan/iDuanJu\n当前 Release：https://github.com/my-name-is-alan/iDuanJu/releases/tag/v1.0.34-release",
       "versions": [
         {
           "version": "1.0.34",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.0.34-release/STV-1.0.34b35-unsigned.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/my-name-is-alan/iDuanJu"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/my-name-is-alan.png?size=256"
     },
     {
       "name": "红果果",
       "bundleIdentifier": "com.capbeard.ipasource.a54731037-hg-ios",
       "developerName": "a54731037",
-      "subtitle": "a54731037/HG-ios",
-      "localizedDescription": "GitHub: https://github.com/a54731037/HG-ios（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "红果果 · iOS 26 液态玻璃短剧客户端",
+      "localizedDescription": "红果果 · iOS 26 液态玻璃短剧客户端\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109",
       "versions": [
         {
           "version": "1.3.75",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/a54731037/HG-ios/releases/download/v1.3.75-109/Hongguo-1.3.75-109-unsigned.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/a54731037/HG-ios"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/a54731037.png?size=256"
     },
     {
       "name": "XMGO",
       "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
       "developerName": "juzinailao",
-      "subtitle": "juzinailao/XMGO",
-      "localizedDescription": "GitHub: https://github.com/juzinailao/XMGO（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "XMGO iOS 第三方喜马拉雅免费听书 App，跳过广告，直接听书",
+      "localizedDescription": "XMGO iOS 第三方喜马拉雅免费听书 App，跳过广告，直接听书\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.0",
       "versions": [
         {
           "version": "0.1.0",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-          "size": 27988910
+          "size": 27988910,
+          "localizedDescription": "项目主页：https://github.com/juzinailao/XMGO"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/juzinailao.png?size=256"
     },
     {
       "name": "OpenUU",
       "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
       "developerName": "onekb",
-      "subtitle": "onekb/OpenUU",
-      "localizedDescription": "GitHub: https://github.com/onekb/OpenUU（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "OpenUU（GitHub 开源项目，详情见项目主页）",
+      "localizedDescription": "OpenUU（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.12.1",
       "versions": [
         {
           "version": "0.12.1",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.1/OpenUU-v0.12.1-iOS-unsigned.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/onekb/OpenUU"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/onekb.png?size=256"
     },
     {
       "name": "Relay",
       "bundleIdentifier": "com.capbeard.ipasource.gideonsenku-relay",
       "developerName": "gideonsenku",
-      "subtitle": "gideonsenku/Relay",
-      "localizedDescription": "GitHub: https://github.com/gideonsenku/Relay（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "iOS App for BoxJS",
+      "localizedDescription": "iOS App for BoxJS\n\n项目主页：https://github.com/gideonsenku/Relay\n当前 Release：https://github.com/gideonsenku/Relay/releases/tag/v1.0.1",
       "versions": [
         {
           "version": "1.0.1",
           "date": "2026-11-29",
           "downloadURL": "https://github.com/gideonsenku/Relay/releases/download/v1.0.1/Relay-1.0.1.ipa",
-          "size": 4079832
+          "size": 4079832,
+          "localizedDescription": "项目主页：https://github.com/gideonsenku/Relay"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/gideonsenku.png?size=256"
     },
     {
       "name": "GestaltX",
       "bundleIdentifier": "com.capbeard.ipasource.huami1314-gestaltx",
       "developerName": "huami1314",
-      "subtitle": "huami1314/GestaltX",
-      "localizedDescription": "GitHub: https://github.com/huami1314/GestaltX（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份",
+      "localizedDescription": "MobileGestalt 编辑器（iOS 27.x），支持区域代码调整、设备预设与备份\n\n项目主页：https://github.com/huami1314/GestaltX\n当前 Release：https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
       "versions": [
         {
           "version": "1.1.1",
           "date": "2026-11-13",
           "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-          "size": 6774794
+          "size": 6774794,
+          "localizedDescription": "项目主页：https://github.com/huami1314/GestaltX"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/huami1314.png?size=256"
     },
     {
       "name": "sphere.",
       "bundleIdentifier": "com.capbeard.ipasource.gholts-sphere",
       "developerName": "gholts",
-      "subtitle": "gholts/sphere.",
-      "localizedDescription": "GitHub: https://github.com/gholts/sphere.（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "Sphere：iOS 代理后端控制 App，简洁原生设计",
+      "localizedDescription": "Sphere：iOS 代理后端控制 App，简洁原生设计\n\n项目主页：https://github.com/gholts/sphere.\n当前 Release：https://github.com/gholts/sphere./releases/tag/v1.6.2",
       "versions": [
         {
           "version": "1.6.2",
           "date": "2026-08-04",
           "downloadURL": "https://github.com/gholts/sphere./releases/download/v1.6.2/sphere-v1.6.2.ipa",
-          "size": 3603023
+          "size": 3603023,
+          "localizedDescription": "项目主页：https://github.com/gholts/sphere."
         }
-      ]
+      ],
+      "iconURL": "https://github.com/gholts.png?size=256"
     },
     {
       "name": "Clash-Dash",
       "bundleIdentifier": "com.capbeard.ipasource.nowubh-clash-dash",
       "developerName": "nowubh",
-      "subtitle": "nowubh/Clash-Dash",
-      "localizedDescription": "GitHub: https://github.com/nowubh/Clash-Dash（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "原生 SwiftUI 开发的 OpenClash/Nikki (MihomoTProxy) 管理工具",
+      "localizedDescription": "原生 SwiftUI 开发的 OpenClash/Nikki (MihomoTProxy) 管理工具\n\n项目主页：https://github.com/nowubh/Clash-Dash\n当前 Release：https://github.com/nowubh/Clash-Dash/releases/tag/v1.4.3",
       "versions": [
         {
           "version": "1.4.3",
           "date": "2025-12-23",
           "downloadURL": "https://github.com/nowubh/Clash-Dash/releases/download/v1.4.3/Clash.Dash.ipa",
-          "size": 4734393
+          "size": 4734393,
+          "localizedDescription": "项目主页：https://github.com/nowubh/Clash-Dash"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/nowubh.png?size=256"
     },
     {
       "name": "GitVault",
       "bundleIdentifier": "com.capbeard.ipasource.yfgqh-gitvault",
       "developerName": "yfgqh",
-      "subtitle": "yfgqh/gitvault",
-      "localizedDescription": "GitHub: https://github.com/yfgqh/gitvault（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "GitVault - 面向中文开发者的 GitHub 精选（SwiftUI + SwiftData）",
+      "localizedDescription": "GitVault - 面向中文开发者的 GitHub 精选（SwiftUI + SwiftData）\n\n项目主页：https://github.com/yfgqh/gitvault\n当前 Release：https://github.com/yfgqh/gitvault/releases/tag/v3.7.1",
       "versions": [
         {
           "version": "3.7.1",
           "date": "2026-11-28",
           "downloadURL": "https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
-          "size": 2677959
+          "size": 2677959,
+          "localizedDescription": "项目主页：https://github.com/yfgqh/gitvault"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/yfgqh.png?size=256"
     },
     {
       "name": "Provenance",
       "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
       "developerName": "Provenance-Emu",
-      "subtitle": "Provenance-Emu/Provenance",
-      "localizedDescription": "GitHub: https://github.com/Provenance-Emu/Provenance（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "iOS & tvOS 多模拟器前端，支持 Atari、Bandai、NEC、Nintendo、Sega、SNK、Sony…",
+      "localizedDescription": "iOS & tvOS 多模拟器前端，支持 Atari、Bandai、NEC、Nintendo、Sega、SNK、Sony 等主机系统\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha",
       "versions": [
         {
           "version": "alpha",
           "date": "2026-12-16",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/Provenance-Emu/Provenance"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/Provenance-Emu.png?size=256"
     },
     {
       "name": "Spotube",
       "bundleIdentifier": "com.capbeard.ipasource.team-spotube-spotube",
       "developerName": "team-spotube",
-      "subtitle": "team-spotube/spotube",
-      "localizedDescription": "GitHub: https://github.com/team-spotube/spotube（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "开源音乐流媒体 App，支持桌面与移动端",
+      "localizedDescription": "开源音乐流媒体 App，支持桌面与移动端\n\n项目主页：https://github.com/team-spotube/spotube\n当前 Release：https://github.com/team-spotube/spotube/releases/tag/v6.2.0",
       "versions": [
         {
           "version": "6.2.0",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
-          "size": 47659467
+          "size": 47659467,
+          "localizedDescription": "项目主页：https://github.com/team-spotube/spotube"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/team-spotube.png?size=256"
     },
     {
       "name": "PiliPalaX",
       "bundleIdentifier": "com.capbeard.ipasource.orz12-pilipalax",
       "developerName": "orz12",
-      "subtitle": "orz12/PiliPalaX",
-      "localizedDescription": "GitHub: https://github.com/orz12/PiliPalaX（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "PiliPalaX（GitHub 开源项目，详情见项目主页）",
+      "localizedDescription": "PiliPalaX（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/orz12/PiliPalaX\n当前 Release：https://github.com/orz12/PiliPalaX/releases/tag/1.1.2-beta%2B187",
       "versions": [
         {
           "version": "1.1.2-beta+187",
           "date": "2025-02-24",
           "downloadURL": "https://github.com/orz12/PiliPalaX/releases/download/1.1.2-beta%2B187/Pili-1.1.2-beta.ipa",
-          "size": 19877549
+          "size": 19877549,
+          "localizedDescription": "项目主页：https://github.com/orz12/PiliPalaX"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/orz12.png?size=256"
     },
     {
       "name": "eso",
       "bundleIdentifier": "com.capbeard.ipasource.mabdc-eso",
       "developerName": "mabDc",
-      "subtitle": "mabDc/eso",
-      "localizedDescription": "GitHub: https://github.com/mabDc/eso（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "亦搜，亦看，亦闻：漫画与小说阅读、音频与视频播放一体 App（Flutter）",
+      "localizedDescription": "亦搜，亦看，亦闻：漫画与小说阅读、音频与视频播放一体 App（Flutter）\n\n项目主页：https://github.com/mabDc/eso\n当前 Release：https://github.com/mabDc/eso/releases/tag/ESO-1.22.3-12203",
       "versions": [
         {
           "version": "1.22.3",
           "date": "2022-03-04",
           "downloadURL": "https://github.com/mabDc/eso/releases/download/ESO-1.22.3-12203/eso.ipa",
-          "size": 92856064
+          "size": 92856064,
+          "localizedDescription": "项目主页：https://github.com/mabDc/eso"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/mabDc.png?size=256"
     },
     {
       "name": "文析助手",
       "bundleIdentifier": "com.capbeard.ipasource.z7786-wenxi",
       "developerName": "z7786",
-      "subtitle": "z7786/wenxi",
-      "localizedDescription": "GitHub: https://github.com/z7786/wenxi（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "文析助手：跨平台聚合网盘解析与管理软件，支持 17 家主流网盘解析，覆盖 Android、iOS、Windows、mac…",
+      "localizedDescription": "文析助手：跨平台聚合网盘解析与管理软件，支持 17 家主流网盘解析，覆盖 Android、iOS、Windows、macOS\n\n项目主页：https://github.com/z7786/wenxi\n当前 Release：https://github.com/z7786/wenxi/releases/tag/v2.6.0%2B260",
       "versions": [
         {
           "version": "2.6.0+260",
           "date": "2026-12-05",
           "downloadURL": "https://github.com/z7786/wenxi/releases/download/v2.6.0%2B260/asterlink-2.6.0%2B260-ios-arm64-unsigned.ipa",
-          "size": 40347377
+          "size": 40347377,
+          "localizedDescription": "项目主页：https://github.com/z7786/wenxi"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/z7786.png?size=256"
     },
     {
       "name": "Selene",
       "bundleIdentifier": "com.capbeard.ipasource.moontechlab-selene",
       "developerName": "MoonTechLab",
-      "subtitle": "MoonTechLab/Selene",
-      "localizedDescription": "GitHub: https://github.com/MoonTechLab/Selene（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "以 MoonTV / Helios 为后端的客户端，支持 iOS、Android、macOS 和 Windows",
+      "localizedDescription": "以 MoonTV / Helios 为后端的客户端，支持 iOS、Android、macOS 和 Windows\n\n项目主页：https://github.com/MoonTechLab/Selene\n当前 Release：https://github.com/MoonTechLab/Selene/releases/tag/v1.6.8",
       "versions": [
         {
           "version": "1.6.8",
           "date": "2026-05-25",
           "downloadURL": "https://github.com/MoonTechLab/Selene/releases/download/v1.6.8/selene-1.6.8.ipa",
-          "size": 21844544
+          "size": 21844544,
+          "localizedDescription": "项目主页：https://github.com/MoonTechLab/Selene"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/MoonTechLab.png?size=256"
     },
     {
       "name": "随身听书",
       "bundleIdentifier": "com.capbeard.ipasource.whykang-ssts-android",
       "developerName": "whykang",
-      "subtitle": "whykang/ssts--Android",
-      "localizedDescription": "GitHub: https://github.com/whykang/ssts--Android（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "随身听书 Android 和 iOS 版——聚合听书工具，支持自定义源",
+      "localizedDescription": "随身听书 Android 和 iOS 版——聚合听书工具，支持自定义源\n\n项目主页：https://github.com/whykang/ssts--Android\n当前 Release：https://github.com/whykang/ssts--Android/releases/tag/v6.0",
       "versions": [
         {
           "version": "6.0",
           "date": "2026-12-08",
           "downloadURL": "https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa",
-          "size": 8471925
+          "size": 8471925,
+          "localizedDescription": "项目主页：https://github.com/whykang/ssts--Android"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/whykang.png?size=256"
     },
     {
       "name": "azusa-player",
       "bundleIdentifier": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
       "developerName": "lovegaoshi",
-      "subtitle": "lovegaoshi/azusa-player-mobile",
-      "localizedDescription": "GitHub: https://github.com/lovegaoshi/azusa-player-mobile（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "移动端的 B 站音乐播放器",
+      "localizedDescription": "移动端的 B 站音乐播放器\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-15",
       "versions": [
         {
           "version": "2026.12.15",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-15/APM.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/lovegaoshi/azusa-player-mobile"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/lovegaoshi.png?size=256"
     },
     {
       "name": "HGhubX",
       "bundleIdentifier": "com.capbeard.ipasource.zxsos-hghubx",
       "developerName": "zxsos",
-      "subtitle": "zxsos/HGhubX",
-      "localizedDescription": "GitHub: https://github.com/zxsos/HGhubX（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "HGhubX（GitHub 开源项目，详情见项目主页）",
+      "localizedDescription": "HGhubX（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2",
       "versions": [
         {
           "version": "3.8.2",
           "date": "2026-12-11",
           "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-          "size": 8061957
+          "size": 8061957,
+          "localizedDescription": "项目主页：https://github.com/zxsos/HGhubX"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/zxsos.png?size=256"
     },
     {
       "name": "yidaRule",
       "bundleIdentifier": "com.capbeard.ipasource.xiaohucode-yidarule",
       "developerName": "xiaohucode",
-      "subtitle": "xiaohucode/yidaRule",
-      "localizedDescription": "GitHub: https://github.com/xiaohucode/yidaRule（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "益达规则仓库",
+      "localizedDescription": "益达规则仓库\n\n项目主页：https://github.com/xiaohucode/yidaRule\n当前 Release：https://github.com/xiaohucode/yidaRule/releases/tag/1.4.4",
       "versions": [
         {
           "version": "1.4.4",
           "date": "2026-06-12",
           "downloadURL": "https://github.com/xiaohucode/yidaRule/releases/download/1.4.4/yidaApp-1.4.4-release-nosign.ipa",
-          "size": 37340273
+          "size": 37340273,
+          "localizedDescription": "项目主页：https://github.com/xiaohucode/yidaRule"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/xiaohucode.png?size=256"
     },
     {
       "name": "Hentai-Park",
       "bundleIdentifier": "com.capbeard.ipasource.twobirdsfly-hentai-park",
       "developerName": "twobirdsfly",
-      "subtitle": "twobirdsfly/Hentai-Park",
-      "localizedDescription": "GitHub: https://github.com/twobirdsfly/Hentai-Park（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
+      "localizedDescription": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.1",
       "versions": [
         {
           "version": "0.17.1",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.1/HentaiPark-0.17.1-92-ios-arm64-unsigned.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/twobirdsfly/Hentai-Park"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/twobirdsfly.png?size=256"
     },
     {
       "name": "dsh-Go",
       "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
       "developerName": "ccch1mneyyy",
-      "subtitle": "ccch1mneyyy/dsh-Go",
-      "localizedDescription": "GitHub: https://github.com/ccch1mneyyy/dsh-Go（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑",
+      "localizedDescription": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0",
       "versions": [
         {
           "version": "2.0.0",
           "date": "2026-12-15",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/ccch1mneyyy/dsh-Go"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/ccch1mneyyy.png?size=256"
     },
     {
       "name": "OneApp",
       "bundleIdentifier": "com.capbeard.ipasource.oneapp2020-oneapp",
       "developerName": "oneApp2020",
-      "subtitle": "oneApp2020/OneApp",
-      "localizedDescription": "GitHub: https://github.com/oneApp2020/OneApp（源内 bundleIdentifier 为稳定监控键，非 App 真实 Bundle ID）",
+      "subtitle": "OneApp（GitHub 开源项目，详情见项目主页）",
+      "localizedDescription": "OneApp（GitHub 开源项目，详情见项目主页）\n\n项目主页：https://github.com/oneApp2020/OneApp\n当前 Release：https://github.com/oneApp2020/OneApp/releases/tag/v2.6.3.1",
       "versions": [
         {
           "version": "2.6.3.1",
           "date": "2026-03-11",
           "downloadURL": "https://github.com/oneApp2020/OneApp/releases/download/v2.6.3.1/One_v2.6.3.1_release.ipa",
-          "size": 0
+          "size": 0,
+          "localizedDescription": "项目主页：https://github.com/oneApp2020/OneApp"
         }
-      ]
+      ],
+      "iconURL": "https://github.com/oneApp2020.png?size=256"
     }
-  ]
+  ],
+  "iconURL": "https://github.com/capbeard.png?size=256"
 }
