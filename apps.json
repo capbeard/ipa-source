@@ -1,6 +1,6 @@
 {
   "name": "capbeard IPA 源",
-  "subtitle": "GitHub 星标 IPA 项目精选（22 个）",
+  "subtitle": "GitHub 星标 IPA 项目精选（24 个）",
   "description": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "tintColor": "#3B82F6",
   "apps": [
@@ -521,6 +521,50 @@
       "tintColor": "#FF2D55",
       "screenshots": [
         "https://opengraph.githubassets.com/1/oneApp2020/OneApp"
+      ]
+    },
+    {
+      "name": "Getipa",
+      "bundleIdentifier": "com.capbeard.ipasource.sngxpro3-getipa",
+      "developerName": "sngxpro3",
+      "subtitle": "Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign ",
+      "localizedDescription": "Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro\n\n项目主页：https://github.com/sngxpro3/Getipa\n\n【最新版更新内容】\nGetipa v1.2.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-16",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.2.0/Getipa-unsigned.ipa",
+          "size": 1676667,
+          "localizedDescription": "Getipa v1.2.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro"
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/89952226?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/sngxpro3/Getipa"
+      ]
+    },
+    {
+      "name": "TrollRecorder",
+      "bundleIdentifier": "com.capbeard.ipasource.owngoal-dev-trollrecorder",
+      "developerName": "owngoal-dev",
+      "subtitle": "(i18n/CLI) Not the first, but the best phone call recorder w",
+      "localizedDescription": "(i18n/CLI) Not the first, but the best phone call recorder with TrollStore.\n\n项目主页：https://github.com/owngoal-dev/TrollRecorder\n\n【最新版更新内容】\n- 修复开启实况照片时，离开相机后实时录音可能无声的问题。\n- 支持恢复带索引的中断实时 AAC 录音。\n- 改进实时录音停止流程。\n\n------\n\n- Fixed real-time audio going silent after leaving Camera with Live Photos on.\n- Added recovery for interrupted real-time AAC recordings with an index.\n- Improved reliability when stopping real-time recordings.",
+      "versions": [
+        {
+          "version": "4.8.1-3700",
+          "date": "2026-12-14",
+          "downloadURL": "https://github.com/owngoal-dev/TrollRecorder/releases/download/v4.8.1-3700/TRApp_4.8.1-3700.tipa",
+          "size": 16388569,
+          "localizedDescription": "- 修复开启实况照片时，离开相机后实时录音可能无声的问题。\n- 支持恢复带索引的中断实时 AAC 录音。\n- 改进实时录音停止流程。\n\n------\n\n- Fixed real-time audio going silent after leaving Camera with Live Photos on.\n- Added recovery for interrupted real-time AAC recordings with an index.\n- Improved reliability when stopping real-time recordings."
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/176883745?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/owngoal-dev/TrollRecorder"
       ]
     }
   ],
