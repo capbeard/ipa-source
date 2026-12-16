@@ -50,7 +50,9 @@
       "category": "entertainment",
       "tintColor": "#FF9500",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/a54731037/HG-ios"
+        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/01-discover.jpg",
+        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/02-search.jpg",
+        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/04-player.jpg"
       ]
     },
     {
@@ -68,11 +70,12 @@
           "localizedDescription": "项目主页：https://github.com/juzinailao/XMGO"
         }
       ],
-      "iconURL": "https://github.com/juzinailao.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
       "category": "entertainment",
       "tintColor": "#34C759",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/juzinailao/XMGO"
+        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-light.jpg",
+        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-dark.jpg"
       ]
     },
     {
@@ -90,11 +93,12 @@
           "localizedDescription": "项目主页：https://github.com/onekb/OpenUU"
         }
       ],
-      "iconURL": "https://github.com/onekb.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "utilities",
       "tintColor": "#007AFF",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/onekb/OpenUU"
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
       ]
     },
     {
@@ -112,7 +116,7 @@
           "localizedDescription": "项目主页：https://github.com/gideonsenku/Relay"
         }
       ],
-      "iconURL": "https://github.com/gideonsenku.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/gideonsenku/Relay/main/icon.png",
       "category": "utilities",
       "tintColor": "#AF52DE",
       "screenshots": [
@@ -156,7 +160,7 @@
           "localizedDescription": "项目主页：https://github.com/gholts/sphere."
         }
       ],
-      "iconURL": "https://github.com/gholts.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/gholts/sphere./main/Sphere/Assets.xcassets/AppIcon.appiconset/AppIcon-iOS-Default-1024x1024@1x.png",
       "category": "utilities",
       "tintColor": "#5AC8FA",
       "screenshots": [
@@ -178,11 +182,11 @@
           "localizedDescription": "项目主页：https://github.com/nowubh/Clash-Dash"
         }
       ],
-      "iconURL": "https://github.com/nowubh.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/nowubh/Clash-Dash/main/Clash%20Dash/Assets.xcassets/AppIcon.appiconset/1024.png",
       "category": "utilities",
       "tintColor": "#FFCC00",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/nowubh/Clash-Dash"
+        "https://raw.githubusercontent.com/nowubh/Clash-Dash/main/preview.png"
       ]
     },
     {
@@ -200,11 +204,13 @@
           "localizedDescription": "项目主页：https://github.com/yfgqh/gitvault"
         }
       ],
-      "iconURL": "https://github.com/yfgqh.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/yfgqh/gitvault/main/GitVault/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "category": "developer",
       "tintColor": "#F05060",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/yfgqh/gitvault"
+        "https://raw.githubusercontent.com/yfgqh/gitvault/main/docs/screenshots/02-discover.jpg",
+        "https://raw.githubusercontent.com/yfgqh/gitvault/main/docs/screenshots/03-detail.jpg",
+        "https://raw.githubusercontent.com/yfgqh/gitvault/main/docs/screenshots/06-search.jpg"
       ]
     },
     {
@@ -222,11 +228,13 @@
           "localizedDescription": "项目主页：https://github.com/Provenance-Emu/Provenance"
         }
       ],
-      "iconURL": "https://github.com/Provenance-Emu.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
       "category": "games",
       "tintColor": "#FF9500",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/Provenance-Emu/Provenance"
+        "https://provenance-emu.com/images/mockups/iphone-snes.png",
+        "https://provenance-emu.com/images/mockups/iphone-n64.png",
+        "https://provenance-emu.com/images/mockups/iphone-psx.png"
       ]
     },
     {
@@ -270,11 +278,13 @@
           "localizedDescription": "项目主页：https://github.com/orz12/PiliPalaX"
         }
       ],
-      "iconURL": "https://github.com/orz12.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/orz12/PiliPalaX/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
       "category": "entertainment",
       "tintColor": "#007AFF",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/orz12/PiliPalaX"
+        "https://raw.githubusercontent.com/orz12/PiliPalaX/main/assets/screenshots/home.png",
+        "https://raw.githubusercontent.com/orz12/PiliPalaX/main/assets/screenshots/bangumi.png",
+        "https://raw.githubusercontent.com/orz12/PiliPalaX/main/assets/screenshots/dynamic.png"
       ]
     },
     {
@@ -292,11 +302,13 @@
           "localizedDescription": "项目主页：https://github.com/mabDc/eso"
         }
       ],
-      "iconURL": "https://github.com/mabDc.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/mabDc/eso/eso_from_gitlab/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-AppStore-1024.png",
       "category": "entertainment",
       "tintColor": "#AF52DE",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/mabDc/eso"
+        "https://raw.githubusercontent.com/mabDc/eso/eso_from_gitlab/img/shipin1.jpg",
+        "https://raw.githubusercontent.com/mabDc/eso/eso_from_gitlab/img/xinmanhua1.jpg",
+        "https://raw.githubusercontent.com/mabDc/eso/eso_from_gitlab/img/beiyou1.jpg"
       ]
     },
     {
@@ -314,11 +326,13 @@
           "localizedDescription": "项目主页：https://github.com/z7786/wenxi"
         }
       ],
-      "iconURL": "https://github.com/z7786.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/z7786/wenxi/main/docs/images/app-icon.png",
       "category": "utilities",
       "tintColor": "#FF2D55",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/z7786/wenxi"
+        "https://raw.githubusercontent.com/z7786/wenxi/main/docs/images/home-mobile.png",
+        "https://raw.githubusercontent.com/z7786/wenxi/main/docs/images/android-parse.png",
+        "https://raw.githubusercontent.com/z7786/wenxi/main/docs/images/android-downloads.png"
       ]
     },
     {
@@ -336,11 +350,13 @@
           "localizedDescription": "项目主页：https://github.com/MoonTechLab/Selene"
         }
       ],
-      "iconURL": "https://github.com/MoonTechLab.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/MoonTechLab/Selene/main/logo.jpg",
       "category": "entertainment",
       "tintColor": "#5AC8FA",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/MoonTechLab/Selene"
+        "https://raw.githubusercontent.com/MoonTechLab/Selene/main/screenshot/Screenshot_1.png",
+        "https://raw.githubusercontent.com/MoonTechLab/Selene/main/screenshot/Screenshot_2.png",
+        "https://raw.githubusercontent.com/MoonTechLab/Selene/main/screenshot/Screenshot_3.png"
       ]
     },
     {
@@ -362,7 +378,9 @@
       "category": "entertainment",
       "tintColor": "#FFCC00",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/whykang/ssts--Android"
+        "https://raw.githubusercontent.com/whykang/ssts--Android/main/docs/images/discover.jpg",
+        "https://raw.githubusercontent.com/whykang/ssts--Android/main/docs/images/library.jpg",
+        "https://raw.githubusercontent.com/whykang/ssts--Android/main/docs/images/player.jpg"
       ]
     },
     {
@@ -380,11 +398,13 @@
           "localizedDescription": "项目主页：https://github.com/lovegaoshi/azusa-player-mobile"
         }
       ],
-      "iconURL": "https://github.com/lovegaoshi.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/ios/example/Images.xcassets/AppIcon.appiconset/1024.png",
       "category": "entertainment",
       "tintColor": "#F05060",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/lovegaoshi/azusa-player-mobile"
+        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142623_APM.jpg",
+        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142629_APM.jpg",
+        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142636_APM.jpg"
       ]
     },
     {
@@ -426,11 +446,13 @@
           "localizedDescription": "项目主页：https://github.com/xiaohucode/yidaRule"
         }
       ],
-      "iconURL": "https://github.com/xiaohucode.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/xiaohucode/yidaRule/main/screenshot/logo.png",
       "category": "entertainment",
       "tintColor": "#34C759",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/xiaohucode/yidaRule"
+        "https://raw.githubusercontent.com/xiaohucode/yidaRule/main/screenshot/1.png",
+        "https://raw.githubusercontent.com/xiaohucode/yidaRule/main/screenshot/2.png",
+        "https://raw.githubusercontent.com/xiaohucode/yidaRule/main/screenshot/3.png"
       ]
     },
     {
@@ -448,11 +470,13 @@
           "localizedDescription": "项目主页：https://github.com/twobirdsfly/Hentai-Park"
         }
       ],
-      "iconURL": "https://github.com/twobirdsfly.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
       "category": "entertainment",
       "tintColor": "#007AFF",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/twobirdsfly/Hentai-Park"
+        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/home_light.jpg",
+        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/home_dark.jpg",
+        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/detail.jpg"
       ]
     },
     {
@@ -470,11 +494,11 @@
           "localizedDescription": "项目主页：https://github.com/ccch1mneyyy/dsh-Go"
         }
       ],
-      "iconURL": "https://github.com/ccch1mneyyy.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "developer",
       "tintColor": "#AF52DE",
       "screenshots": [
-        "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go"
+        "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/social-preview.png"
       ]
     },
     {
