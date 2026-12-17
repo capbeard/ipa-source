@@ -28,12 +28,12 @@ jobs:
         run: python3 scripts/update_source.py
       - name: Commit if changed
         run: |
-          if git diff --quiet apps.json; then
+          if git diff --quiet apps.json lcsign.json; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add apps.json
+          git add apps.json lcsign.json
           git commit -m "chore: update IPA source versions"
           git push
