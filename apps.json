@@ -46,7 +46,7 @@
           "localizedDescription": "## 本次更新\n\n- 修复部分剧集直接打开后停在暂停状态、点播放也没有反应的问题\n- 修复播放出错时自动重新获取播放地址后不会接着播的问题\n- 让自动恢复在反复失败时及时给出可重试的提示，不再一直卡着\n- 提升加密片源加载的稳定性"
         }
       ],
-      "iconURL": "https://github.com/a54731037.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/hg-ios.png",
       "category": "entertainment",
       "tintColor": "#FF9500",
       "screenshots": [
@@ -374,7 +374,7 @@
           "localizedDescription": "# 随身听书 6.0（Android / iOS）\r\n\r\n## 下载与电子书插件\r\n\r\n- **Android 6.0**（Android 7.0 及以上）：[ssts-v6.0.apk](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-v6.0.apk)\r\n- **iOS 6.0 插件版**（iOS 15 及以上，未签名，需自行签名安装）：[ssts-ios-6.0-unsigned.ipa](https://github.com/whykang/ssts--Android/releases/download/v6.0/ssts-ios-6.0-unsigned.ipa)\r\n- **ebook 电子书插件合集**（9 个书源供参考）：[电子书插件直链](https://gitee.com/whykan/ssxz/raw/master/ebook.zip)\r\n\r\n电子书插件导入地址：\r\n\r\n```text\r\nhttps://gitee.com/whykan/ssxz/raw/master/ebook.zip\r\n```\r\n\r\n在“插件”页选择“从网址导入”，粘贴上述地址即可；也可下载 ZIP 后从文件导入。书源可用性受网站访问限制及规则变化影响。\r\n\r\n## 新增功能\r\n\r\n- 新增**网盘支持显示电子书**，并增加**电子书插件支持**，提供 9 个电子书书源供参考。\r\n- 新增**单曲循环 / 列表循环**切换，每本书独立记忆，默认顺序播放，并支持云同步。\r\n- 新增**详细听书统计页面**，支持按书排行、24 小时时段、星期分布、连续打卡与 12 周热力图，并修复热力图星期标签对齐。\r\n- 新增**首次预缓存延迟**设置，默认播放满 2 分钟后开始；试听选书时不立刻下载，也不误删旧缓存。\r\n- 新增**外部打开 / 导入单本电子书**，支持 TXT / EPUB / PDF / MOBI / AZW3 / AZW。\r\n- 新增**书架书籍信息编辑**功能，支持编辑书名、作者和演播。\r\n\r\n## 修复与优化\r\n\r\n- 修复**本地音频与网盘章节排序错乱**，支持中文数字、全角数字、上 / 中 / 下分集、去后缀与忽略大小写。\r\n- 修复**插件版 iOS 本地文件夹无法选择**的问题。\r\n- 修复**“已下载”列表不同步书架最新封面**的问题。\r\n- 修复**定时按集关闭**播完重开后仍从上一集重播的 Bug。\r\n- 修复**Android 13 无封面时通知栏播放器背景发白**的问题。\r\n- 优化**倍速滑块与刻度对齐**，修复**安卓书签 / 已下载页居中错位**的问题。\r\n\r\n本次附件提供 Android APK 和插件版 iOS 未签名 IPA，iOS 安装前需要自行签名。"
         }
       ],
-      "iconURL": "https://github.com/whykang.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/ssts.png",
       "category": "entertainment",
       "tintColor": "#FFCC00",
       "screenshots": [
@@ -516,7 +516,7 @@
           "localizedDescription": "🚀  新版本上线啦！\r\n\r\n✨ 全新分享口令功能上线，分享体验全面升级\r\n\r\n📧 登录验证码获取异常，支持邮箱验证\r\n\r\n🎁 抽奖中奖可晒图，快乐一起分享\r\n\r\n🏷 点播内容新增限免标识，福利一眼可见\r\n\r\n👑 永久会员专属 Icon 上线，尊贵身份展示\r\n\r\n⚡️ 修复已知问题，全面提升稳定性与流畅度\r\n\r\n🛜 下载后建议断网安装，若断网仍无法安装，请前往 官网下载最新安装包。\r\n👉 获取官网方式：发送邮件至 oneapp888@pm.me联系即可📩"
         }
       ],
-      "iconURL": "https://github.com/oneApp2020.png?size=256",
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/oneapp.png",
       "category": "entertainment",
       "tintColor": "#FF2D55",
       "screenshots": [
@@ -538,7 +538,7 @@
           "localizedDescription": "Getipa v1.2.0 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro"
         }
       ],
-      "iconURL": "https://avatars.githubusercontent.com/u/89952226?v=4",
+      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "utilities",
       "tintColor": "#3B82F6",
       "screenshots": [
@@ -560,7 +560,7 @@
           "localizedDescription": "- 修复开启实况照片时，离开相机后实时录音可能无声的问题。\n- 支持恢复带索引的中断实时 AAC 录音。\n- 改进实时录音停止流程。\n\n------\n\n- Fixed real-time audio going silent after leaving Camera with Live Photos on.\n- Added recovery for interrupted real-time AAC recordings with an index.\n- Improved reliability when stopping real-time recordings."
         }
       ],
-      "iconURL": "https://avatars.githubusercontent.com/u/176883745?v=4",
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/trollrecorder.png",
       "category": "utilities",
       "tintColor": "#3B82F6",
       "screenshots": [
