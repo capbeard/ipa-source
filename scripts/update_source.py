@@ -190,7 +190,7 @@ def main():
                 notes = notes[:3000] + "\n…（更新内容较长，完整版见 Release 页面）"
             new = {
                 "version": version,
-                "date": (rel.get("published_at") or "")[:10],
+                "date": rel.get("published_at") or "",
                 "downloadURL": asset["browser_download_url"],
                 "size": asset.get("size") or 0,
                 "localizedDescription": notes
@@ -242,6 +242,55 @@ def main():
         )
     with open(APPS_JSON, "w", encoding="utf-8") as f:
         json.dump(src, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    # LCSign/ESign flat format: LCSign reads versionDate (full ISO 8601) for
+    # its "updated today" state and does not surface AltSource category or
+    # date-only values, so publish the same apps in its native shape too.
+    cat_zh = {
+        "entertainment": "影音娱乐",
+        "utilities": "实用工具",
+        "games": "游戏",
+        "developer": "开发工具",
+    }
+    lc_apps = []
+    for app in src["apps"]:
+        v = app["versions"][0]
+        date = v.get("date") or ""
+        if len(date) == 10:
+            date += "T00:00:00Z"
+        lc_apps.append(
+            {
+                "name": app["name"],
+                "type": "1",
+                "bundleIdentifier": app["bundleIdentifier"],
+                "developerName": app.get("developerName", ""),
+                "version": v["version"],
+                "versionDate": date,
+                "versionDescription": v.get("localizedDescription", ""),
+                "subtitle": app.get("subtitle", ""),
+                "localizedDescription": app.get("localizedDescription", ""),
+                "category": cat_zh.get(app.get("category", ""), "其他"),
+                "lock": "0",
+                "downloadURL": v["downloadURL"],
+                "isLanZouCloud": "0",
+                "iconURL": app.get("iconURL", ""),
+                "tintColor": app.get("tintColor", "#3B82F6").lstrip("#"),
+                "size": str(v.get("size") or 0),
+                "screenshots": app.get("screenshots", []),
+            }
+        )
+    # Newest first so today's updates sit at the top in LCSign.
+    lc_apps.sort(key=lambda a: a["versionDate"], reverse=True)
+    lc = {
+        "name": src.get("name", "ipa-source"),
+        "identifier": "capbeard.ipa-source",
+        "sourceURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/lcsign.json",
+        "sourceicon": src.get("iconURL", ""),
+        "message": src.get("description", ""),
+        "apps": lc_apps,
+    }
+    with open(os.path.join(ROOT, "lcsign.json"), "w", encoding="utf-8") as f:
+        json.dump(lc, f, ensure_ascii=False, indent=2)
         f.write("\n")
     print("changed:", "; ".join(changed) if changed else "none")
 
