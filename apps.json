@@ -1,6 +1,6 @@
 {
   "name": "capbeard IPA 源",
-  "subtitle": "GitHub 星标 IPA 项目精选（24 个）",
+  "subtitle": "GitHub 星标 IPA 项目精选（29 个）",
   "description": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "tintColor": "#3B82F6",
   "apps": [
@@ -484,14 +484,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
       "developerName": "ccch1mneyyy",
       "subtitle": "在手机上用 DeepSeek 编程助手",
-      "localizedDescription": "把 DeepSeek Harness 编程助手装进手机，可以在手机本机运行，也能遥控你的电脑干活。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.0.0\n\n【最新版更新内容】\n**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，\n…",
+      "localizedDescription": "把 DeepSeek Harness 编程助手装进手机，可以在手机本机运行，也能遥控你的电脑干活。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n当前 Release：https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v2.1.0\n\n【最新版更新内容】\n**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位\n…",
       "versions": [
         {
-          "version": "2.0.0",
-          "date": "2026-12-15T20:36:54Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 166595323,
-          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.0.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.0.0/dsh-go-2.0.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.0.0`**！这是自项目诞生以来最具里程碑意义的一次大版本跨越：DSH Go 正式从「手机上的 DSH」进化为**随身多 Agent 控制台**——一套统一、丝滑的原生交互，同时驾驭 **DSH**、**Claude Code**、**Codex** 与各类 **ACP 智能体**，甚至无需在电脑预装 DSH 即可通过 SSH 一键部署后台独立主机；与此同时，内置引擎升级至 **DSH `0.3.0-rc.2`**，全平台灵动岛与通知体系、悬浮桌宠交互、第二轮全栈续航温控以及马达分级触感均迎来全面焕新。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下，每一颗 Star 都是我们继续打磨的动力！\n\n#### 新功能\n\n- **多 Agent 后端原生切换（Claude Code / Codex / ACP 全接入）。**\n  - **按主机自由选引擎**：主机面板新增「Agent 引擎」分组，除原生 **DSH** 外，现支持直接切换驱动 **Claude Code**、**Codex**，以及 **Antigravity、Gemini、OpenCode、Qwen、Goose、Pi** 等 **ACP 智能体**，并支持接入你自己的**自定义 ACP Agent**。\n  - **检测、安装与账号登录全在 App 里完成**：引擎列表中直观展示各后端的安装与登录状态，缺依赖或未登录时可直接从面板触发安装与登录（含 Pi 账号登录与自定义端点配置），无需再切去终端手动折腾。\n  - **模型渠道与共享 API Key**：全新「模型渠道」支持一次填入地址与 API Key，自动向服务拉取可用模型列表，并共享分发给主机上所有支持的 Agent 引擎，告别逐个后端重复填 Key 的繁琐。\n  - **一脉相承的深度对话与完整会话操控**：外部 Agent 对话完整复用 DSH 原生的工具分组、折叠轮次、脚注、改动卡片、审批卡、提问卡与活动条，并在此基础上原生提供：**模型选择、权限模式、推理强度（Effort）、斜杠命令（未开聊前即可预览选用）、计划审阅（Plan Review）、子代理谱系树与代理间消息、后台任务、目标（Goals）、MCP 开关、上下文压缩（Compact）、会话重命名、用量与额度限速查询、运行中插话或排队发送，以及「换个 Agent 接着做」无缝交接**。\n  - **独立主机终端与后台保活**：在非 DSH 对话中也能直接按工作目录打开主机终端；侧边栏随所选引擎自动列出对应后端的历史对话，切出 App 后会话继续在主机端持续运行不中断。\n- **电脑端独立 Agent 主机一键部署（不装 DSH 也能用）。**\n  - 手机通过 SSH 连上任意电脑后，可直接在 App 内一键安装并后台拉起独立 Agent 主机，无需先在电脑配置 DSH 环境，并支持按电脑独立开关。\n  - **服务级稳定守护**：已安装的独立主机支持**开机自启**、**异常崩溃自动拉起**以及**空闲时自动更新（新版拉起失败自动回滚上一版本）**，长期挂机省心可靠。\n- **内置引擎升级至 DSH `0.3.0-rc.2`。**\n  - 全面升级内置 DSH 运行时至 `0.3.0-rc.2`（Android 运行时升至 `r17`），同步更新官方插件槽位目录及 Android / iOS / 鸿蒙三端兼容基线，完整承接最新内核生态。\n- **全平台灵动岛与会话完成/失败通知体系。**\n  - 统一 **iOS ActivityKit 灵动岛**、**Android 16 实时更新**、**小米 HyperOS 焦点通知** 与 **App 内横幅** 的全生命周期体验：多会话并发状态更精准，等待审批实时突出提醒，锁屏隐私策略保持一致。\n  - 细分会话「完成」与「失败」提醒通道并杜绝重复响铃，通知设置页新增状态诊断、权限引导与**「发送测试通知」**按钮，一测便知当前系统通知是否就绪。\n- **悬浮桌宠体验全面进阶。**\n  - **结果提醒更醒目**：桌宠悬浮在 App 外时，任务完成或出错的气泡现在自带弹性回弹与二次轻顶提示，配合通知级完成/出错音效与清晰震动（完成两下、出错三下），且气泡至少停留 15 秒，不再轻易错过（完整遵守系统静音/勿扰与 App 内声音触感开关）。\n  - **鲜活待机、点按唤醒与贴边探头**：变淡状态下动画不再冻结（像素宠物照播待机小动作、伙伴维持柔和帧率），点按/拖拽/长按悬浮窗都能把她叫醒，切出 App 后延长至 5 分钟未碰才入睡；新增**「闲着时变淡」**开关，空闲 30 秒时像素宠物与伙伴均会自动缩进贴边一半探头张望。\n- **自定义 MCP 高级设置全面原生化。**\n  - 无论是主机自带、手动新增还是导入的 MCP 服务器，现在全部可在 App 原生界面配置**工具加载方式、启动/调用/关闭超时、断线重连策略**以及 OAuth 服务器超时项；清空重连子项时精准回退默认值，真正告别切网页改配置。\n\n#### 优化\n\n- **第二轮全栈性能、温控与续航专项优化。**\n  - 精细收紧息屏唤醒锁持有范围（仅在安装、启动、活跃对话、手机任务与下载期持有），消除空闲常驻耗电与 120 Hz 锁频开销。\n  - \n…（更新内容较长，完整版见 Release 页面）"
+          "version": "2.1.0",
+          "date": "2026-12-17T08:08:35Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
+          "size": 167368416,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.1.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.1.0/dsh-go-2.1.0-arm64.apk).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\n### 中文\n\n欢迎来到 **DSH Go `2.1.0`**！本次版本带来两大重磅里程碑：**蜂巢 / 蜂群多 Agent 协作模式（Agent Hive）**与 **Windows 桌面端客户端**。\n\n**什么是蜂巢 / 蜂群模式？** 在 `2.0.0` 打通多 Agent 后端的基础上，`2.1.0` 让不同引擎的 Agent 不再各自为战：无论是 **DSH**、**Claude Code**、**Codex** 还是各类 **ACP 智能体**，在蜂巢里彼此地位平等、没有固定中心总管——它们可以在同一台主机上，也可以**跨手机与多台电脑**直接互相提问、留言，甚至被你拉进同一个群里组成「蜂群」协同攻坚，而你在手机或电脑上能实时看到全过程、随时插话或拍板。\n\n如果 DSH Go 帮到了你，欢迎去 [GitHub 给仓库点一颗 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下！\n\n#### 新功能\n\n- **蜂巢 / 蜂群（Agent Hive）多 Agent 协同工作流。**\n  - **一键拉群与两种协作方式**：随时挑选多位同机或跨设备的 Agent 拉一个群，说明你想做成的目标，支持两种模式——**「分工做」**（由指定开头成员拆解任务到群看板，其余空闲 Agent 自动认领、推进步骤并登记产出文件，全部做完后自动复核整体结果）与**「各想各的」**（成员互不可见各自独立作答，全部答完后自动汇总合成结论）。\n  - **独立复核与自由互问**：单聊里可以随时点**「叫别的 Agent 看看」**，请另一个 Agent 独立审一遍刚完成的改动并带回意见；群内支持 `@成员` 定向叫醒、结构化 Peer 消息气泡与图片/文件附件共享。\n  - **分席位权限与集中审批（「等你决定」）**：开群时可为每位成员单独设定权限模式（**每次询问 / 自动编辑 / 计划 / 只读 / 全部放行**），进群后随时调整；各成员触发的操作审批与提问集中汇总到「等你决定」，支持一键全部允许本次、本房间放行或说明原因拒绝。\n  - **跨设备蜂群互通与全局视图**：打开「和其他设备互通」后，手机作为加密流中继把多台电脑上的 Agent 拉进同一座蜂巢，某台设备短暂离线回来仍可接续推进；配套蜂巢地图、房间对话、看板、动态时间轴以及伙伴联动感知，连接老版主机时自动平滑回退既有会话路径。\n- **全新 Windows 桌面端客户端（`dsh-go-windows-x64-2.1.0.zip`）。**\n  - **开箱即用的原生桌面体验**：内置 Node 22 与 VC++ 运行库，解压即用；提供首启引导（自动扫描本机可用 Agent 并引导连接手机）、侧栏 Agent 引擎切换、自定义窗口控制与收进系统托盘后台保活、桌面音效提示、右键快捷菜单与快捷键（`Ctrl+K` 搜索、`Ctrl+/` 快捷键表）以及桌面端玻璃材质渲染性能专项优化。\n  - **加密局域网直连网关与手机配对**：内置基于 Noise IK 协议的桌面加密网关与局域网发现，支持一键提权添加 Windows 防火墙专用网络放行规则；手机版 DSH Go 在远程页扫码即可安全配对电脑，直接在跨设备蜂巢中调用电脑端 Agent。\n\n#### 修复\n\n- **状态宠物 AOT 稳定性修复**：修复 Dart AOT 编译下 `petPendingProvider` 在特定路径可能触发空指针解引用的问题。\n- **多后端通道与跨端细节打磨**：修复远端 `AgentChannel` 连接老版无 Hive Feed 主机时的 `attach`/`detach` 竞态问题，完善主机切换面板、远程电脑配对分组与跨端布局表现。\n\n### English\n\nWelcome to **DSH Go `2.1.0`**! This release introduces two major milestones: **Agent Hive (swarm-style multi-agent collaboration)** and the **Windows Desktop app**.\n\n**What is Agent Hive?** Building on `2.0.0`'s multi-backend foundation, `2.1.0` lets **DSH**, **Claude Code**, **Codex**, and **ACP agents** work together as peers with no single boss agent — on the same computer or **across your phone and multiple computers**. Agents can ask each other questions, leave notes, or join a shared room to tackle a goal as a coordinated swarm while you follow every step, steer the conversation, and stay in control of approvals.\n\nIf DSH Go helps your workflow, please consider [giving the reposi\n…（更新内容较长，完整版见 Release 页面）"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
@@ -565,6 +565,116 @@
       "tintColor": "#3B82F6",
       "screenshots": [
         "https://opengraph.githubassets.com/1/owngoal-dev/TrollRecorder"
+      ]
+    },
+    {
+      "name": "piko",
+      "bundleIdentifier": "com.capbeard.ipasource.nihildigit-piko",
+      "developerName": "NihilDigit",
+      "subtitle": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-perfor",
+      "localizedDescription": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client\n\n项目主页：https://github.com/NihilDigit/piko\n\n【最新版更新内容】\n修复 iOS 播放闪退与 macOS 播放窗口无响应、调整窗口大小崩溃等问题，新增已关注分享管理与 Android 视频画面双指缩放。\n\n## 修复\n\n- 修复 iOS 端内置播放器在解析音轨或字幕语言名称时触发闪退的问题。\n- 修复 macOS 端打开内置播放器时偶发界面无响应的问题（#72 @YSoung99），以及拖拽调整播放窗口大小时偶发崩溃的问题。\n- 修复部分网络请求在提前取消或移交响应体时连接回收异常的问题。\n\n## 变化\n\n- **已关注的分享**：分享预览面板支持关注或取消关注他人分享；「我的分享」页新增「已关注」列表，支持集中查看并通过「在网盘中显示」一键定位已保存的文件或目录。\n- **Android 视频画面缩放**：Android 主播放器支持双指捏合在 1x 至 4x 之间缩放画面，放大后单指拖动可平移画面，并可通过底部「还原画面」按钮一键复位（#70 @Jwlmn）。\n- **iOS 27.2 SDK 与折叠屏适配**：iOS 安装包升级至 iOS 27.2 SDK 构建，支持在 iPhone Duo 展开状态下全屏运行自适应界面与内置播放器。\n\n## 下载\n\n| 系统 | 安装包 | 便携版与其他架构 |\n|---|---|---|\n| **Android** | [piko-1.7.1-arm64-v8a.apk](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-arm64-v8a.apk)（绝大多数手机、平板） | [通用包 universal](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-universal.apk)、[旧 32 位 armeabi-v7a](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-armeabi-v7a.apk)、[模拟器 x86_64](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-x86_64.apk) |\n| **Windows** | [piko-windows-x64-1.7.1.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.msi)（Intel / AMD）<br>[piko-windows-arm64-1.7.1.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.msi)（ARM 骁龙等） | [x64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.7z)<br>[ARM64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.7z) |\n| **macOS**（实验性）\n…",
+      "versions": [
+        {
+          "version": "1.7.1",
+          "date": "2026-12-07T20:01:14Z",
+          "downloadURL": "https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-ios-arm64-1.7.1.ipa",
+          "size": 28979681,
+          "localizedDescription": "修复 iOS 播放闪退与 macOS 播放窗口无响应、调整窗口大小崩溃等问题，新增已关注分享管理与 Android 视频画面双指缩放。\n\n## 修复\n\n- 修复 iOS 端内置播放器在解析音轨或字幕语言名称时触发闪退的问题。\n- 修复 macOS 端打开内置播放器时偶发界面无响应的问题（#72 @YSoung99），以及拖拽调整播放窗口大小时偶发崩溃的问题。\n- 修复部分网络请求在提前取消或移交响应体时连接回收异常的问题。\n\n## 变化\n\n- **已关注的分享**：分享预览面板支持关注或取消关注他人分享；「我的分享」页新增「已关注」列表，支持集中查看并通过「在网盘中显示」一键定位已保存的文件或目录。\n- **Android 视频画面缩放**：Android 主播放器支持双指捏合在 1x 至 4x 之间缩放画面，放大后单指拖动可平移画面，并可通过底部「还原画面」按钮一键复位（#70 @Jwlmn）。\n- **iOS 27.2 SDK 与折叠屏适配**：iOS 安装包升级至 iOS 27.2 SDK 构建，支持在 iPhone Duo 展开状态下全屏运行自适应界面与内置播放器。\n\n## 下载\n\n| 系统 | 安装包 | 便携版与其他架构 |\n|---|---|---|\n| **Android** | [piko-1.7.1-arm64-v8a.apk](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-arm64-v8a.apk)（绝大多数手机、平板） | [通用包 universal](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-universal.apk)、[旧 32 位 armeabi-v7a](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-armeabi-v7a.apk)、[模拟器 x86_64](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-1.7.1-x86_64.apk) |\n| **Windows** | [piko-windows-x64-1.7.1.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.msi)（Intel / AMD）<br>[piko-windows-arm64-1.7.1.msi](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.msi)（ARM 骁龙等） | [x64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-x64-1.7.1.7z)<br>[ARM64 便携版 .7z](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-windows-arm64-1.7.1.7z) |\n| **macOS**（实验性） | [piko-macos-arm64-1.7.1.dmg](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-macos-arm64-1.7.1.dmg)（Apple 芯片，macOS 12+） | — |\n| **Linux**（实验性） | [piko-linux-x64-1.7.1.AppImage](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-linux-x64-1.7.1.AppImage)（x64，glibc 2.38+） | — |\n| **iOS / iPadOS**（实验性） | [piko-ios-arm64-1.7.1.ipa](https://github.com/NihilDigit/piko/releases/download/v1.7.1/piko-ios-arm64-1.7.1.ipa)（iOS 15+，未签名侧载包） | — |\n\n- **Windows**：`.msi` 装入当前用户目录免管理员权限，`.7z` 解压运行 `Piko.exe`（Win10 可用 [NanaZip](https://apps.microsoft.com/detail/9n8g7tscl18r)），均支持应用内更新；首次遇到 SmartScreen 拦截请选择「更多信息 → 仍要运行」。\n- **macOS**：支持应用内更新；安装包未经公证，首次打开被拦截时请在「系统设置 → 隐私与安全性」中选择「仍要打开」。\n- **Linux**：需 Ubuntu 24.04、Debian 13、Fedora 39 或更新系统及硬件 OpenGL 驱动，`chmod +x` 后直接运行，支持应用内更新。\n- **iOS / iPadOS**：未签名包需通过 AltStore、SideStore、Sideloadly 或 TrollStore 等工具自签侧载安装，更新时下载新 `.ipa` 覆盖侧载。\n\n<details>\n<summary>应用内更新文件与完整性校验说明</summary>\n\n**其余附件无需手动下载**：`-app.zip`、`-image.zip`、`-files.json`、`-from-<旧版本>.zip`、`.AppImage.zsync` 与 `release.json` 供应用内更新使用，`linux-x64-<版本>.tar.gz` 供发行版打包，`mapping.txt` 用于还原崩溃堆栈。\n\n附件均由 GitHub Actions 基于本 tag 构建，Android APK 经过签名：\n\n- 校验和：`SHA256SUMS.txt`\n- 构建来源：`gh attestation verify <文件> --repo NihilDigit/piko`\n- SLSA Build L3：`slsa-verifier verify-artifact <文件> --provenance-path multiple.intoto.jsonl --source-uri github.com/NihilDigit/piko`\n\n</details>"
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/49825792?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/NihilDigit/piko"
+      ]
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
+      "developerName": "margbug01",
+      "subtitle": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
+      "localizedDescription": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.1-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.1-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音多视频网格、红果双频道与直播优化** Android 手机与平板端抖音「推荐」页新增多视频网格与沉浸单列双视图切换，网格卡片支持长按标记「不感兴趣」（#936）。Android 手机、Android TV 与 iOS 端红果短剧拆分为独立「刷剧」上下滑短剧流与「推荐」多列发现网格双频道（#935）。优化 Android 红果横屏分享面板为紧凑单行与可滚动正文，并在播放器顶部预留边缘手势排除区避免下拉系统通知栏误切集（#882）。红果「我的追剧」支持自动同步同系列观看历史中的最新季最新集进度（#937）；MyLive 聚合直播 Twitch 源完整接入海外代理路由（#940）；补齐 Android 端抖音直播间 `live.douyin.com` 域登录 Cookie 补种与退出清理，并新增直播弹幕确认诊断日志（#864）。\n- **Android 解码降档、平板布局与横屏锁定** 修复 MTK 平板等设备抖音推荐流「智能」清晰度遇到 `code=4001` 或超规格编码（如 H.264 High@L5.2）后原地重建反复失败的问题：首次超限立即按短边降档至兼容清晰度，重建前释放旧 Surface 消除解码器竞态（#930）。修复竖屏平板沿用 TV / 侧栏布局导致界面错乱的问题：竖屏平板自动切换触屏底栏，并在设置中新增「界面模式」手动选择（#898）。开启「锁定横屏 / 默认横屏」后，退出长视频或直播全屏保持横屏不再切回竖屏（#929）。修复 32 位安装包在 64 位设备上设置页、诊断页与自更新误报 64 位架构的问题，改为按当前运行 APK 真实 ABI 识别（#934）。\n- **Android TV 插件市场与播放交互** Android TV「设置 → 平台与账号」新增遥控器友好的「插件市场」管理入口，并动态同步已安装阅读类插件入口与路由（#932）。央视直播与网络电台插件列表点击直入播放页自动开播，TV 端播放页「简介」栏保留节目单（#931）。Android TV 红果短剧连播换集不再自动弹出右下角剧名与集数浮层，改为仅在按 `← / 菜单` 键时手动呼出（#886 #910）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+      "versions": [
+        {
+          "version": "mobile-v0.4.1",
+          "date": "2026-12-17T04:22:15Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.1/mydouyin-ios-0.4.1-unsigned.ipa",
+          "size": 19113654,
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.1-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.1-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音多视频网格、红果双频道与直播优化** Android 手机与平板端抖音「推荐」页新增多视频网格与沉浸单列双视图切换，网格卡片支持长按标记「不感兴趣」（#936）。Android 手机、Android TV 与 iOS 端红果短剧拆分为独立「刷剧」上下滑短剧流与「推荐」多列发现网格双频道（#935）。优化 Android 红果横屏分享面板为紧凑单行与可滚动正文，并在播放器顶部预留边缘手势排除区避免下拉系统通知栏误切集（#882）。红果「我的追剧」支持自动同步同系列观看历史中的最新季最新集进度（#937）；MyLive 聚合直播 Twitch 源完整接入海外代理路由（#940）；补齐 Android 端抖音直播间 `live.douyin.com` 域登录 Cookie 补种与退出清理，并新增直播弹幕确认诊断日志（#864）。\n- **Android 解码降档、平板布局与横屏锁定** 修复 MTK 平板等设备抖音推荐流「智能」清晰度遇到 `code=4001` 或超规格编码（如 H.264 High@L5.2）后原地重建反复失败的问题：首次超限立即按短边降档至兼容清晰度，重建前释放旧 Surface 消除解码器竞态（#930）。修复竖屏平板沿用 TV / 侧栏布局导致界面错乱的问题：竖屏平板自动切换触屏底栏，并在设置中新增「界面模式」手动选择（#898）。开启「锁定横屏 / 默认横屏」后，退出长视频或直播全屏保持横屏不再切回竖屏（#929）。修复 32 位安装包在 64 位设备上设置页、诊断页与自更新误报 64 位架构的问题，改为按当前运行 APK 真实 ABI 识别（#934）。\n- **Android TV 插件市场与播放交互** Android TV「设置 → 平台与账号」新增遥控器友好的「插件市场」管理入口，并动态同步已安装阅读类插件入口与路由（#932）。央视直播与网络电台插件列表点击直入播放页自动开播，TV 端播放页「简介」栏保留节目单（#931）。Android TV 红果短剧连播换集不再自动弹出右下角剧名与集数浮层，改为仅在按 `← / 菜单` 键时手动呼出（#886 #910）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`"
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
+      ]
+    },
+    {
+      "name": "KMusic",
+      "bundleIdentifier": "com.capbeard.ipasource.mac-xk-kmusic",
+      "developerName": "Mac-XK",
+      "subtitle": "一款基于 SwiftUI 开发的多源音乐聚合播放器，支持 iOS/macOS 平台。",
+      "localizedDescription": "一款基于 SwiftUI 开发的多源音乐聚合播放器，支持 iOS/macOS 平台。\n\n项目主页：https://github.com/Mac-XK/KMusic\n\n【最新版更新内容】\n- 优化增加各种问题",
+      "versions": [
+        {
+          "version": "歌一刀2.3.0",
+          "date": "2026-03-12T08:39:59Z",
+          "downloadURL": "https://github.com/Mac-XK/KMusic/releases/download/%E6%AD%8C%E4%B8%80%E5%88%802.3.0/_2.3.0_22.2.ipa",
+          "size": 3836900,
+          "localizedDescription": "- 优化增加各种问题"
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/51245638?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/Mac-XK/KMusic"
+      ]
+    },
+    {
+      "name": "BiliSponsorBlock-ios",
+      "bundleIdentifier": "com.capbeard.ipasource.lcmovie-bilisponsorblock-ios",
+      "developerName": "lcmovie",
+      "subtitle": "官方哔哩哔哩 iOS App 的 SponsorBlock 空降助手插件",
+      "localizedDescription": "官方哔哩哔哩 iOS App 的 SponsorBlock 空降助手插件\n\n项目主页：https://github.com/lcmovie/BiliSponsorBlock-ios\n\n【最新版更新内容】\n## ✨ 主要更新\r\n\r\n### 片段跳过\r\n- 使用上游 BilibiliSponsorBlock 的片段数据。\r\n- 支持按分类设置总是跳过、每次播放跳过一次、手动跳过、仅显示或禁用。\r\n- 优化半屏、横屏全屏及竖屏播放器适配。\r\n- 优化手动拖动进度后的跳过恢复逻辑。\r\n- 自动跳过后显示提示，支持点击撤销。\r\n- 在进度条中显示片段标记，弹出控制条的标记随控制条显示和收起。\r\n\r\n### 片段提交\r\n- 新增参考 PiliPlus 交互设计的片段提交面板。\r\n- 支持添加多个片段、取当前播放时间、手动编辑时间、选择分类与动作、预览及确认提交。\r\n- 提交按钮随播放器控制菜单显示和收起，减少对视频画面的遮挡。\r\n\r\n### 设置与更新\r\n- 优化设置入口、字体、颜色、间距及开关布局。\r\n- 空降助手入口仅显示在主设置页面顶部。\r\n- 新增 GitHub 稳定发行版更新提醒，支持手动检查。\r\n- 保留跳过次数、节省时间统计及个人提交身份。\r\n- 项目链接统一显示为“本项目地址”和“上游地址”。\r\n\r\n## 📦 安装方式\r\n\r\n1. 下载 `BiliSponsorBlock-v2.0.0.dylib`。\r\n2. 移除旧版插件注入项，只保留本版本。\r\n3. 沿用原来的注入、重签名和安装方式。\r\n4. 重启 App，在「设置 → 空降助手 → 版本号」确认显示 `2.0.0`。\r\n\r\n或自签安装bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa\r\n\r\n升级无需清除 App 数据。完整发行包内附安装说明及 SHA-256 校验信息。\r\n\r\n## 📱 适配说明\r\n\r\n- 架构：ARM64\r\n- 最低系统：iOS 15.0\r\n- 主要适配版本：哔哩哔哩 iOS 9.0.0及以后；哔哩哔哩国际版 v6.3.0及以后（原白哔哩不支持）\r\n\r\n静音和整片标记可提交，当前版本不自动执行静音或整片拦截。\r\n\r\n## 🙏 致谢\r\n\r\n- [BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)：上游项目与片段数据服务。\r\n- [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)：空降助手交互与提交方案参考。",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-10-19T07:09:39Z",
+          "downloadURL": "https://github.com/lcmovie/BiliSponsorBlock-ios/releases/download/v2.0.0/bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa",
+          "size": 279835183,
+          "localizedDescription": "## ✨ 主要更新\r\n\r\n### 片段跳过\r\n- 使用上游 BilibiliSponsorBlock 的片段数据。\r\n- 支持按分类设置总是跳过、每次播放跳过一次、手动跳过、仅显示或禁用。\r\n- 优化半屏、横屏全屏及竖屏播放器适配。\r\n- 优化手动拖动进度后的跳过恢复逻辑。\r\n- 自动跳过后显示提示，支持点击撤销。\r\n- 在进度条中显示片段标记，弹出控制条的标记随控制条显示和收起。\r\n\r\n### 片段提交\r\n- 新增参考 PiliPlus 交互设计的片段提交面板。\r\n- 支持添加多个片段、取当前播放时间、手动编辑时间、选择分类与动作、预览及确认提交。\r\n- 提交按钮随播放器控制菜单显示和收起，减少对视频画面的遮挡。\r\n\r\n### 设置与更新\r\n- 优化设置入口、字体、颜色、间距及开关布局。\r\n- 空降助手入口仅显示在主设置页面顶部。\r\n- 新增 GitHub 稳定发行版更新提醒，支持手动检查。\r\n- 保留跳过次数、节省时间统计及个人提交身份。\r\n- 项目链接统一显示为“本项目地址”和“上游地址”。\r\n\r\n## 📦 安装方式\r\n\r\n1. 下载 `BiliSponsorBlock-v2.0.0.dylib`。\r\n2. 移除旧版插件注入项，只保留本版本。\r\n3. 沿用原来的注入、重签名和安装方式。\r\n4. 重启 App，在「设置 → 空降助手 → 版本号」确认显示 `2.0.0`。\r\n\r\n或自签安装bili-9.10.0-BiliSponsorBlock.V2.0.0.ipa\r\n\r\n升级无需清除 App 数据。完整发行包内附安装说明及 SHA-256 校验信息。\r\n\r\n## 📱 适配说明\r\n\r\n- 架构：ARM64\r\n- 最低系统：iOS 15.0\r\n- 主要适配版本：哔哩哔哩 iOS 9.0.0及以后；哔哩哔哩国际版 v6.3.0及以后（原白哔哩不支持）\r\n\r\n静音和整片标记可提交，当前版本不自动执行静音或整片拦截。\r\n\r\n## 🙏 致谢\r\n\r\n- [BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock)：上游项目与片段数据服务。\r\n- [PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus)：空降助手交互与提交方案参考。"
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/78411179?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/lcmovie/BiliSponsorBlock-ios"
+      ]
+    },
+    {
+      "name": "Facet",
+      "bundleIdentifier": "com.capbeard.ipasource.huami1314-facet",
+      "developerName": "huami1314",
+      "subtitle": "iOS Wallet card face, status bar & system customization util",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)\n\n项目主页：https://github.com/huami1314/Facet\n\n【最新版更新内容】\nEnglish | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page.",
+      "versions": [
+        {
+          "version": "0.2.5",
+          "date": "2026-12-16T08:44:08Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.2.5/Facet_0.2.5.ipa",
+          "size": 1621341,
+          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.2.5/CHANGELOG_ZH-CN.md)\n\n### Improved\n\n- **Auto-activate Sandbox Token**: Opening **About → Sandbox Token (blobswap)** now automatically activates and refreshes the transferable sandbox-extension token in the background once per session (without overwriting your clipboard or showing a popup), so you don't need to tap Activate every time you revisit the page."
+        }
+      ],
+      "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
+      "category": "utilities",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/huami1314/Facet"
       ]
     }
   ],
