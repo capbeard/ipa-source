@@ -253,11 +253,27 @@ def main():
         "developer": "开发工具",
     }
     lc_apps = []
+    # LCSign shows no per-app updated badge or category label, so carry both
+    # in the subtitle prefix. "Today" is the owner's timezone (UTC+7).
+    import datetime
+
+    today_vn = (
+        datetime.datetime.now(datetime.timezone.utc)
+        + datetime.timedelta(hours=7)
+    ).date()
     for app in src["apps"]:
         v = app["versions"][0]
         date = v.get("date") or ""
         if len(date) == 10:
             date += "T00:00:00Z"
+        updated_today = False
+        try:
+            dt = datetime.datetime.fromisoformat(date.replace("Z", "+00:00"))
+            updated_today = (dt + datetime.timedelta(hours=7)).date() == today_vn
+        except ValueError:
+            pass
+        cat = cat_zh.get(app.get("category", ""), "其他")
+        prefix = f"【今日更新 · {cat}】" if updated_today else f"【{cat}】"
         lc_apps.append(
             {
                 "name": app["name"],
@@ -267,9 +283,9 @@ def main():
                 "version": v["version"],
                 "versionDate": date,
                 "versionDescription": v.get("localizedDescription", ""),
-                "subtitle": app.get("subtitle", ""),
-                "localizedDescription": app.get("localizedDescription", ""),
-                "category": cat_zh.get(app.get("category", ""), "其他"),
+                "subtitle": prefix + app.get("subtitle", ""),
+                "localizedDescription": prefix + app.get("localizedDescription", ""),
+                "category": cat,
                 "lock": "0",
                 "downloadURL": v["downloadURL"],
                 "isLanZouCloud": "0",
