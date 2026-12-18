@@ -6,6 +6,50 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "MyDouyin",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
+      "developerName": "margbug01",
+      "version": "mobile-v0.4.4",
+      "versionDate": "2026-12-18T12:24:58Z",
+      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.4-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.4-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **YouTube 全套进阶体验、直播 SABR 切流与 Twitch 去广告提速** Android 手机与 TV 端 YouTube 全面落地：媒体库个人播放列表支持横滑分页与队列播放、搜索按上传时间/排序/类型筛选、订阅页「隐藏 Shorts」（跨重启保留）与单频道筛选、手机与 TV 拖动进度条实时雪碧图预览、YouTube **空降助手（SponsorBlock）** 自动跳过赞助/片头/片尾与进度条标色（支持 5 秒内一键/OK 撤销）、推荐「不感兴趣 / 不看此频道」及观看记录单条删除与清空（#758）；同步修复 YouTube 评论区 `HTTP 403`（#1027）与 YouTube 直播 403 改走签名 SABR。Twitch 直播同步切换 `popout` 令牌消除开屏广告并预连接 Usher 提速进房（#1025）。\n- **Android 手机抖音横屏观看、浅色主题修复与红果 / 番茄 / 电台美化** Android 手机抖音「推荐」单列流新增「横屏 / 竖屏」按钮、横屏态「锁定横屏」与设置项「横屏视频自动横屏播放」（兼容多窗口与固定方向，#1021）；修复浅色主题下 `PhoneText` 覆掉黑色视频舞台白字导致作者名与右侧计数深灰糊底的问题，并将浅色评论/更多/选集面板底色改为不透明（#1022）。Android 红果短剧底栏「画质倍速」改名「播放设置」并补齐弹幕开关与样式设置，评论面板新增「弹幕」查看标签（支持点击跳转时间点，#1019）；红果多端进度同步改为最靠前进度优先防倒退（#1026）。修复 Android 番茄小说预取第 2 章原位替换因 Compose 记忆局部函数引用 `::turn` 导致跨章翻页跳过第 2 章的 Bug（#1012）；Android 网络收音机新增仿 PC 风格的 `PhoneRadioStage` 氛围渐变与呼吸光环卡片舞台告别纯黑底（#1011）。\n- **Android TV 红果题材筛选、MTK 竖屏防分裂、换集提速与 B 站刷新修复** Android TV 红果「推荐」页新增 PC 同源横排可滚动题材分类筛选栏并完整适配遥控器方向键焦点（#1052）；红果自动换集改为提前将下一集排入 ExoPlayer 列表预缓冲减少 3–7 秒起播卡顿并防闪封面（#1028）。新增 `DecoderSizeWatch` 按视频真实方向校验解码器 `isSizeSupported(w, h)`，修复旧款 Sony MTK 电视硬解被 Media3 倒转放行 `1080×1920` 竖屏导致画面横向分裂双屏的问题（#1030）。修复 Android TV 误切「触屏模式」后二级选择弹窗遥控器焦点卡死在底层列表无法切回 TV 模式的 Bug（#1029）。修复 B 站首页空 cursor 刷新重置 `fresh_idx` 导致反复刷出重复视频的问题（#1034）。同步隔离 `mp4_opus` 构建标签保持 iOS / Android 内核零桌面依赖，并内置小红书 `v0.2.5` 与微信读书 `v0.2.5` 最新修复（#1023 #1051）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+      "subtitle": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
+      "localizedDescription": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.4-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.4-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **YouTube 全套进阶体验、直播 SABR 切流与 Twitch 去广告提速** Android 手机与 TV 端 YouTube 全面落地：媒体库个人播放列表支持横滑分页与队列播放、搜索按上传时间/排序/类型筛选、订阅页「隐藏 Shorts」（跨重启保留）与单频道筛选、手机与 TV 拖动进度条实时雪碧图预览、YouTube **空降助手（SponsorBlock）** 自动跳过赞助/片头/片尾与进度条标色（支持 5 秒内一键/OK 撤销）、推荐「不感兴趣 / 不看此频道」及观看记录单条删除与清空（#758）；同步修复 YouTube 评论区 `HTTP 403`（#1027）与 YouTube 直播 403 改走签名 SABR。Twitch 直播同步切换 `popout` 令牌消除开屏广告并预连接 Usher 提速进房（#1025）。\n- **Android 手机抖音横屏观看、浅色主题修复与红果 / 番茄 / 电台美化** Android 手机抖音「推荐」单列流新增「横屏 / 竖屏」按钮、横屏态「锁定横屏」与设置项「横屏视频自动横屏播放」（兼容多窗口与固定方向，#1021）；修复浅色主题下 `PhoneText` 覆掉黑色视频舞台白字导致作者名与右侧计数深灰糊底的问题，并将浅色评论/更多/选集面板底色改为不透明（#1022）。Android 红果短剧底栏「画质倍速」改名「播放设置」并补齐弹幕开关与样式设置，评论面板新增「弹幕」查看标签（支持点击跳转时间点，#1019）；红果多端进度同步改为最靠前进度优先防倒退（#1026）。修复 Android 番茄小说预取第 2 章原位替换因 Compose 记忆局部函数引用 `::turn` 导致跨章翻页跳过第 2 章的 Bug（#1012）；Android 网络收音机新增仿 PC 风格的 `PhoneRadioStage` 氛围渐变与呼吸光环卡片舞台告别纯黑底（#1011）。\n- **Android TV 红果题材筛选、MTK 竖屏防分裂、换集提速与 B 站刷新修复** Android TV 红果「推荐」页新增 PC 同源横排可滚动题材分类筛选栏并完整适配遥控器方向键焦点（#1052）；红果自动换集改为提前将下一集排入 ExoPlayer 列表预缓冲减少 3–7 秒起播卡顿并防闪封面（#1028）。新增 `DecoderSizeWatch` 按视频真实方向校验解码器 `isSizeSupported(w, h)`，修复旧款 Sony MTK 电视硬解被 Media3 倒转放行 `1080×1920` 竖屏导致画面横向分裂双屏的问题（#1030）。修复 An\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.4/mydouyin-ios-0.4.4-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
+      "tintColor": "3B82F6",
+      "size": "19406503",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
+      ]
+    },
+    {
+      "name": "Hentai-Park",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.twobirdsfly-hentai-park",
+      "developerName": "twobirdsfly",
+      "version": "0.17.4",
+      "versionDate": "2026-12-18T10:06:04Z",
+      "versionDescription": "## 中文\n\n### 新功能\n\n- 反向搜图支持在隔离浏览器中完成上传和验证，并可继续加载更多候选结果。\n- Web、Windows、Linux 和 Apple 客户端完善站点浏览、动态筛选与反向搜图流程。\n\n### 改进\n\n- 支持按应用版本范围安装和运行站点插件，超出范围的插件会暂停运行并保留用户数据。\n- 应用更新检查可查看另一个候选版本，并在正式版低于当前版本时提示版本回退。\n- 改进站点验证、资源访问、翻译响应和 Web 文本处理，减少验证卡住及内容读取失败。\n- 动态筛选支持多选、选项搜索，并保留旧版本保存的筛选值。\n\n### 修复\n\n- 修复反向搜图上传后结果地址校验不严格、重复加载和分页续载异常。\n- 修复 E-Hentai 切换站点设置后列表项目可能打开错误画廊的问题。\n- 修复 PixiBB 标签请求重复和标签较多时加载缓慢的问题。\n- 修复百度验证码结果未被明确提示，以及 Google Lens 结果模式失效的问题。\n\n### 插件更新\n\n- 谷歌智能镜头 0.0.13 修复当前结果页参数。\n- 百度 0.0.9 增加验证码提示。\n- E-Hentai 0.0.26 保留原站画廊地址。\n- PixiBB 0.0.10 改进标签解析和并发加载。\n\n### 注意事项\n\n- 站点验证、反向搜图和部分翻译功能仍取决于第三方站点的可用性。\n- 超出当前应用版本范围的已安装插件会暂停运行，不会删除设置、Cookie 或其他站点数据。\n\n## English\n\n### New\n\n- Reverse image search can complete uploads and verification in an isolated browser, then load more candidates.\n- Web, Windows, Linux and Apple clients improve site browsing, dynamic filters and reverse image search.\n\n### Improvements\n\n- Plugins can declare an application version range. Out-of-range plugins are paused while their user data is kept.\n- App update checks can show an alternate candidate and warn when the stable release would be a downgrade.\n- Site verification, resource loading, translation responses and Web text handling are more reliable.\n- Dynamic filters support multiple selections and option search while preserving values saved by older versions.\n\n### Fixes\n\n- Fixed loose result URL checks, duplicate loads and continuation errors after reverse image uploads.\n- Fixed E-Hentai list items opening the wrong gallery after changing the site setting.\n- Fixed duplicate PixiBB tag requests and slow loading with many tags.\n- Fixed unclear Baidu verification results and Google Lens result mode handling.\n\n### Plugin updates\n\n- Google Lens 0.0.13 fixes current result page parameters.\n- Baidu 0.0.9 adds a verification message.\n- E-Hentai 0.0.26 keeps the gallery origin in list items.\n- PixiBB 0.0.10 improves tag parsing and concurrent loading.\n\n### Notes\n\n- Site verification, reverse image search and some translation features still depend on third-party service availability.\n- Installed plugins outside the current application version range are paused. Their settings, cookies and other site data are kept.",
+      "subtitle": "【今日更新 · 影音娱乐】成人内容聚合客户端",
+      "localizedDescription": "【今日更新 · 影音娱乐】聚合图集、视频、音声、小说和游戏资源的成人内容客户端，支持搜索、排行榜、离线下载和隐私保护。未成年人不要使用。\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.4\n\n【最新版更新内容】\n## 中文\n\n### 新功能\n\n- 反向搜图支持在隔离浏览器中完成上传和验证，并可继续加载更多候选结果。\n- Web、Windows、Linux 和 Apple 客户端完善站点浏览、动态筛选与反向搜图流程。\n\n### 改进\n\n- 支持按应用版本范围安装和运行站点插件，超出范围的插件会暂停运行并保留用户数据。\n- 应用更新检查可查看另一个候选版本，并在正式版低于当前版本时提示版本回退。\n- 改进站点验证、资源访问、翻译响应和 Web 文本处理，减少验证卡住及内容读取失败。\n- 动态筛选支持多选、选项搜索，并保留旧版本保存的筛选值。\n\n### 修复\n\n- 修复反向搜图上传后结果地址校验不严格、重复加载和分页续载异常。\n- 修复 E-Hentai 切换站点设置后列表项目可能打开错误画廊的问题。\n- 修复 PixiBB 标签请求重复和标签较多时加载缓慢的问题。\n- 修复百度验证码结果未被明确提示，以及 Google Lens 结果模式失效的问题。\n\n### 插件更新\n\n- 谷歌智能镜头 0.0.13 修复当前结果页参数。\n- 百度 0.0.9 增加验证码提示。\n- E-Hentai 0.0.26 保留原站画廊地址。\n- PixiBB 0.0.10 改进标签解析和并发加载。\n\n### 注意事项\n\n- 站点验证、反向搜图和部分翻译功能仍取决于第三方站点的可用性。\n- 超出当前应用版本范围的已安装插件会暂停运行，不会删除设置、Cookie 或其他站点数据。\n\n## English\n\n### New\n\n- Reverse image search can complete uploads and verification in an isolated browser, then load more candidates.\n- Web, Windows, Linux and Apple clients improve site browsing, dynamic filters and reverse image search.\n\n### Improvements\n\n- Plugins can declare an application version range. Out-of-range plugins are paused while their user data is kept.\n- App update checks can show an alternate candidate and warn when the stable release would be a downgrade.\n- Site verification, resource loading, translation responses and Web text handling are more reliable.\n- Dynamic filters support multiple selections and option search while preserving values saved by older versions.\n\n### Fixes\n\n- Fixed loose result URL checks, duplicate loads and continuation errors after reverse image uploads.\n- Fixed E-Hentai list items opening the wrong gallery after\n…",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.4/HentaiPark-0.17.4-95-ios-arm64-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "007AFF",
+      "size": "19921064",
+      "screenshots": [
+        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/home_light.jpg",
+        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/home_dark.jpg",
+        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/detail.jpg"
+      ]
+    },
+    {
       "name": "Provenance",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
@@ -50,27 +94,6 @@
       ]
     },
     {
-      "name": "MyDouyin",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
-      "developerName": "margbug01",
-      "version": "mobile-v0.4.3",
-      "versionDate": "2026-12-18T04:38:14Z",
-      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.3-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.3-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS 统一插件架构与原生小红书图文笔记页** iOS 端将封闭模式枚举升级为内核驱动的开放插件注册体系，完整支持小红书、微信读书、央视直播、网络电台及社区插件的瀑布流、图文笔记、阅读器、音频播放器与账号扫码/Cookie 登录（支持保存二维码到相册）。为图文笔记打造独立的原生小红书风页面 `PhotoNoteViewController`（顶部作者/关注/分享栏、全宽自适应图集轮播与缩放存图、话题清洗可点击与红书表情渲染、正文下直接内嵌评论与楼中楼回复、底部常驻带真实计数的互动栏）。\n- **Android 抖音手势、弹幕、网格与验证全面打磨** Android 手机端抖音「推荐」沉浸单列挂载 `DanmakuLayer` 显示弹幕，并在短视频流新增圆形「弹」开关（#1008）。新增「推荐」视频页横滑手势三分区：上 1/4 切顶部标签（无标签左滑进作者页）、中间左滑进作者作品页、下 1/4 拖动调进度（#987）；可点赞抖音短视频统一对齐官方抖音实现单击暂停、双击立即点赞出红心（已赞再双击不取消，#988）；评论区支持右滑跟手退出、左滑进作者主页（带设置开关，默认开启，#983）；新增「推荐过滤直播」开关（不影响「直播」标签，#989）以及「推荐」多列网格卡片比例切换（竖屏 `3:4` / 横屏 `16:9` / 横屏 `4:3`，#990）。修复抖音搜索二次验证页因 `msToken/ttwid/s_v_web_id` 轮换 1.5 秒内误报导入并闪关的问题、加快死链 `sso.douyin.com` 降级网页登录页（#970），并修复二级评论验证通过后因隐藏页 DOM 残留旧验证码导致循环要验证的问题（#761）。\n- **Android 红果短剧、YouTube、B 站与插件体验升级** 统一 Android 手机/平板端从红果短剧详情页（「续播 / 从头播放 / 选集 / 切季 / 接力」）进入竖屏短剧播放界面（`PhoneShortFeedScreen`），并将共用画中画（PiP）按钮移入正常播放页顶栏（#1009）；移除手机短视频长按 2× 倍速时叠加的重复纯文字提示，统一共用 `SpeedBoostBadge`（#985）。修复全端 YouTube 签名函数 `Bl / g.D[15]` 换行报错（#986），订阅页剔除「最相关」货架防漏，卡片进度条改为 YouTube 经典红 `#FF0033`，手机与 TV 播放页点「收藏」弹出「加入播放列表」面板支持勾选任意个人播放列表与新建播放列表（#758）。修复 B 站搜索 `v_voucher` 风控误显 0 结果（#998）；打通懂片帝等插件剧集手动搜索续播与「继续观看」即时刷新（#979）；修复小红书 / 微信读书因 `qr_auth` vs `qr_login` 能力名不匹配与冷启动空状态导致的扫码卡住和入口缺失（#994），同步接入小红书 `v0.2.2` 登录、无声流过滤与简洁清晰度修复（#974）。\n- **Android TV / 手机更新与稳定性修复** 修复海信 VIDDA（Android 11）等固件上 `PackageInstaller.Session` 提交后永不回调导致更新无限卡死的问题：安装前自动清理历史僵尸会话，commit 8 秒无响应自动放弃并回退 `ACTION_VIEW` + `FileProvider`（#975）；手机/平板设置页检查到新版本后自动滚动至顶部更新卡片展示更新说明与下载进度条（#945）。修复 Android 5.1（API 22）定制 UA 缺 `Chrome/N` 导致未弹出老 WebView 前置引导的问题，并延长长提示展示至 3–10 秒（#221）。修复 `AudioPlaybackService` 在待完成前台启动义务下被提前 `stopService` 触发 `ForegroundServiceDidNotStartInTimeException` 崩溃的问题（#974）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-      "subtitle": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
-      "localizedDescription": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.3-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.3-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **iOS 统一插件架构与原生小红书图文笔记页** iOS 端将封闭模式枚举升级为内核驱动的开放插件注册体系，完整支持小红书、微信读书、央视直播、网络电台及社区插件的瀑布流、图文笔记、阅读器、音频播放器与账号扫码/Cookie 登录（支持保存二维码到相册）。为图文笔记打造独立的原生小红书风页面 `PhotoNoteViewController`（顶部作者/关注/分享栏、全宽自适应图集轮播与缩放存图、话题清洗可点击与红书表情渲染、正文下直接内嵌评论与楼中楼回复、底部常驻带真实计数的互动栏）。\n- **Android 抖音手势、弹幕、网格与验证全面打磨** Android 手机端抖音「推荐」沉浸单列挂载 `DanmakuLayer` 显示弹幕，并在短视频流新增圆形「弹」开关（#1008）。新增「推荐」视频页横滑手势三分区：上 1/4 切顶部标签（无标签左滑进作者页）、中间左滑进作者作品页、下 1/4 拖动调进度（#987）；可点赞抖音短视频统一对齐官方抖音实现单击暂停、双击立即点赞出红心（已赞再双击不取消，#988）；评论区支持右滑跟手退出、左滑进作者主页（带设置开关，默认开启，#983）；新增「推荐过滤直播」开关（不影响「直播」标签，#989）以及「推荐」多列网格卡片比例切换（竖屏 `3:4` / 横屏 `16:9` / 横屏 `4:3`，#990）。修复抖音搜索二次验证页因 `msToken/ttwid/s_v_web_id` 轮换 1.5 秒内误报导入并闪关的问题、加快死链 `sso.douyin.com` 降级网页登录页（#970），并修复二级评论验证通过后因隐藏页 DOM 残留旧验证码导致循环要验证的问题（#761）。\n- **Android 红果短剧、YouTube、B 站与插件体验升级** 统一 Android 手机/平板端从红果短剧详情页（「续播 / 从头播放 / 选集 / 切季 / 接力」）进入竖屏短剧播放界面（`PhoneShortFeedScreen`），并将共用画中画（PiP）按钮移入正常播放页顶栏（#1009）；移除手机短视频长按 2× 倍速时叠加的重复纯文字提示，统一共用 `SpeedBoostBadge`（#985）。修复全端 YouTube 签名函数 `Bl / g.D[15]` 换行报错（#986），订阅页剔除「最相关」货架防漏，卡片进度条改为 YouTube 经典红 `#FF0033`，手机与 TV 播放页点「收藏」弹出「加入播放列表」面板支持勾选任意个人播放列表与新建播放列表（#758）。修复 B 站搜索 `v_voucher` 风控误显 0 结果（#998）；打通懂片\n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.3/mydouyin-ios-0.4.3-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
-      "tintColor": "3B82F6",
-      "size": "19358342",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
-      ]
-    },
-    {
       "name": "azusa-player",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
@@ -94,29 +117,6 @@
       ]
     },
     {
-      "name": "Hentai-Park",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.twobirdsfly-hentai-park",
-      "developerName": "twobirdsfly",
-      "version": "0.17.3",
-      "versionDate": "2026-12-17T17:56:46Z",
-      "versionDescription": "## 中文\n\n### 新功能\n\n- Windows 支持按分类浏览排行榜、逐层打开语音目录，并可在设置中开启站内搜索联想。\n- Android 和 Windows 新增备用 DNS 选项。系统无法解析站点或媒体域名时，可通过 HTTPS 向 Google 查询域名。\n\n### 改进\n\n- Android 的下载通知和离线书库会显示下载进度与已传输大小，下载中断后可重试，失败时会提示原因。\n- Android 酒馆对话增加头像和消息气泡，向上翻看历史时可以暂停跟随新回复。\n- Android 和 Windows 改进站点验证，验证通过后可继续读取原来的页面，保留搜索条件和翻页位置。\n- Windows 漫画阅读器支持滚轮翻页和复制单页或多页图片。支持网页播放的站点在原生线路不可用时可打开网页播放器。\n- Web 阅读器优先使用已下载的章节，优化了长页滚动位置恢复、窄屏视频播放和触摸操作。\n\n### 修复\n\n- 修复 Android 部分短视频首帧不显示、网页视频无法续播，以及使用系统代理时本地播放可能失败的问题。\n- 修复 Windows 调整窗口大小后部分区域无法点击，以及漫画续传时可能混用不同版本图片的问题。\n- 修复 Web 离线漫画部分拼图无法加载、未读数量不准确和事件连接中断后未恢复的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.18 支持多选分类，区分标签搜索和关键词搜索。iXXX 0.0.21 修复多语言分类目录。\n- 谷歌智能镜头 0.0.12 支持分批加载反搜结果，筛选超时时保留原始匹配结果。\n- FC2 0.0.14 改进未登录时的搜索提示。黑料网 0.0.13 改进线路识别、搜索翻页和资源地址解析。\n\n### 注意事项\n\n- 备用 DNS 在 Android 默认开启，在 Windows 默认关闭，可在网络设置中更改。查询仅发送域名，不包含页面路径或登录信息。\n- 在 Android 和 Linux 上用本地文件替换第三方站点时，确认后会重置该站点的设置和登录状态。书库、进度和下载会保留。\n\n## English\n\n### New\n\n- Windows now lets you browse rankings by category, navigate folders in audio collections and turn on site search suggestions in Settings.\n- Android and Windows now offer fallback DNS. If the system cannot resolve a site or media domain, the app can query Google over HTTPS.\n\n### Improvements\n\n- Android download notifications and the offline library now show progress and bytes transferred. Interrupted downloads can retry, and failures show a reason.\n- Android tavern conversations now show avatars and chat bubbles. Scrolling up pauses automatic scrolling as replies arrive.\n- Android and Windows can resume the original page after site verification while keeping search filters and the current page number.\n- The Windows comic reader supports mouse wheel navigation and copying one or more pages. Supported sites can open a web player when native playback is unavailable.\n- The web reader now prefers downloaded chapters. Long pages restore their scroll position more reliably, and video controls work better on narrow touchscreens.\n\n### Fixes\n\n- Fixed missing first frames in some Android short videos, web videos failing to resume and local playback failures when using a system proxy.\n- Fixed unresponsive areas after resizing the Windows app and prevented resumed comic downloads from mixing different versions of an image.\n- Fixed missing tiles in offline web comics, inaccurate unread counts and event connections failing to reconnect.\n\n### Plugin updates\n\n- JM 0.0.18 supports multiple category filters and separate tag and keyword searches. iXXX 0.0.21 fixes category browsing across languages.\n- Google Lens 0.0.12 loads more matches in batches and keeps the original results if filtering times out.\n- FC2 0.0.14 improves search messages for signed-out users. Heiliao 0.0.13 improves mirror selection, search pagination and media link handling.\n\n### Notes\n\n- Fallback DNS is on by default on Android and off by default on Windows. You can change it in network settings. Queries include only the domain name, with no page path or sign-in data.\n- On Android and Linux, confirming a local file r\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【今日更新 · 影音娱乐】成人内容聚合客户端",
-      "localizedDescription": "【今日更新 · 影音娱乐】聚合图集、视频、音声、小说和游戏资源的成人内容客户端，支持搜索、排行榜、离线下载和隐私保护。未成年人不要使用。\n\n项目主页：https://github.com/twobirdsfly/Hentai-Park\n当前 Release：https://github.com/twobirdsfly/Hentai-Park/releases/tag/v0.17.3\n\n【最新版更新内容】\n## 中文\n\n### 新功能\n\n- Windows 支持按分类浏览排行榜、逐层打开语音目录，并可在设置中开启站内搜索联想。\n- Android 和 Windows 新增备用 DNS 选项。系统无法解析站点或媒体域名时，可通过 HTTPS 向 Google 查询域名。\n\n### 改进\n\n- Android 的下载通知和离线书库会显示下载进度与已传输大小，下载中断后可重试，失败时会提示原因。\n- Android 酒馆对话增加头像和消息气泡，向上翻看历史时可以暂停跟随新回复。\n- Android 和 Windows 改进站点验证，验证通过后可继续读取原来的页面，保留搜索条件和翻页位置。\n- Windows 漫画阅读器支持滚轮翻页和复制单页或多页图片。支持网页播放的站点在原生线路不可用时可打开网页播放器。\n- Web 阅读器优先使用已下载的章节，优化了长页滚动位置恢复、窄屏视频播放和触摸操作。\n\n### 修复\n\n- 修复 Android 部分短视频首帧不显示、网页视频无法续播，以及使用系统代理时本地播放可能失败的问题。\n- 修复 Windows 调整窗口大小后部分区域无法点击，以及漫画续传时可能混用不同版本图片的问题。\n- 修复 Web 离线漫画部分拼图无法加载、未读数量不准确和事件连接中断后未恢复的问题。\n\n### 插件更新\n\n- 禁漫天堂 0.0.18 支持多选分类，区分标签搜索和关键词搜索。iXXX 0.0.21 修复多语言分类目录。\n- 谷歌智能镜头 0.0.12 支持分批加载反搜结果，筛选超时时保留原始匹配结果。\n- FC2 0.0.14 改进未登录时的搜索提示。黑料网 0.0.13 改进线路识别、搜索翻页和资源地址解析。\n\n### 注意事项\n\n- 备用 DNS 在 Android 默认开启，在 Windows 默认关闭，可在网络设置中更改。查询仅发送域名，不包含页面路径或登录信息。\n- 在 Android 和 Linux 上用本地文件替换第三方站点时，确认后会重置该站点的设置和登录状态。书库、进度和下载会保留。\n\n## English\n\n### New\n\n- Windows now lets you browse rankings by category, navigate folders in audio collections and turn on site search suggestions in Settings.\n- Android and Windows now offer fallback DNS. If the system cannot resolve a site or media domain, the app can query Google over HTTPS.\n\n### Improvements\n\n- Android download notifications and the offline library now show progress and bytes transferred. Interrupted downloads can retry, and failures show a reason.\n- Android tavern conversations now show avatars and chat bubbles. Scrolling up pauses automatic scrolling as replies arrive.\n- Android and Windows can r\n…",
-      "category": "影音娱乐",
-      "lock": "0",
-      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.17.3/HentaiPark-0.17.3-94-ios-arm64-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-      "tintColor": "007AFF",
-      "size": "19834861",
-      "screenshots": [
-        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/home_light.jpg",
-        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/home_dark.jpg",
-        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/screenshots/detail.jpg"
-      ]
-    },
-    {
       "name": "dsh-Go",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
@@ -135,6 +135,27 @@
       "size": "167368416",
       "screenshots": [
         "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/social-preview.png"
+      ]
+    },
+    {
+      "name": "appwright",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.blackpaw-studio-appwright",
+      "developerName": "blackpaw-studio",
+      "version": "1.0+57",
+      "versionDate": "2026-12-17T00:25:32Z",
+      "versionDescription": "Fixes: the agent chat now opens reliably after creating an app from a prompt, and each agent chat keeps its unsent message and attachments when you close the sheet or switch chats.",
+      "subtitle": "【实用工具】Build SwiftUI apps on your iPhone, with an optional AI agent",
+      "localizedDescription": "【实用工具】Build SwiftUI apps on your iPhone, with an optional AI agent. Install via SideStore.\n\n项目主页：https://github.com/blackpaw-studio/appwright\n\n【最新版更新内容】\nFixes: the agent chat now opens reliably after creating an app from a prompt, and each agent chat keeps its unsent message and attachments when you close the sheet or switch chats.",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/blackpaw-studio/appwright/releases/download/v1.0%2B57/Appwright-v1.0-57.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/253396468?v=4",
+      "tintColor": "3B82F6",
+      "size": "63348335",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/blackpaw-studio/appwright"
       ]
     },
     {
