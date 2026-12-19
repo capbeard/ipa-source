@@ -6,26 +6,69 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "Getipa",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.sngxpro3-getipa",
+      "developerName": "sngxpro3",
+      "version": "1.5.4",
+      "versionDate": "2026-12-19T15:30:54Z",
+      "versionDescription": "Getipa v1.5.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+      "subtitle": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign ",
+      "localizedDescription": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro\n\n项目主页：https://github.com/sngxpro3/Getipa\n\n【最新版更新内容】\nGetipa v1.5.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.4/Getipa-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "3B82F6",
+      "size": "3122765",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/sngxpro3/Getipa"
+      ]
+    },
+    {
       "name": "Provenance",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
       "developerName": "Provenance-Emu",
       "version": "alpha",
-      "versionDate": "2026-12-19T10:32:22Z",
-      "versionDescription": "## Alpha Build `4c56e2f`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`4c56e2f`](https://github.com/Provenance-Emu/Provenance/commit/4c56e2fcd377cef06153fc873cedb121129b6bd3) |\n| **Built** | 2026-12-19 10:31 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50472328545) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n4c56e2fcd bump dolphin\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 110 |\n| **Support frameworks** | 99 (113.4 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 776.5 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 261.9 KB | 7800 | 1.3 |\n| Snes9x | 2.1 MB | snes | 1.60 |\n|\n…（更新内容较长，完整版见 Release 页面）",
+      "versionDate": "2026-12-19T12:16:42Z",
+      "versionDescription": "## Alpha Build `093f85e`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`093f85e`](https://github.com/Provenance-Emu/Provenance/commit/093f85e25823ff844e7d8a67a7d8b11d7606f08a) |\n| **Built** | 2026-12-19 12:15 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50484040859) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nc0cd39124 build: pin Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n```\n\n### Merged PRs\n- #4062: build: adopt Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 110 |\n| **Support frameworks** | 99 (113.4 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 776.5 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba \n…（更新内容较长，完整版见 Release 页面）",
       "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
-      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `4c56e2f`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`4c56e2f`](https://github.com/Provenance-Emu/Provenance/commit/4c56e2fcd377cef06153fc873cedb121129b6bd3) |\n| **Built** | 2026-12-19 10:31 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50472328545) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n4c56e2fcd bump dolphin\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; g\n…",
+      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `093f85e`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`093f85e`](https://github.com/Provenance-Emu/Provenance/commit/093f85e25823ff844e7d8a67a7d8b11d7606f08a) |\n| **Built** | 2026-12-19 12:15 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50484040859) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nc0cd39124 build: pin Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n```\n\n### Merged PRs\n- #4062: build: adopt Dolphin 49d6cfdc1f with the Metal and Auto resolution fixes\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes o\n…",
       "category": "游戏",
       "lock": "0",
       "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
       "tintColor": "FF9500",
-      "size": "1210354492",
+      "size": "1210301064",
       "screenshots": [
         "https://provenance-emu.com/images/mockups/iphone-snes.png",
         "https://provenance-emu.com/images/mockups/iphone-n64.png",
         "https://provenance-emu.com/images/mockups/iphone-psx.png"
+      ]
+    },
+    {
+      "name": "XMGO",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
+      "developerName": "juzinailao",
+      "version": "0.1.1",
+      "versionDate": "2026-12-19T12:01:39Z",
+      "versionDescription": "## 本次更新\n\n- 修复游客登录后从播放队列选集时仍提示导入登录信息的问题。\n- 改进连续播放和音频中断后的重试，保留续播位置，移除出错章节后清除旧提示。\n- 统一播放倍速步长为 0.05 倍。调整片头、片尾和快进后退秒数时，加减按钮使用刚输入的数字。\n- 修复播放设置滚动跳动和下载设置自动保存时输入框失去焦点的问题。\n- 优化 iPad 分栏、账号页面和专辑标签。恢复备份时可选择是否替换播放队列。\n- 在「关于」页显示当前安装的版本号和构建号。\n\n## 下载与安装\n\n- 适用于 iOS 15.0 及以上版本。下载 `XMGO.ipa` 后需自行签名安装。\n- 校验文件为 `XMGO.ipa.sha256`。在 macOS 下将两个文件放在同一目录中，运行 `shasum -a 256 -c XMGO.ipa.sha256`。\n- 安装后可在侧边栏的「关于」页查看版本 **0.1.1（Build 11）**。\n\n[历史版本](https://github.com/juzinailao/XMGO/releases)",
+      "subtitle": "【今日更新 · 影音娱乐】免费听喜马拉雅的 App",
+      "localizedDescription": "【今日更新 · 影音娱乐】第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.1\n\n【最新版更新内容】\n## 本次更新\n\n- 修复游客登录后从播放队列选集时仍提示导入登录信息的问题。\n- 改进连续播放和音频中断后的重试，保留续播位置，移除出错章节后清除旧提示。\n- 统一播放倍速步长为 0.05 倍。调整片头、片尾和快进后退秒数时，加减按钮使用刚输入的数字。\n- 修复播放设置滚动跳动和下载设置自动保存时输入框失去焦点的问题。\n- 优化 iPad 分栏、账号页面和专辑标签。恢复备份时可选择是否替换播放队列。\n- 在「关于」页显示当前安装的版本号和构建号。\n\n## 下载与安装\n\n- 适用于 iOS 15.0 及以上版本。下载 `XMGO.ipa` 后需自行签名安装。\n- 校验文件为 `XMGO.ipa.sha256`。在 macOS 下将两个文件放在同一目录中，运行 `shasum -a 256 -c XMGO.ipa.sha256`。\n- 安装后可在侧边栏的「关于」页查看版本 **0.1.1（Build 11）**。\n\n[历史版本](https://github.com/juzinailao/XMGO/releases)",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.1/XMGO.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
+      "tintColor": "34C759",
+      "size": "29110128",
+      "screenshots": [
+        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-light.jpg",
+        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-dark.jpg"
       ]
     },
     {
@@ -47,27 +90,6 @@
       "size": "19432956",
       "screenshots": [
         "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
-      ]
-    },
-    {
-      "name": "Getipa",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.sngxpro3-getipa",
-      "developerName": "sngxpro3",
-      "version": "1.5.1",
-      "versionDate": "2026-12-19T08:06:02Z",
-      "versionDescription": "桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
-      "subtitle": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign ",
-      "localizedDescription": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro\n\n项目主页：https://github.com/sngxpro3/Getipa\n\n【最新版更新内容】\n桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "3B82F6",
-      "size": "2560947",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/sngxpro3/Getipa"
       ]
     },
     {
@@ -340,28 +362,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-3.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-4.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/images/phone-5.webp"
-      ]
-    },
-    {
-      "name": "XMGO",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
-      "developerName": "juzinailao",
-      "version": "0.1.0",
-      "versionDate": "2026-12-08T01:51:22Z",
-      "versionDescription": "# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
-      "subtitle": "【影音娱乐】免费听喜马拉雅的 App",
-      "localizedDescription": "【影音娱乐】第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.0\n\n【最新版更新内容】\n# XMGO 0.1.0（Build 7）\n\nXMGO 是一个独立的 iOS 音频客户端，基于 XMPlus 开源源码。提供内容发现、搜索、书架、收听历史和离线下载。\n\n- iOS 26 支持原生 Liquid Glass，较早系统使用兼容材质。支持亮色、暗色及跟随系统。\n- 底部导航保留首页、搜索和书架。点击首页头像可打开个人侧栏，页面随横向拖动联动。\n- 统一榜单、分类、播放器、下载、偏好设置和弹层的视觉样式。\n\n## 下载与安装\n\n下载 **XMGO.ipa**。此为 arm64 真机版，最低支持 iOS 15.0。IPA 未包含开发者签名，安装时请使用支持 IPA 自签的工具及你自己的签名。**XMGO.ipa.sha256** 用于核对下载完整性。\n\n源码采用 AGPL-3.0-or-later，第三方内容保留各自的许可。应用内可通过「关于 → 开源许可证」查看署名。",
-      "category": "影音娱乐",
-      "lock": "0",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.0/XMGO.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
-      "tintColor": "34C759",
-      "size": "27988910",
-      "screenshots": [
-        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-light.jpg",
-        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-dark.jpg"
       ]
     },
     {
