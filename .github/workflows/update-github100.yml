@@ -36,4 +36,5 @@ jobs:
             exit 0
           fi
           git commit -m "chore: update GitHub 100"
+          git pull --rebase origin main
           git push
