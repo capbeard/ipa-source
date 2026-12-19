@@ -1,0 +1,220 @@
+#!/usr/bin/env python3
+"""Build GitHub 100: top 100 starred GitHub repos whose releases carry an IPA.
+
+Candidate pool comes from GitHub Search (iOS topics / Swift, sorted by
+stars); each candidate's recent releases are checked for .ipa/.tipa assets
+until 100 qualify. Publishes github-100.json (AltSource, for Getipa) and
+github-100-lcsign.json (LCSign flat format). Runs in GitHub Actions with
+GITHUB_TOKEN; no external dependencies.
+"""
+import datetime
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+TARGET = 100
+QUERIES = [
+    "topic:ios stars:>300 fork:false archived:false",
+    "topic:ios-app stars:>100 fork:false archived:false",
+    "topic:iphone stars:>100 fork:false archived:false",
+    "topic:ipad stars:>100 fork:false archived:false",
+    "topic:swiftui stars:>300 fork:false archived:false",
+    "language:Swift stars:>1000 fork:false archived:false",
+    "language:Objective-C stars:>500 fork:false archived:false",
+]
+
+
+def api(path):
+    req = urllib.request.Request(
+        "https://api.github.com" + path,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "capbeard-github100-updater",
+            **({"Authorization": "Bearer " + TOKEN} if TOKEN else {}),
+        },
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def candidates():
+    pool = {}
+    for q in QUERIES:
+        for page in (1, 2, 3):
+            path = (
+                "/search/repositories?q="
+                + urllib.parse.quote(q)
+                + f"&sort=stars&order=desc&per_page=100&page={page}"
+            )
+            try:
+                items = api(path).get("items", [])
+            except Exception as e:
+                print(f"WARN search {q} p{page}: {e}", file=sys.stderr)
+                break
+            for repo in items:
+                pool[repo["full_name"]] = repo
+            if len(items) < 100:
+                break
+    return sorted(pool.values(), key=lambda r: -r["stargazers_count"])
+
+
+def pick_asset(assets):
+    ipas = [a for a in assets if a["name"].lower().endswith((".ipa", ".tipa"))]
+    if not ipas:
+        return None
+    for a in ipas:
+        if "tvos" not in a["name"].lower():
+            return a
+    return ipas[0]
+
+
+def latest_ipa_release(full):
+    for rel in api(f"/repos/{full}/releases?per_page=10"):
+        if rel.get("draft"):
+            continue
+        asset = pick_asset(rel.get("assets", []))
+        if asset:
+            return rel, asset
+    return None
+
+
+def clean_version(tag):
+    v = tag.lstrip("vV")
+    return re.sub(r"-release$", "", v)
+
+
+def fmt_stars(n):
+    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
+
+
+def build_app(rank, repo, rel, asset):
+    full = repo["full_name"]
+    owner, name = full.split("/", 1)
+    desc = (repo.get("description") or "").strip()
+    slug = re.sub(r"[^a-z0-9]+", "-", full.lower()).strip("-")
+    notes = (rel.get("body") or "").strip()
+    if len(notes) > 1500:
+        notes = notes[:1500] + "\n…"
+    subtitle = f"#{rank} · ★{fmt_stars(repo['stargazers_count'])}"
+    if desc:
+        subtitle += " · " + desc[:50]
+    localized = (
+        (desc or "一个开源项目，具体功能请点下面链接到项目主页查看。")
+        + f"\n\nGitHub 星标：{repo['stargazers_count']}"
+        + f"\n项目主页：https://github.com/{full}"
+        + f"\n当前 Release：{rel['html_url']}"
+    )
+    if notes:
+        localized += f"\n\n【最新版更新内容】\n{notes}"
+    return {
+        "name": name,
+        "bundleIdentifier": f"com.capbeard.github100.{slug}",
+        "developerName": owner,
+        "subtitle": subtitle,
+        "localizedDescription": localized,
+        "versions": [
+            {
+                "version": clean_version(rel["tag_name"]),
+                "date": rel.get("published_at") or "",
+                "downloadURL": asset["browser_download_url"],
+                "size": asset.get("size") or 0,
+                "localizedDescription": notes or f"项目主页：https://github.com/{full}",
+            }
+        ],
+        "iconURL": (repo.get("owner") or {}).get("avatar_url", ""),
+        "category": "utilities",
+        "tintColor": "#24292F",
+        "screenshots": ["https://opengraph.githubassets.com/1/" + full],
+    }
+
+
+def main():
+    apps = []
+    checked = 0
+    for repo in candidates():
+        if len(apps) >= TARGET:
+            break
+        checked += 1
+        try:
+            found = latest_ipa_release(repo["full_name"])
+        except Exception as e:
+            print(f"WARN {repo['full_name']}: {e}", file=sys.stderr)
+            continue
+        if found:
+            apps.append(build_app(len(apps) + 1, repo, *found))
+            print(f"#{len(apps)} {repo['full_name']} stars={repo['stargazers_count']}")
+    print(f"checked {checked} candidates, collected {len(apps)}")
+    if len(apps) < 50:
+        print("ERROR too few apps, keeping previous files", file=sys.stderr)
+        sys.exit(1)
+    src = {
+        "name": "GitHub 100",
+        "subtitle": f"GitHub 星标最高、带 IPA 的前 {len(apps)} 个项目",
+        "description": (
+            "由 capbeard 维护：按 GitHub 星标排序，汇集 Release 带 IPA 的前 100 个项目，"
+            "供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，"
+            "未签名，需自行签名安装。每日自动刷新。"
+        ),
+        "tintColor": "#24292F",
+        "apps": apps,
+    }
+    with open(os.path.join(ROOT, "github-100.json"), "w", encoding="utf-8") as f:
+        json.dump(src, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    today_vn = (
+        datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=7)
+    ).date()
+    lc_apps = []
+    for app in apps:
+        v = app["versions"][0]
+        date = v.get("date") or ""
+        if len(date) == 10:
+            date += "T00:00:00Z"
+        updated_today = False
+        try:
+            dt = datetime.datetime.fromisoformat(date.replace("Z", "+00:00"))
+            updated_today = (dt + datetime.timedelta(hours=7)).date() == today_vn
+        except ValueError:
+            pass
+        prefix = "【今日更新】" if updated_today else ""
+        lc_apps.append(
+            {
+                "name": app["name"],
+                "type": "1",
+                "bundleIdentifier": app["bundleIdentifier"],
+                "developerName": app["developerName"],
+                "version": v["version"],
+                "versionDate": date,
+                "versionDescription": v.get("localizedDescription", ""),
+                "subtitle": prefix + app["subtitle"],
+                "localizedDescription": prefix + app["localizedDescription"],
+                "category": "GitHub 100",
+                "lock": "0",
+                "downloadURL": v["downloadURL"],
+                "isLanZouCloud": "0",
+                "iconURL": app["iconURL"],
+                "tintColor": app["tintColor"].lstrip("#"),
+                "size": str(v.get("size") or 0),
+                "screenshots": app["screenshots"],
+            }
+        )
+    lc = {
+        "name": "GitHub 100",
+        "identifier": "capbeard.github-100",
+        "sourceURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/github-100-lcsign.json",
+        "sourceicon": "",
+        "message": src["description"],
+        "apps": lc_apps,
+    }
+    with open(os.path.join(ROOT, "github-100-lcsign.json"), "w", encoding="utf-8") as f:
+        json.dump(lc, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+if __name__ == "__main__":
+    main()
