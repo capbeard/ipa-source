@@ -10,6 +10,16 @@ https://raw.githubusercontent.com/capbeard/ipa-source/main/apps.json
 
 在 Getipa「软件源」或 LCSign 软件源中添加上面的地址即可。
 
+## GitHub 100
+
+单独一条源：GitHub 星标最高、Release 带 IPA 的前 100 个项目，每日自动刷新。
+
+```
+https://raw.githubusercontent.com/capbeard/ipa-source/main/github-100.json
+```
+
+LCSign 用 `github-100-lcsign.json`（同目录）。
+
 ## 说明
 
 - IPA 均来自各项目官方 GitHub Release，为未签名包，需用自己的证书签名后安装。
