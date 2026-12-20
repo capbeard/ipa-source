@@ -9,6 +9,9 @@ GITHUB_TOKEN; no external dependencies.
 """
 import datetime
 import json
+import plistlib
+import struct
+import zlib
 import os
 import re
 import sys
@@ -92,6 +95,78 @@ def fmt_stars(n):
     return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
 
+FAKE_PREFIX = "com.capbeard.github100."
+
+
+def _range(url, start, end):
+    req = urllib.request.Request(
+        url,
+        headers={"Range": f"bytes={start}-{end}", "User-Agent": "capbeard-github100-updater"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+
+def real_bundle_id(url, size):
+    """Read CFBundleIdentifier from the IPA's Info.plist via HTTP Range.
+
+    An IPA is a zip: fetch the end-of-central-directory and central
+    directory from the tail, then only the Info.plist entry itself
+    (~70-160 KB per app instead of the whole IPA). Returns None on
+    any failure so the caller can fall back.
+    """
+    if not size:
+        return None
+    tail_start = max(0, size - 65557)
+    tail = _range(url, tail_start, size - 1)
+    i = tail.rfind(b"PK\x05\x06")
+    if i < 0:
+        return None
+    cd_size, cd_off = struct.unpack_from("<II", tail, i + 12)
+    if cd_off == 0xFFFFFFFF or cd_size == 0xFFFFFFFF:
+        return None  # zip64: not handled, fall back
+    cd = _range(url, cd_off, cd_off + cd_size - 1)
+    pos, target = 0, None
+    while pos < len(cd) - 46 and cd[pos : pos + 4] == b"PK\x01\x02":
+        method, = struct.unpack_from("<H", cd, pos + 10)
+        csize, = struct.unpack_from("<I", cd, pos + 20)
+        nlen, elen, clen = struct.unpack_from("<HHH", cd, pos + 28)
+        lho, = struct.unpack_from("<I", cd, pos + 42)
+        name = cd[pos + 46 : pos + 46 + nlen].decode("utf-8", "replace")
+        if name.startswith("Payload/") and name.count("/") == 2 and name.endswith(".app/Info.plist"):
+            target = (method, csize, lho)
+            break
+        pos += 46 + nlen + elen + clen
+    if not target:
+        return None
+    method, csize, lho = target
+    hdr = _range(url, lho, lho + 29)
+    nlen, elen = struct.unpack_from("<HH", hdr, 26)
+    start = lho + 30 + nlen + elen
+    raw = _range(url, start, start + csize - 1)
+    data = zlib.decompress(raw, -15) if method == 8 else raw
+    return plistlib.loads(data).get("CFBundleIdentifier")
+
+
+def previous_bundle_ids():
+    """Reuse real bundle IDs from the last run for unchanged download URLs."""
+    cache = {}
+    try:
+        with open(os.path.join(ROOT, "github-100.json"), encoding="utf-8") as f:
+            for app in json.load(f).get("apps", []):
+                bid = app.get("bundleIdentifier", "")
+                versions = app.get("versions") or [{}]
+                url = versions[0].get("downloadURL", "")
+                if url and bid and not bid.startswith(FAKE_PREFIX):
+                    cache[url] = bid
+    except Exception:
+        pass
+    return cache
+
+
+BUNDLE_CACHE = previous_bundle_ids()
+
+
 def build_app(rank, repo, rel, asset):
     full = repo["full_name"]
     owner, name = full.split("/", 1)
@@ -111,9 +186,21 @@ def build_app(rank, repo, rel, asset):
     )
     if notes:
         localized += f"\n\n【最新版更新内容】\n{notes}"
+    url = asset["browser_download_url"]
+    bundle_id = BUNDLE_CACHE.get(url)
+    if not bundle_id:
+        try:
+            bundle_id = real_bundle_id(url, asset.get("size") or 0)
+        except Exception as e:
+            print(f"WARN bundle id {full}: {e}", file=sys.stderr)
+    if not bundle_id:
+        # Last resort only: a placeholder ID breaks installed-app
+        # matching in Getipa, so log it loudly instead of hiding it.
+        print(f"WARN placeholder bundle id for {full}", file=sys.stderr)
+        bundle_id = f"{FAKE_PREFIX}{slug}"
     return {
         "name": name,
-        "bundleIdentifier": f"com.capbeard.github100.{slug}",
+        "bundleIdentifier": bundle_id,
         "developerName": owner,
         "subtitle": subtitle,
         "localizedDescription": localized,
