@@ -6,25 +6,115 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "HGhubX",
+      "type": "1",
+      "bundleIdentifier": "com.hghubx.app",
+      "developerName": "zxsos",
+      "version": "3.9.2",
+      "versionDate": "2026-12-21T13:01:23Z",
+      "versionDescription": "# HGhubX v3.9.2\n\n标准版支持在播放时调整画面尺寸，也包含上一版未正式发布的图文浏览与搜索改进。\n\n## 新增与优化\n1. **画面尺寸**：手机在「更多 → 播放设置 → 画面尺寸」选择，桌面和图文内嵌播放器点控制栏中的「适应」切换。「适应」保留完整画面，「铺满」保持比例并裁掉边缘，「拉伸」填满屏幕、不裁边，但画面比例会改变。\n2. **连续观看**：同一作品切集、切换清晰度和进出全屏时沿用所选模式。换一部作品时恢复「适应」。\n3. **图文与视频混排（#723）**：列表与搜索结果可同时展示图文和视频，点击图文直接看详情。纯图文源默认搜索帖子。\n\n## 安装与兼容提示\n- Windows 可选安装包或便携包，Linux 可选 deb 或 rpm。macOS 请按 Apple 芯片或 Intel 芯片选择对应的 dmg。\n- Android 按处理器架构选择签名 APK（`versionCode=3009002`）。iOS 的 IPA、HarmonyOS 的 HAP 需要自行签名安装。\n- Android TV 请使用独立的 `tv-v3.9.2` 安装包。",
+      "subtitle": "【今日更新 · 影音娱乐】纯壳视频客户端，自己加插件和站点",
+      "localizedDescription": "【今日更新 · 影音娱乐】一个视频播放器外壳，本身不带任何视频源，需要自己接入插件或站点订阅后才能看，支持手机和电脑。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.9.2\n\n【最新版更新内容】\n# HGhubX v3.9.2\n\n标准版支持在播放时调整画面尺寸，也包含上一版未正式发布的图文浏览与搜索改进。\n\n## 新增与优化\n1. **画面尺寸**：手机在「更多 → 播放设置 → 画面尺寸」选择，桌面和图文内嵌播放器点控制栏中的「适应」切换。「适应」保留完整画面，「铺满」保持比例并裁掉边缘，「拉伸」填满屏幕、不裁边，但画面比例会改变。\n2. **连续观看**：同一作品切集、切换清晰度和进出全屏时沿用所选模式。换一部作品时恢复「适应」。\n3. **图文与视频混排（#723）**：列表与搜索结果可同时展示图文和视频，点击图文直接看详情。纯图文源默认搜索帖子。\n\n## 安装与兼容提示\n- Windows 可选安装包或便携包，Linux 可选 deb 或 rpm。macOS 请按 Apple 芯片或 Intel 芯片选择对应的 dmg。\n- Android 按处理器架构选择签名 APK（`versionCode=3009002`）。iOS 的 IPA、HarmonyOS 的 HAP 需要自行签名安装。\n- Android TV 请使用独立的 `tv-v3.9.2` 安装包。",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.9.2/HGhubX_3.9.2_ios.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
+      "tintColor": "60CDFF",
+      "size": "8202814",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
+      ]
+    },
+    {
       "name": "OpenUU",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
       "developerName": "onekb",
-      "version": "0.12.5-exp.1",
-      "versionDate": "2026-12-21T05:00:51Z",
-      "versionDescription": "### English\n\n> **Beta / Pre-release (`v0.12.5-exp.1`)** — Preview build for testing before the next stable release.\n\n- **LAN-only / intranet mode across all platforms.** Added a **LAN-only mode** option under Network & Logs / WAN Settings across `openuu-core`, macOS, Windows, Linux, iOS, Android, and HarmonyOS. When enabled, OpenUU skips public WAN signaling/relay registration and update checks, and restricts connections strictly to LAN, loopback, link-local, IPv6 ULA, and mesh-VPN (Tailscale `100.64.0.0/10`) addresses.\n- **Proportional client window scaling without resizing remote ([#58](https://github.com/onekb/OpenUU/issues/58)).** Hold `Cmd` (macOS) or `Ctrl` (Windows) while dragging a proxy window border to proportionally scale the local display size without modifying the remote application's logical window dimensions.\n- **macOS Developer ID signing & input injection fix ([#67](https://github.com/onekb/OpenUU/issues/67)).** Both Apple Silicon (`arm64`) and Intel (`x86_64`) macOS DMGs are now signed with an organization `Developer ID Application` certificate and Hardened Runtime; stripped inherited `Fn`/`NumPad`/`Help` modifier flags from injected macOS keyboard events.\n- **Windows HDR/WCG display capture fix ([#69](https://github.com/onekb/OpenUU/issues/69)).** Detected HDR/WCG displays via `IDXGIOutput6` in `openuu_win_media.dll` and stopped falling back to cursor-only GDI capture.\n- **Linux smooth wheel scroll & H.264 encoder stability ([#70](https://github.com/onekb/OpenUU/issues/70)).** Sent Linux proxy window wheel scroll events as continuous pixel deltas; prioritized `x264enc` ahead of `openh264enc` with initial/keyframe warmup bursts and periodic low-bitrate P-skip keepalives so static screens never stall decoders.\n- **HarmonyOS native & UI upgrades + OpenUU Nano merged to `main`.** Synced HarmonyOS NAPI/session improvements and merged `experiments/openuu-nano` into `main`.\n\n**Installation.** End active sessions before updating. macOS DMGs are signed with an organization Developer ID certificate (Hardened Runtime). Windows packages and plugins are unsigned. Android uses build `1205`. iOS and HarmonyOS packages require signing. Verify downloads with `SHA256SUMS.txt`.\n\n[Compare all changes since v0.12.3](https://github.com/onekb/OpenUU/compare/v0.12.3...v0.12.5-exp.1)\n\n---\n\n### 简体中文\n\n> **体验版 / 预发布版本（`v0.12.5-exp.1`）** —— 面向下一正式版的功能与修复抢先测试版本。\n\n- **全平台新增「仅局域网 / 纯内网模式」。** 在 `openuu-core` 及 macOS、Windows、Linux、iOS、Android、HarmonyOS 的网络设置中新增「仅局域网模式」，开启后跳过公网信令/中继注册与在线更新检查，并将连接严格限制在局域网、本机回环、IPv6 ULA 与 Tailscale (`100.64.0.0/10`) 等内网地址范围内。\n- **支持按住 `Cmd` / `Ctrl` 拖拽等比缩放本地代理窗口而不改变远端窗口尺寸（[#58](https://github.com/onekb/OpenUU/issues/58)）。** 在 macOS 与 Windows 客户端中按住修饰键缩放代理窗口边缘时，仅按比例缩放本地画面大小，不再触发远端应用窗口重排。\n- **macOS 升级为组织 Developer ID 签名并修复注入按键修饰位残留（[#67](https://github.com/onekb/OpenUU/issues/67)）。** macOS Apple Silicon 与 Intel 双架构发布包现均使用组织 `Developer ID Application` 证书并启用 Hardened Runtime 签名；修复 macOS 远控按键注入时误继承 `Fn`/`NumPad`/`Help` 标志位的问题。\n- **修复 W\n…（更新内容较长，完整版见 Release 页面）",
+      "version": "0.13.0-exp.2",
+      "versionDate": "2026-12-21T11:30:39Z",
+      "versionDescription": "### English\n\n**Major macOS UX overhaul for Remote Terminal (`SwiftTerm`) & File Manager (Finder-grade), default-enabled Files & Terminal, headless one-click entry points, and macOS WeChat 4.2 preview window close safety.**\n\n#### 1. Remote Files & Remote Terminal Enabled by Default\n- **Zero-friction default policy.** Both `allow_remote_files` and `allow_remote_terminal` now default to **enabled** on Hosts (with a one-time config migration for `v0.13.0-exp.1` profiles). Users can still disable either toggle anytime in **Security & Permissions**.\n\n#### 2. Real Interactive macOS Terminal (`SwiftTerm`)\n- **True VT100 / xterm-256color PTY rendering.** Replaced the basic text input box with `SwiftTerm`, feeding raw UTF-8/ANSI byte streams directly for full `vim`, `htop`, `tmux`, `less`, Tab completion, arrow-key history, `Ctrl+C`/`Ctrl+D`, and live debounced `TermResize` (`cols × rows`).\n- **Status bar & drag-to-upload.** Added live link mode + RTT + terminal geometry status strip (`● P2P / LAN / Relay · cols×rows · UTF-8`), `⌘+`/`⌘-` font zoom, `⌘K` clear, drag-local-files-to-upload into current `cwd`, and one-click jump to File Manager.\n\n#### 3. Finder-Grade macOS File Manager & One-Click Headless Entry Points\n- **Finder-style layout.** Rebuilt with `NavigationSplitView` + sortable multi-select `Table`, interactive clickable breadcrumb path bar (`⌘L` to edit/paste path), full right-click context menu (open, Quick Look preview, download to… / Downloads, batch download, rename, copy path, open terminal here, permanent delete), Safari-style toolbar transfer popover, and drag-and-drop upload onto any folder row.\n- **Entry points everywhere + headless direct connect.** Added **Files** (`📁`) and **Terminal** (`>_`) buttons directly on **Device List cards** (both connected and disconnected — clicking on a disconnected device automatically establishes a headless control-only session without video streaming!) and on the **bottom connected-apps drawer**.\n\n#### 4. macOS WeChat 4.2 Preview Window Close Safety\n- **Safe close policy for WeChat preview/floating windows.** Any non-main WeChat window now tries `Esc` first regardless of localized title, and preview / frameless / floating windows (`图片和视频`) strictly forbid falling through to `AXCloseButton` or `⌘W`, preventing accidental closure of the main WeChat window; rejected hidden/zero-size AppKit stub close buttons in `AXWindowLookup`.\n\n---\n\n### 简体中文\n\n**macOS 远程终端（`SwiftTerm` 真终端）与文件管理（Finder 级体验）交互重构、文件与终端默认开启、设备列表/抽屉一键无头直连入口，以及 macOS 微信 4.2 图片视频预览窗关窗安全修复。**\n\n#### 1. 默认开启远程文件管理与远程终端\n- **开箱即用。** 被控端 `允许远程文件管理` 与 `允许远程终端` 均改为**默认开启**（含对 `v0.13.0-exp.1` 老配置的一次性自动迁移），如需关闭仍可在「安全与权限」中随时取消勾选。\n\n#### 2. macOS 远程终端升级为 `SwiftTerm` 真 PTY 终端\n- **完整 ANSI/VT100 原生交互。** 移除旧版底部文本输入框，正式接入 `SwiftTerm`，原始字节流直通渲染，完整支持 256 色、`vim`、`htop`、`tmux`、Tab 补全、方向键翻历史、`Ctrl+C`/`Ctrl+D`，并自动 50ms 防抖同步窗口 `TermResize`。\n- **状态栏与联动。** 底部常驻链路状态 + 延迟 + 实时行列尺寸（`● 局域网/P2P/中继 · cols×rows · UTF-8`），支持 `⌘+`/`⌘-` 字号缩放、`⌘K` 清屏、拖拽本地文件直接上传到当前终端目录，以及一键切到文件管理。\n\n\n…（更新内容较长，完整版见 Release 页面）",
       "subtitle": "【今日更新 · 实用工具】开源小工具，详情看项目主页",
-      "localizedDescription": "【今日更新 · 实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.12.5-exp.1\n\n【最新版更新内容】\n### English\n\n> **Beta / Pre-release (`v0.12.5-exp.1`)** — Preview build for testing before the next stable release.\n\n- **LAN-only / intranet mode across all platforms.** Added a **LAN-only mode** option under Network & Logs / WAN Settings across `openuu-core`, macOS, Windows, Linux, iOS, Android, and HarmonyOS. When enabled, OpenUU skips public WAN signaling/relay registration and update checks, and restricts connections strictly to LAN, loopback, link-local, IPv6 ULA, and mesh-VPN (Tailscale `100.64.0.0/10`) addresses.\n- **Proportional client window scaling without resizing remote ([#58](https://github.com/onekb/OpenUU/issues/58)).** Hold `Cmd` (macOS) or `Ctrl` (Windows) while dragging a proxy window border to proportionally scale the local display size without modifying the remote application's logical window dimensions.\n- **macOS Developer ID signing & input injection fix ([#67](https://github.com/onekb/OpenUU/issues/67)).** Both Apple Silicon (`arm64`) and Intel (`x86_64`) macOS DMGs are now signed with an organization `Developer ID Application` certificate and Hardened Runtime; stripped inherited `Fn`/`NumPad`/`Help` modifier flags from injected macOS keyboard events.\n- **Windows HDR/WCG display capture fix ([#69](https://github.com/onekb/OpenUU/issues/69)).** Detected HDR/WCG displays via `IDXGIOutput6` in `openuu_win_media.dll` and stopped falling back to cursor-only GDI capture.\n- **Linux smooth wheel scroll & H.264 encoder stability ([#70](https://github.com/onekb/O\n…",
+      "localizedDescription": "【今日更新 · 实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.13.0-exp.2\n\n【最新版更新内容】\n### English\n\n**Major macOS UX overhaul for Remote Terminal (`SwiftTerm`) & File Manager (Finder-grade), default-enabled Files & Terminal, headless one-click entry points, and macOS WeChat 4.2 preview window close safety.**\n\n#### 1. Remote Files & Remote Terminal Enabled by Default\n- **Zero-friction default policy.** Both `allow_remote_files` and `allow_remote_terminal` now default to **enabled** on Hosts (with a one-time config migration for `v0.13.0-exp.1` profiles). Users can still disable either toggle anytime in **Security & Permissions**.\n\n#### 2. Real Interactive macOS Terminal (`SwiftTerm`)\n- **True VT100 / xterm-256color PTY rendering.** Replaced the basic text input box with `SwiftTerm`, feeding raw UTF-8/ANSI byte streams directly for full `vim`, `htop`, `tmux`, `less`, Tab completion, arrow-key history, `Ctrl+C`/`Ctrl+D`, and live debounced `TermResize` (`cols × rows`).\n- **Status bar & drag-to-upload.** Added live link mode + RTT + terminal geometry status strip (`● P2P / LAN / Relay · cols×rows · UTF-8`), `⌘+`/`⌘-` font zoom, `⌘K` clear, drag-local-files-to-upload into current `cwd`, and one-click jump to File Manager.\n\n#### 3. Finder-Grade macOS File Manager & One-Click Headless Entry Points\n- **Finder-style layout.** Rebuilt with `NavigationSplitView` + sortable multi-select `Table`, interactive clickable breadcrumb path bar (`⌘L` to edit/paste path), full right-click context menu (open, Quick Look preview, download to… / Downloads, batch download, rename, copy\n…",
       "category": "实用工具",
       "lock": "0",
-      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.12.5-exp.1/OpenUU-v0.12.5-exp.1-iOS-unsigned.ipa",
+      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0-exp.2/OpenUU-v0.13.0-exp.2-iOS-unsigned.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "007AFF",
-      "size": "13100391",
+      "size": "13207173",
       "screenshots": [
         "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
         "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
+      ]
+    },
+    {
+      "name": "Provenance",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
+      "developerName": "Provenance-Emu",
+      "version": "alpha",
+      "versionDate": "2026-12-21T11:07:12Z",
+      "versionDescription": "## Alpha Build `d02ea3d`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`d02ea3d`](https://github.com/Provenance-Emu/Provenance/commit/d02ea3dbc3678271d5a03eacadfad669e2e4d4b3) |\n| **Built** | 2026-12-21 11:05 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50769463114) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n756466e9b chore(changelog): absorb 1 fragment(s)\n```\n\n### Merged PRs\n- #4096: chore(changelog): absorb 1 pending fragment(s)\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 99 (114.2 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 776.5 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | \n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
+      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `d02ea3d`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`d02ea3d`](https://github.com/Provenance-Emu/Provenance/commit/d02ea3dbc3678271d5a03eacadfad669e2e4d4b3) |\n| **Built** | 2026-12-21 11:05 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50769463114) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n756466e9b chore(changelog): absorb 1 fragment(s)\n```\n\n### Merged PRs\n- #4096: chore(changelog): absorb 1 pending fragment(s)\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekl\n…",
+      "category": "游戏",
+      "lock": "0",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
+      "tintColor": "FF9500",
+      "size": "1239034049",
+      "screenshots": [
+        "https://provenance-emu.com/images/mockups/iphone-snes.png",
+        "https://provenance-emu.com/images/mockups/iphone-n64.png",
+        "https://provenance-emu.com/images/mockups/iphone-psx.png"
+      ]
+    },
+    {
+      "name": "MyDouyin",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
+      "developerName": "margbug01",
+      "version": "mobile-v0.4.9",
+      "versionDate": "2026-12-21T10:41:26Z",
+      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.9-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.9-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机 / 平板直播分屏、红果快进快退、海外代理与端内更新加固** **抖音直播** 支持发送直播间弹幕评论（打通伴侣在线链路、WebView 签名与明确错误诊断，#864），竖屏直播支持上下拖动调节画面与聊天区分屏比例，横屏新增仿 PC 左右并排弹幕聊天栏开关（#1247）。**红果短剧** 按住倍速快进在自动换集后持续保持无需松手重按，进度位于片头附近继续快退自动切回上一集末尾，并在「我的追剧 → 全部」将未看完剧集置顶排列（#1258 #1251）。**海外代理与应用内更新**：Android 海外登录/验证 WebView 流量统一桥接至已配置的 HTTPS 或带鉴权代理，解决配置 HTTPS/账密代理时 TikTok WebView 无法连通的问题（#1250）；加固 Android 14 与小米澎湃 HyperOS 2 应用内下载 APK 后的安装拉起与未知来源权限引导（#1260）。\n- **iOS / iPadOS 抖音沉浸手势与底栏、聚合直播网格及红果多季追剧升级** **iOS 抖音** 紧凑竖屏推荐页恢复深色底部导航栏常驻（#1245），修复从作者主页返回后沉浸流整体向下偏移错位的问题（#1244）；顶部频道标签改为左对齐，播放页横滑拆分为中左区切换顶部频道标签、右侧区域左滑进作者主页，并在根「发现」页支持再次轻点底栏当前页签直接呼出平台切换面板（#1269）。**iOS 聚合直播与红果短剧**：聚合直播「关注」页升级为双列/自适应网格卡片并准确区分「直播中 / 轮播 / 未开播」状态角标（#1263）；修复红果短剧取消追剧重启后反弹失效的问题，「我的追剧」将同系列多季漫剧归组展示，并在选集面板顶部新增季切换入口（#1267）。\n- **跨端漫画模式（MyComic）与共享内核修复（Android / iOS）** 共享内核同步上线 **MyComic** 漫画插件运行时与核心接口、插件声明式 `manifest.auth` / 频道视图 / `settings` 架构、**知乎插件 `v0.1.2`** 图集与动图支持、**MyIns `v0.1.8`** 瀑布流快速解析与预取，以及 **小红书插件 `v0.2.9`** 1080P 视频档位识别修复（#1271）；**聚合直播（MyLive）** 跨端同步纳入抖音关注开播直播间与虎牙/斗鱼列表（#1229）；**影视（MyTV）** 多站搜索在超时边界保留已返回站点结果并支持按站点过滤（#1233）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+      "subtitle": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
+      "localizedDescription": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.9-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.9-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机 / 平板直播分屏、红果快进快退、海外代理与端内更新加固** **抖音直播** 支持发送直播间弹幕评论（打通伴侣在线链路、WebView 签名与明确错误诊断，#864），竖屏直播支持上下拖动调节画面与聊天区分屏比例，横屏新增仿 PC 左右并排弹幕聊天栏开关（#1247）。**红果短剧** 按住倍速快进在自动换集后持续保持无需松手重按，进度位于片头附近继续快退自动切回上一集末尾，并在「我的追剧 → 全部」将未看完剧集置顶排列（#1258 #1251）。**海外代理与应用内更新**：Android 海外登录/验证 WebView 流量统一桥接至已配置的 HTTPS 或带鉴权代理，解决配置 HTTPS/账密代理时 TikTok WebView 无法连通的问题（#1250）；加固 Android 14 与小米澎湃 HyperOS 2 应用内下载 APK 后的安装拉起与未知来源权限引导（#1260）。\n- **iOS / iPadOS 抖音沉浸手势与底栏、聚合直播网格及红果多季追剧升级** **iOS 抖音** 紧凑竖屏推荐页恢复深色底部导航栏常驻（#1245），修复从作者主页返回后沉浸流整体向下偏移错位的问题（#1244）；顶部频道标签改为左对齐，播放页横滑拆分为中左区切换顶部频道标签、右侧区域左滑进作者主页，并在根「发现」页支持再次轻点底栏当前页签直接呼出平台切换面板（#1269）。**iOS 聚合直播与红果短剧**：聚合直播「关注」页升级为双列/自适应网格卡片并准确区分「直播中 / 轮播 / 未开播」状态角标（#1263）；修复红果短剧取消追剧重启后反弹失效的问题，「我的追剧」将同系列多季漫剧归组展示，并在选集面板顶部新增季切换入口（#1267）。\n- **跨端漫画模式（MyComic）与共享内核修复（Android / iOS）** 共享内核同步上线 **MyComic** 漫画插件运行时与核心接口、插件声明式 `manifest.auth` / 频道视图 / `settings` 架构、**知乎插件 `v0.1.2`** 图集与动图支持、**MyIns `v0.1.8`** 瀑布流快速解析与预取，以及 **小红书插件 `v0.2.9`** 1080P 视频档位识别修复（#1271）；**聚合直播（MyLive）** 跨端同步纳入抖音关注开播直播间与虎牙/斗鱼列表（#1229）；**影视（MyTV）** 多站搜索在超时边界保留已返回站点结果并支持按站点过滤（#1233）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltSto\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.9/mydouyin-ios-0.4.9-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
+      "tintColor": "3B82F6",
+      "size": "20554617",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
+      ]
+    },
+    {
+      "name": "红果果",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.a54731037-hg-ios",
+      "developerName": "a54731037",
+      "version": "1.3.77",
+      "versionDate": "2026-12-21T08:20:37Z",
+      "versionDescription": "## 本次更新\n\n- 修复播放时提示「拿不到播放地址 / 播放服务临时限制了这台设备的请求频率」的问题\n- 适配 2026 年 12 月起上游对播放签名中设备标识的新要求，恢复正常解析与播放\n- 同步修复剧集详情、批量资料等接口在相同情况下的空响应问题\n- 已安装 1.3.76 的用户直接覆盖安装本版本即可，无需卸载或重新登录",
+      "subtitle": "【今日更新 · 影音娱乐】看红果短剧的手机 App",
+      "localizedDescription": "【今日更新 · 影音娱乐】用来在 iPhone 上看红果短剧的 App，界面用了 iOS 新的液态玻璃样式，比较好看。\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.77-111\n\n【最新版更新内容】\n## 本次更新\n\n- 修复播放时提示「拿不到播放地址 / 播放服务临时限制了这台设备的请求频率」的问题\n- 适配 2026 年 12 月起上游对播放签名中设备标识的新要求，恢复正常解析与播放\n- 同步修复剧集详情、批量资料等接口在相同情况下的空响应问题\n- 已安装 1.3.76 的用户直接覆盖安装本版本即可，无需卸载或重新登录",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://github.com/a54731037/HG-ios/releases/download/v1.3.77-111/Hongguo-1.3.77-111-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/hg-ios.png",
+      "tintColor": "FF9500",
+      "size": "10210156",
+      "screenshots": [
+        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/01-discover.jpg",
+        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/02-search.jpg",
+        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/04-player.jpg"
       ]
     },
     {
@@ -48,29 +138,6 @@
         "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142623_APM.jpg",
         "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142629_APM.jpg",
         "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142636_APM.jpg"
-      ]
-    },
-    {
-      "name": "Provenance",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
-      "developerName": "Provenance-Emu",
-      "version": "alpha",
-      "versionDate": "2026-12-21T04:04:40Z",
-      "versionDescription": "## Alpha Build `34231fb`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`34231fb`](https://github.com/Provenance-Emu/Provenance/commit/34231fb37b03cd5d7b347e973bdf783d084a2a9c) |\n| **Built** | 2026-12-21 04:03 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50717247483) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n34231fb37 fix: include Catalyst-only cores in generated license manifests (#4084)\n5c82747a8 fix: restore iCube nightlies in the combined sideload source (#4091)\n```\n\n### Merged PRs\n- #4084: fix: include Catalyst-only cores in generated license manifests\n- #4091: fix: restore iCube nightlies in the combined sideload source\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 99 (114.1 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 776.5 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg10\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
-      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `34231fb`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`34231fb`](https://github.com/Provenance-Emu/Provenance/commit/34231fb37b03cd5d7b347e973bdf783d084a2a9c) |\n| **Built** | 2026-12-21 04:03 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/50717247483) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n34231fb37 fix: include Catalyst-only cores in generated license manifests (#4084)\n5c82747a8 fix: restore iCube nightlies in the combined sideload source (#4091)\n```\n\n### Merged PRs\n- #4084: fix: include Catalyst-only cores in generated license manifests\n- #4091: fix: restore iCube nightlies in the combined sideload source\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS\n…",
-      "category": "游戏",
-      "lock": "0",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
-      "tintColor": "FF9500",
-      "size": "1238957454",
-      "screenshots": [
-        "https://provenance-emu.com/images/mockups/iphone-snes.png",
-        "https://provenance-emu.com/images/mockups/iphone-n64.png",
-        "https://provenance-emu.com/images/mockups/iphone-psx.png"
       ]
     },
     {
@@ -184,27 +251,6 @@
       ]
     },
     {
-      "name": "MyDouyin",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
-      "developerName": "margbug01",
-      "version": "mobile-v0.4.7",
-      "versionDate": "2026-12-20T12:33:54Z",
-      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.7-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.7-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 搜索中文输入法、空降助手、老电视图标与夸克源断流修复** **TV 版搜索** 升级为支持系统输入法（IME）的真实输入框，可直接使用电视输入法、语音或蓝牙键盘输入中文（方向键聚焦不自动弹软键盘遮挡页面，按确认键、飞鼠点击或键盘直输进入编辑态，返回键先收起输入法，兼容原有 T9 / 全键盘 / 手机推送及 API 22 老电视，#1203）。**B 站空降助手（SponsorBlock）** 正式登陆 Android TV 与手机端（#1140）。修复 **Android TV 夸克等网盘源** 快进快退报 `ERROR_CODE_IO_NETWORK_CONNECTION_FAILED（ProtocolException: unexpected end of stream）`：Go 代理断流自动按断点续发 Range（最多 3 次），TV 播放器对已起播中途断流自动按当前进度重解析续播（每 2 分钟最多 3 次防循环，#1198）。全面排查 Android 6.0 老电视字形表，将右上角搜索图标 `⌕` 及全量 40+ 个老电视缺失符号替换为应用内矢量图标（`Glyph`）或纯文字，根治小米电视等机型豆腐块问题（#1200）。修复 RK3128 等盒子硬解误拦竖屏 1080P 降级 360P（#1150）；新增 TV 抖音清屏隐藏底部进度条开关（#1157）；修复影视片库切换分类侧栏抢焦点（#1162）与展开筛选遥控器焦点跳走（#1166）。\n- **Android 手机 / 平板体验增强与 B 站 / 红果 / WebDAV 修复** 修复手机短视频流「自动连播下一集」不自动切下一条的回归（#1144）；手机 **B 站** 恢复简介自由复制（#1133）、图文动态新增查看评论区（#1134）、双击发现与右上角刷新保留原内容并回到顶部（#1135 #1136）。离线下载页支持一键删除整部剧集文件（#1145）；红果短剧新增关闭切集「第 N 集」提示开关（#1155）；WebDAV 备份同步正式带上影视订阅源（#1143）；同步上线「无痕模式」（#1151）、「进入时刷新」（#1154）及影视隐藏「网盘」页设置（#1152）。\n- **iOS / iPadOS 起播提速与跨端内核修复** **iOS / iPadOS 红果短剧** 点击卡片立即展示播放页并并行化选集与详情拉取，实测起播耗时大幅缩短（Android 同步受益，#1148）；修复 iOS / Android 重启后已安装插件（如央视直播）从首页与聚合直播入口消失的问题（#1149）；修复跨端同步红果进度播放仍走本地旧进度（#1156）；内置 **小红书插件** 升级至 `v0.2.8`（修复微信/App 二合一扫码登录并新增 Cookie 导入，#1153）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
-      "subtitle": "【实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
-      "localizedDescription": "【实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.7-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.7-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 搜索中文输入法、空降助手、老电视图标与夸克源断流修复** **TV 版搜索** 升级为支持系统输入法（IME）的真实输入框，可直接使用电视输入法、语音或蓝牙键盘输入中文（方向键聚焦不自动弹软键盘遮挡页面，按确认键、飞鼠点击或键盘直输进入编辑态，返回键先收起输入法，兼容原有 T9 / 全键盘 / 手机推送及 API 22 老电视，#1203）。**B 站空降助手（SponsorBlock）** 正式登陆 Android TV 与手机端（#1140）。修复 **Android TV 夸克等网盘源** 快进快退报 `ERROR_CODE_IO_NETWORK_CONNECTION_FAILED（ProtocolException: unexpected end of stream）`：Go 代理断流自动按断点续发 Range（最多 3 次），TV 播放器对已起播中途断流自动按当前进度重解析续播（每 2 分钟最多 3 次防循环，#1198）。全面排查 Android 6.0 老电视字形表，将右上角搜索图标 `⌕` 及全量 40+ 个老电视缺失符号替换为应用内矢量图标（`Glyph`）或纯文字，根治小米电视等机型豆腐块问题（#1200）。修复 RK3128 等盒子硬解误拦竖屏 1080P 降级 360P（#1150）；新增 TV 抖音清屏隐藏底部进度条开关（#1157）；修复影视片库切换分类侧栏抢焦点（#1162）与展开筛选遥控器焦点跳走（#1166）。\n- **Android 手机 / 平板体验增强与 B 站 / 红果 / WebDAV 修复** 修复手机短视频流「自动连播下一集」不自动切下一条的回归（#1144）；手机 **B 站** 恢复简介自由复制（#1133）、图文动态新增查看评论区（#1134）、双击发现与右上角刷新保留原内容并回到顶部（#1135 #1136）。离线下载页支持一键删除整部剧集文件（#1145）；红果短剧新增关闭切集「第 N 集」提示开关（#1155）；WebDAV 备份同步正式带上影视订阅源（#1143）；同步上线「无痕模式」（#1151）、「进入时刷新」（#1154）及影视隐藏「网盘」页设置（#1152）。\n- **iOS / iPadOS 起播提速与跨端内核修复** **iOS / iPadOS 红果短剧** 点击卡片立即展示播放页并并行化选集与详情拉取，实测起播耗时大幅缩短（Android 同步受益，#1148）；修复 iOS / Android 重启后已安装插件（如央视直播）从首页与聚合直播入口消失的问题（#1149）；修复跨端同步红果进度播放仍走本\n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.7/mydouyin-ios-0.4.7-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
-      "tintColor": "3B82F6",
-      "size": "19513768",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
-      ]
-    },
-    {
       "name": "随身听书",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.whykang-ssts-android",
@@ -291,52 +337,6 @@
       "size": "16443461",
       "screenshots": [
         "https://opengraph.githubassets.com/1/owngoal-dev/TrollRecorder"
-      ]
-    },
-    {
-      "name": "红果果",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.a54731037-hg-ios",
-      "developerName": "a54731037",
-      "version": "1.3.75",
-      "versionDate": "2026-12-15T09:06:59Z",
-      "versionDescription": "## 本次更新\n\n- 修复部分剧集直接打开后停在暂停状态、点播放也没有反应的问题\n- 修复播放出错时自动重新获取播放地址后不会接着播的问题\n- 让自动恢复在反复失败时及时给出可重试的提示，不再一直卡着\n- 提升加密片源加载的稳定性",
-      "subtitle": "【影音娱乐】看红果短剧的手机 App",
-      "localizedDescription": "【影音娱乐】用来在 iPhone 上看红果短剧的 App，界面用了 iOS 新的液态玻璃样式，比较好看。\n\n项目主页：https://github.com/a54731037/HG-ios\n当前 Release：https://github.com/a54731037/HG-ios/releases/tag/v1.3.75-109\n\n【最新版更新内容】\n## 本次更新\n\n- 修复部分剧集直接打开后停在暂停状态、点播放也没有反应的问题\n- 修复播放出错时自动重新获取播放地址后不会接着播的问题\n- 让自动恢复在反复失败时及时给出可重试的提示，不再一直卡着\n- 提升加密片源加载的稳定性",
-      "category": "影音娱乐",
-      "lock": "0",
-      "downloadURL": "https://github.com/a54731037/HG-ios/releases/download/v1.3.75-109/Hongguo-1.3.75-109-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/hg-ios.png",
-      "tintColor": "FF9500",
-      "size": "10187955",
-      "screenshots": [
-        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/01-discover.jpg",
-        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/02-search.jpg",
-        "https://raw.githubusercontent.com/a54731037/HG-ios/main/screenshots/04-player.jpg"
-      ]
-    },
-    {
-      "name": "HGhubX",
-      "type": "1",
-      "bundleIdentifier": "com.hghubx.app",
-      "developerName": "zxsos",
-      "version": "3.8.2",
-      "versionDate": "2026-12-11T17:11:25Z",
-      "versionDescription": "# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。",
-      "subtitle": "【影音娱乐】纯壳视频客户端，自己加插件和站点",
-      "localizedDescription": "【影音娱乐】一个视频播放器外壳，本身不带任何视频源，需要自己接入插件或站点订阅后才能看，支持手机和电脑。\n\n项目主页：https://github.com/zxsos/HGhubX\n当前 Release：https://github.com/zxsos/HGhubX/releases/tag/v3.8.2\n\n【最新版更新内容】\n# HGhubX v3.8.2\n\n本次更新适用于标准版（Windows、macOS、Linux、Android、iOS 和 HarmonyOS），提升长剧集视频源单次抓取节点上限，并修复诊断日志已用空间统计偏高问题。\n\n## 新增与优化\n1. **长剧集视频源单次查询上限提升至 5000（#685）**：提升视频源运行时单次页面节点匹配数量上限，数百至上千集的短剧或长剧视频源可直接完整加载全集目录，不再被截断在 200 集。\n\n## 修复\n1. **诊断日志已用空间统计超限（#686）**：日志容量统计不再重复计入临时私有导出副本，设置页已用空间与设定上限保持一致；启动、调整上限与清空日志时自动清理历史滞留导出，仅保留最新一份。\n\n## 安装与兼容提示\n- Windows 安装包支持覆盖升级，也可使用便携包；macOS 使用 Universal DMG；Linux 按发行版选择 amd64 DEB 或 x86_64 RPM。\n- Android 请按处理器架构选择签名 APK（`versionCode=3008002`），以相同签名覆盖安装可保留应用数据；iOS IPA 与 HarmonyOS HAP 如有提供，均需自行签名安装。\n- Android TV 同步独立发布为 `tv-v3.8.1`，不与标准版混装。\n\n## 验证\n- 主干最新代码已通过[标准版 CI #48824229958](https://github.com/zxsos/HGhubX/actions/runs/48824229958)与[TV CI #48824230145](https://github.com/zxsos/HGhubX/actions/runs/48824230145)。\n- 发布前已完成本地版本字段同步、文档链接、壳净度、i18n、体积预算与 Apple 工作流核验。",
-      "category": "影音娱乐",
-      "lock": "0",
-      "downloadURL": "https://github.com/zxsos/HGhubX/releases/download/v3.8.2/HGhubX_3.8.2_ios.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/icon.webp",
-      "tintColor": "60CDFF",
-      "size": "8061957",
-      "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
       ]
     },
     {
