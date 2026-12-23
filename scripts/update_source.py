@@ -45,7 +45,8 @@ def clean_version(tag, full):
     if full == "mabDc/eso":
         m = re.search(r"(\d+\.\d+\.\d+)", tag)
         return m.group(1) if m else tag
-    v = tag.lstrip("vV")
+    v = re.sub(r"^ipa-v?", "", tag)
+    v = v.lstrip("vV")
     v = re.sub(r"-release$", "", v)
     if full == "a54731037/HG-ios":
         v = re.sub(r"-\d+$", "", v)
