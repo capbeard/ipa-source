@@ -6,9 +6,9 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
-      "name": "newworld",
+      "name": "新世界",
       "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.capbeard-newworld",
+      "bundleIdentifier": "app.newworld.ios",
       "developerName": "capbeard",
       "version": "0.1.1",
       "versionDate": "2026-12-23T13:40:29Z",

@@ -678,8 +678,8 @@
       ]
     },
     {
-      "name": "newworld",
-      "bundleIdentifier": "com.capbeard.ipasource.capbeard-newworld",
+      "name": "新世界",
+      "bundleIdentifier": "app.newworld.ios",
       "developerName": "capbeard",
       "subtitle": "新世界 — 推开门，就是新世界。发现好东西，照着搭出来。",
       "localizedDescription": "新世界 — 推开门，就是新世界。发现好东西，照着搭出来。\n\n项目主页：https://github.com/capbeard/newworld\n\n【最新版更新内容】\n## 版本信息\n\n- 版本号：`v0.1.1`（Tag：`ipa-v0.1.1`）\n- 附件：`newworld-v0.1.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：3.09 MB（3242691 字节）\n- SHA-256：`ab17999c70bbde90da61ea7ceaa120e1431f761a5c82e6ff6c81b0bb2fecf665`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（复用 PWA 同一套 Astro 前端）\n\n## 本次变更（IPA MVP 核心能力）\n\n- 五页套壳（发现 / 应用 / 私服 / 收藏 / 设置）与线上 PWA 同源同数据，外链走系统浏览器，本地 JSON 备份与 PWA 无损互通。\n- Network-First 离线缓存（IndexedDB + 随包快照兜底），带缓存时间戳与离线轻提示，恢复联网或切回前台自动刷新。\n- 本地通知检查收藏更新（不依赖 APNs）：启动 + 每日最多一次后台检查，同版本不重复通知，点击直达收藏待更新筛选，设置页可关闭。\n- 一键转 LCSign（`loadcontroller://import`）支持安装探测，未装时自动复制 `.ipa` 直链并提示，同时自动收藏记录版本。\n- iOS 分享扩展支持从 Safari 等应用分享 AltSource / F-Droid / 新世界 JSON 源链接，预览确认后加入自定义源，坏链接或非法协议仅报人话错误不写坏数据。\n- 数据契约版本化（`schemaVersion: 1`）：缺省兼容、未知字段忽略，遇到更高契约版本仅展示非阻塞更新横幅，绝不白屏。\n\n## 签名与安装方法\n\n### 1. LCSign 导入签名\n1. 在本页 Assets 下载 `newworld-v0.1.1-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源直接导入。\n2. 在 LCSign 中导入你的个人证书 / 描述文件，直接签名并安装。\n3. 本包为纯未签名产物，已校验不含 `embedded.mobileprovision`，签名工具会自动注入描述文件。\n\n### 2. Bundle ID 可自由改写\n- 默认主包 Bundle ID：`app.newworld.ios`\n- 默认分享扩展 Bundle ID：`app.newworld.ios.ShareExtension`\n- 若使用显式 App ID 证书或 LCSign 签名，可自由改写主包 Bundle ID（如需保留分享扩展，请保持扩展为 `<主包ID>.ShareExtension`）。\n- 分享扩展已采用 `newworld://import-source` URL Scheme 传参，不强依赖 App Group 能力，避免改写 Bundle ID 后导入失效。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响五页浏览、离线缓存、本地通知、一键转 LCSign 与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` \n…",
