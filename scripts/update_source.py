@@ -21,6 +21,19 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "")
 STARRED_USER = os.environ.get("IPA_SOURCE_USER", "capbeard")
 SYNC_MEMBERSHIP = os.environ.get("IPA_SOURCE_SYNC", "1") != "0"
 
+# Curated identity overrides keyed by repo full name. Applied on every run
+# (placeholder creation and existing entries) so sync never reverts them.
+# bundleIdentifier must be the real ID inside the IPA, name the display name.
+APP_OVERRIDES = {
+    "capbeard/newworld": {"name": "新世界", "bundleIdentifier": "app.newworld.ios"},
+}
+
+
+def apply_overrides(app, full):
+    for key, value in APP_OVERRIDES.get(full, {}).items():
+        app[key] = value
+    return app
+
 
 def api(path):
     req = urllib.request.Request(
@@ -105,7 +118,7 @@ def placeholder_app(repo):
     owner, name = full.split("/", 1)
     desc = (repo.get("description") or "").strip()
     slug = re.sub(r"[^a-z0-9]+", "-", full.lower()).strip("-")
-    return {
+    return apply_overrides({
         "name": name,
         "bundleIdentifier": f"com.capbeard.ipasource.{slug}",
         "developerName": owner,
@@ -120,7 +133,7 @@ def placeholder_app(repo):
         "category": "utilities",
         "tintColor": "#3B82F6",
         "screenshots": ["https://opengraph.githubassets.com/1/" + full],
-    }
+    }, full)
 
 
 def sync_membership(src):
@@ -169,6 +182,7 @@ def main():
         full = repo_of(app)
         if not full:
             continue
+        apply_overrides(app, full)
         try:
             releases = api(f"/repos/{full}/releases?per_page=10")
         except Exception as e:
