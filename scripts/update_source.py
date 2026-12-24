@@ -25,7 +25,7 @@ SYNC_MEMBERSHIP = os.environ.get("IPA_SOURCE_SYNC", "1") != "0"
 # (placeholder creation and existing entries) so sync never reverts them.
 # bundleIdentifier must be the real ID inside the IPA, name the display name.
 APP_OVERRIDES = {
-    "capbeard/newworld": {"name": "新世界", "bundleIdentifier": "app.newworld.ios"},
+    "capbeard/polaris": {"name": "Polaris", "bundleIdentifier": "app.newworld.ios"},
 }
 
 
