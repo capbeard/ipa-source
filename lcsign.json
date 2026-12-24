@@ -11,19 +11,63 @@
       "bundleIdentifier": "app.polaris.ios",
       "developerName": "capbeard",
       "version": "0.3.3",
-      "versionDate": "2026-12-24T14:23:55Z",
-      "versionDescription": "## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.3.3`（Tag：`ipa-v0.3.3`）\n- 附件：`polaris-v0.3.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：6.97 MB（7307228 字节）\n- SHA-256：`9afb318bc147302b0c4a972bbc4e7a99b582a8973f39865f6c58c3d2ce3d12da`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- 彻底移除「今日种草」及全部 RSS/TG 信息流管线与缓存数据，应用页回归纯净高星应用目录（搜索 + 分类 + 列表直达首屏）。\n- 清理旧版 Telegram 推送管线残留（`notify-telegram.mjs`、`alert-failure.mjs` 及相关 Actions secrets/告警步骤）。\n- 启动时自动清理孤儿 localStorage 键（`polaris:read-picks:v1`、`polaris:daily-picks-collapsed:v1`），旧版含 `feed` 收藏与 `enabledFeedSources` 的备份 JSON 仍可无损兼容导入。\n- Service Worker 缓存升至 `polaris-cache-v2`，自动淘汰旧信息流缓存。\n- 保留不变：三底栏（应用 / 收藏 / 设置）、iOS / 安卓切换、自定义源、镜像默认开启、分裂按钮与长按切换 5 款签名工具、Bundle ID `app.polaris.ios` 与双 URL Scheme（`polaris://` + `newworld://`）。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.3.3-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响三页浏览、离线缓存、本地通知、转签名分裂按钮与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（https://polaris.finn199502.workers.dev）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源应用动态，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
+      "versionDate": "2026-12-24T15:45:09Z",
+      "versionDescription": "## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.3.3`（Tag：`ipa-v0.3.3`）\n- 附件：`polaris-v0.3.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.02 MB（7359440 字节）\n- SHA-256：`45f173dce43aa27283379bbaccda6477a7708d254aab08b2f72b8b79804d6360`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **iOS 搜索防放大与 GitHub 搜索净化**：全站输入框移动端字号统一为 `16px`（viewport 补 `maximum-scale=1, viewport-fit=cover`），消除聚焦放大；GitHub 公开搜索对齐 `AppCard` 视觉、过滤/折叠 `homebrew-*` 等非安装包噪音仓库，确保 `390px` 零横向溢出。\n- **收藏页分段指标条与 ETag 实时追更**：合并统计卡与筛选为三格毛玻璃分段条（`全部` / `已下载` / `可更新`）；支持并发 `ETag` / `If-None-Match` 实时检查更新（30 分钟静默节流 + 设置页可选本地 GitHub PAT）；新增「标为已装」「跳过此版」「全部标为已装」消红点闭环，`/favorites` 与 `/settings` 消除水合闪烁。\n- **浅色极黑主色与默认跟随系统**：深色模式保持黑金不变；浅色模式主按钮与大块选中态改为 `#111318` 深炭黑 + 纯白字，暖琥珀退居微点缀；新用户默认外观主题改为「跟随系统」（老用户偏好不变）。\n- **全站卡片操作栏统一与布局精修**：iOS 端卡片底部严格单行（左侧 `[收藏][复制][下载]`、右侧实心分裂按钮 `[LCSign | ▾]`），安卓端保留右侧 `[下载]`；自定义源 PC 端补齐双列网格、搜索框一键清空、设置页按使用频率重排为三组并补齐图标对齐。\n- **自定义源升级与直链/架构修正**：支持 Tailscale / 局域网 `http://` 源（iOS 原生 `CapacitorHttp` + ATS `NSAllowsArbitraryLoads` 直连，HTTPS 网页版给出明确引导）；记住上次视图、有源默认折叠表单；新增单源与一键全部强制刷新、30 分钟 SWR 缓存与静默后台刷新（失败不弹报错 Toast）；补齐源与源内应用图标及 Polaris 自身图标回退；修正直链镜像不再误代理 `/releases/tag/` 页面；安卓 APK 架构优先级改为 `arm64-v8a` > `universal` > `arm32v7`。\n- **保留不变**：三底栏（应用 / 收藏 / 设置）、Bundle ID `app.polaris.ios` 与双 URL Scheme（`polaris://` + `newworld://`）、镜像默认开启、长按切换 5 款签名工具与无后端纯静态架构。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.3.3-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响三页浏览、离线缓存、本地通知、转签名分裂按钮与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（https://polaris.finn199502.workers.dev）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源应用动态，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
       "subtitle": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。",
-      "localizedDescription": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。\n\n项目主页：https://github.com/capbeard/polaris\n\n【最新版更新内容】\n## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.3.3`（Tag：`ipa-v0.3.3`）\n- 附件：`polaris-v0.3.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：6.97 MB（7307228 字节）\n- SHA-256：`9afb318bc147302b0c4a972bbc4e7a99b582a8973f39865f6c58c3d2ce3d12da`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- 彻底移除「今日种草」及全部 RSS/TG 信息流管线与缓存数据，应用页回归纯净高星应用目录（搜索 + 分类 + 列表直达首屏）。\n- 清理旧版 Telegram 推送管线残留（`notify-telegram.mjs`、`alert-failure.mjs` 及相关 Actions secrets/告警步骤）。\n- 启动时自动清理孤儿 localStorage 键（`polaris:read-picks:v1`、`polaris:daily-picks-collapsed:v1`），旧版含 `feed` 收藏与 `enabledFeedSources` 的备份 JSON 仍可无损兼容导入。\n- Service Worker 缓存升至 `polaris-cache-v2`，自动淘汰旧信息流缓存。\n- 保留不变：三底栏（应用 / 收藏 / 设置）、iOS / 安卓切换、自定义源、镜像默认开启、分裂按钮与长按切换 5 款签名工具、Bundle ID `app.polaris.ios` 与双 URL Scheme（`polaris://` + `newworld://`）。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.3.3-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩\n…",
+      "localizedDescription": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。\n\n项目主页：https://github.com/capbeard/polaris\n\n【最新版更新内容】\n## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.3.3`（Tag：`ipa-v0.3.3`）\n- 附件：`polaris-v0.3.3-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.02 MB（7359440 字节）\n- SHA-256：`45f173dce43aa27283379bbaccda6477a7708d254aab08b2f72b8b79804d6360`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.3.3）\n\n> **从 v0.2.x 及更早版本升级的迁移指南**：由于包名已收口为 `app.polaris.ios`，老版本用户需先在旧 App 的『设置 → 备份与恢复』导出 JSON，卸载旧包后安装新包，再导入 JSON 恢复收藏与配置。\n\n- **iOS 搜索防放大与 GitHub 搜索净化**：全站输入框移动端字号统一为 `16px`（viewport 补 `maximum-scale=1, viewport-fit=cover`），消除聚焦放大；GitHub 公开搜索对齐 `AppCard` 视觉、过滤/折叠 `homebrew-*` 等非安装包噪音仓库，确保 `390px` 零横向溢出。\n- **收藏页分段指标条与 ETag 实时追更**：合并统计卡与筛选为三格毛玻璃分段条（`全部` / `已下载` / `可更新`）；支持并发 `ETag` / `If-None-Match` 实时检查更新（30 分钟静默节流 + 设置页可选本地 GitHub PAT）；新增「标为已装」「跳过此版」「全部标为已装」消红点闭环，`/favorites` 与 `/settings` 消除水合闪烁。\n- **浅色极黑主色与默认跟随系统**：深色模式保持黑金不变；浅色模式主按钮与大块选中态改为 `#111318` 深炭黑 + 纯白字，暖琥珀退居微点缀；新用户默认外观主题改为「跟随系统」（老用户偏好不变）。\n- **全站卡片操作栏统一与布局精修**：iOS 端卡片底部严格单行（左侧 `[收藏][复制][下载]`、右侧实心分裂按钮 `[LCSign | ▾]`），安卓端保留右侧 `[下载]`；自定义源 PC 端补齐双列网格、搜索框一键清空、设置页按使用频率重排为三组并补齐图标对齐。\n- **自定义源升级与直链/架构修正**：支持 Tailscale / 局域网 `http://` 源（iOS 原生 `CapacitorHttp` + ATS `NSAllowsArbitraryLoads` 直连，HTTPS 网页版给出明确引导）；记住上次视图、有源默认折叠表单；新增单源与一键全部强制刷新、30 分钟 SWR 缓存与静默后台刷新（失败不弹报错 Toast）；补齐源与源内应用图标及 Polaris 自身图标回退；修正直链镜像不再误代理 `/releases/tag/` 页面；安卓 APK 架构优先级改为 `arm64-v8a` > `universal` > `arm32v7`。\n- **保留不变**：三底栏（应用 / 收藏 / 设置）、Bundle ID `app.polaris.ios` 与双 URL Scheme（`polaris://` + `newworld://`）、镜像默认开启、长按切换 5 款签名工具与无后端纯静态架构。\n\n## \n…",
       "category": "实用工具",
       "lock": "0",
       "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.3.3/polaris-v0.3.3-unsigned.ipa",
       "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/120260579?v=4",
+      "iconURL": "https://polaris.finn199502.workers.dev/apple-touch-icon.png",
       "tintColor": "3B82F6",
-      "size": "7307228",
+      "size": "7359440",
       "screenshots": [
         "https://opengraph.githubassets.com/1/capbeard/polaris"
+      ]
+    },
+    {
+      "name": "Getipa",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.sngxpro3-getipa",
+      "developerName": "sngxpro3",
+      "version": "1.5.9",
+      "versionDate": "2026-12-24T14:54:28Z",
+      "versionDescription": "Getipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+      "subtitle": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign ",
+      "localizedDescription": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro\n\n项目主页：https://github.com/sngxpro3/Getipa\n\n【最新版更新内容】\nGetipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "3B82F6",
+      "size": "3355627",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/sngxpro3/Getipa"
+      ]
+    },
+    {
+      "name": "Provenance",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
+      "developerName": "Provenance-Emu",
+      "version": "alpha",
+      "versionDate": "2026-12-24T14:42:14Z",
+      "versionDescription": "## Alpha Build `698f7f9`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`698f7f9`](https://github.com/Provenance-Emu/Provenance/commit/698f7f906016e2613a43e0aa9d906c17a8fca2bc) |\n| **Built** | 2026-12-24 14:37 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51530102785) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n698f7f906 fix: handle resilient netplay and distribution enums in binary consumers (#4139)\ncfdd117a8 [Agent] build: use Mac Studio for trusted Dev workspace builds (#4136)\n3c744bb5d fix: use picker copies for LiveContainer library imports (#4137)\n1d8459a8d feat: add, remove and reorder AUv3 effects live, including Dolphin (#4135)\naba2dfd73 refactor: consume tagged PVJIT, PVControllerDSU and PVNetplay frameworks (#4138)\n```\n\n### Merged PRs\n- #4135: feat: add, remove and reorder AUv3 effects live, including Dolphin\n- #4136: [Agent] build: use Mac Studio for trusted Dev workspace builds\n- #4137: fix: use picker copies for LiveContainer library imports\n- #4138: refactor: consume tagged PVJIT, PVControllerDSU and PVNetplay frameworks\n- #4139: fix: handle resilient netplay and distribution enums in binary consumers\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 98 (114.0 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
+      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `698f7f9`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`698f7f9`](https://github.com/Provenance-Emu/Provenance/commit/698f7f906016e2613a43e0aa9d906c17a8fca2bc) |\n| **Built** | 2026-12-24 14:37 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51530102785) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n698f7f906 fix: handle resilient netplay and distribution enums in binary consumers (#4139)\ncfdd117a8 [Agent] build: use Mac Studio for trusted Dev workspace builds (#4136)\n3c744bb5d fix: use picker copies for LiveContainer library imports (#4137)\n1d8459a8d feat: add, remove and reorder AUv3 effects live, including Dolphin (#4135)\naba2dfd73 refactor: consume tagged PVJIT, PVControllerDSU and PVNetplay frameworks (#4138)\n```\n\n### Merged PRs\n- #4135: feat: add, remove and reorder AUv3 effects live, including Dolphin\n- #4136: [Agent] build: use Mac Studio for trusted Dev workspace builds\n- #4137: fix: use picker copies for LiveContainer library imports\n- #4138: refactor: consume tagged PVJIT, PVControllerDSU and PVNetplay frameworks\n- #4139: fix: handle resilient netplay and distribution enums in binary consumers\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app \n…",
+      "category": "游戏",
+      "lock": "0",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
+      "tintColor": "FF9500",
+      "size": "1239437879",
+      "screenshots": [
+        "https://provenance-emu.com/images/mockups/iphone-snes.png",
+        "https://provenance-emu.com/images/mockups/iphone-n64.png",
+        "https://provenance-emu.com/images/mockups/iphone-psx.png"
       ]
     },
     {
@@ -45,50 +89,6 @@
       "size": "18209190",
       "screenshots": [
         "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
-      ]
-    },
-    {
-      "name": "Getipa",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.sngxpro3-getipa",
-      "developerName": "sngxpro3",
-      "version": "1.5.8",
-      "versionDate": "2026-12-24T14:17:33Z",
-      "versionDescription": "Getipa v1.5.8 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-      "subtitle": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign ",
-      "localizedDescription": "【今日更新 · 实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro\n\n项目主页：https://github.com/sngxpro3/Getipa\n\n【最新版更新内容】\nGetipa v1.5.8 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.8/Getipa-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "3B82F6",
-      "size": "3286804",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/sngxpro3/Getipa"
-      ]
-    },
-    {
-      "name": "Provenance",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
-      "developerName": "Provenance-Emu",
-      "version": "alpha",
-      "versionDate": "2026-12-24T04:02:06Z",
-      "versionDescription": "## Alpha Build `b92a07f`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`b92a07f`](https://github.com/Provenance-Emu/Provenance/commit/b92a07f14c2400a3a6f386b3ff3816430e862354) |\n| **Built** | 2026-12-24 04:00 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51494296350) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nb92a07f14 [Agent] fix(input): isolate iOS library header focus updates (#4134)\n079953d11 [Agent] feat(input): navigate the iOS library header and customize controller shortcuts (#4133)\n```\n\n### Merged PRs\n- #4133: [Agent] feat(input): navigate the iOS library header and customize controller shortcuts\n- #4134: [Agent] fix(input): isolate iOS library header focus updates\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 113 |\n| **Support frameworks** | 99 (114.3 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.8 KB | 3DO | 0 |\n| Atari 800 | 591.2 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.4 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 780.6 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.0 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX \n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
-      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `b92a07f`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`b92a07f`](https://github.com/Provenance-Emu/Provenance/commit/b92a07f14c2400a3a6f386b3ff3816430e862354) |\n| **Built** | 2026-12-24 04:00 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51494296350) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nb92a07f14 [Agent] fix(input): isolate iOS library header focus updates (#4134)\n079953d11 [Agent] feat(input): navigate the iOS library header and customize controller shortcuts (#4133)\n```\n\n### Merged PRs\n- #4133: [Agent] feat(input): navigate the iOS library header and customize controller shortcuts\n- #4134: [Agent] fix(input): isolate iOS library header focus updates\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs \n…",
-      "category": "游戏",
-      "lock": "0",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
-      "tintColor": "FF9500",
-      "size": "1238722877",
-      "screenshots": [
-        "https://provenance-emu.com/images/mockups/iphone-snes.png",
-        "https://provenance-emu.com/images/mockups/iphone-n64.png",
-        "https://provenance-emu.com/images/mockups/iphone-psx.png"
       ]
     },
     {
