@@ -6,6 +6,27 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "Polaris",
+      "type": "1",
+      "bundleIdentifier": "app.newworld.ios",
+      "developerName": "capbeard",
+      "version": "0.2.1",
+      "versionDate": "2026-12-24T02:14:39Z",
+      "versionDescription": "## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.2.1`（Tag：`ipa-v0.2.1`）\n- 附件：`polaris-v0.2.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.31 MB（7668690 字节）\n- SHA-256：`3a874184d56438e2780f403fc442b56ef7258e9a04182ec13ee2f18dec88cdb1`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.2.1）\n\n- 仓库已更名为 `capbeard/polaris`，仓内硬编码旧仓库 URL 已全部更新，不再依赖重定向。\n- 站内新手引导弹窗（OnboardingModal）与重复说明入口已移除；完整新手上手指南迁移至仓库主页 README「快速上手」，设置页仅保留一条 README 指南链接。\n- 移除顶部品牌栏（图标 + Polaris + 口号），所有页面直达内容；品牌保留在设置页「关于 Polaris」与 README。\n- 新增顶部安全区/状态栏防透毛玻璃遮罩（`nw-status-backdrop`），深浅双色模式下滚动内容不再透到时间/电量下方，吸顶筛选栏同步贴合安全区下沿。\n- 同步合入 `main` 分支最新每小时数据管线产物（保留 `schemaVersion: 1` 与 `generatedAt`）。\n- 保持不变：Bundle ID（`app.newworld.ios`）、URL Scheme（`newworld://`）、四底栏（发现 / 应用 / 收藏 / 设置）、设置页进阶私服入口、浅色/深色双版图标、镜像加速默认开启与长按切换 5 款签名工具。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.2.1-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 可自由改写\n- 默认主包 Bundle ID：`app.newworld.ios`（为保证已有源与链接连续性，本轮保留不改）\n- 默认分享扩展 Bundle ID：`app.newworld.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `newworld://import-source` URL Scheme 传参，不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响四页浏览、离线缓存、本地通知、转签名长按切换与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（https://newworld.finn199502.workers.dev）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源自建信息，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
+      "subtitle": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。",
+      "localizedDescription": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。\n\n项目主页：https://github.com/capbeard/polaris\n\n【最新版更新内容】\n## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.2.1`（Tag：`ipa-v0.2.1`）\n- 附件：`polaris-v0.2.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.31 MB（7668690 字节）\n- SHA-256：`3a874184d56438e2780f403fc442b56ef7258e9a04182ec13ee2f18dec88cdb1`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.2.1）\n\n- 仓库已更名为 `capbeard/polaris`，仓内硬编码旧仓库 URL 已全部更新，不再依赖重定向。\n- 站内新手引导弹窗（OnboardingModal）与重复说明入口已移除；完整新手上手指南迁移至仓库主页 README「快速上手」，设置页仅保留一条 README 指南链接。\n- 移除顶部品牌栏（图标 + Polaris + 口号），所有页面直达内容；品牌保留在设置页「关于 Polaris」与 README。\n- 新增顶部安全区/状态栏防透毛玻璃遮罩（`nw-status-backdrop`），深浅双色模式下滚动内容不再透到时间/电量下方，吸顶筛选栏同步贴合安全区下沿。\n- 同步合入 `main` 分支最新每小时数据管线产物（保留 `schemaVersion: 1` 与 `generatedAt`）。\n- 保持不变：Bundle ID（`app.newworld.ios`）、URL Scheme（`newworld://`）、四底栏（发现 / 应用 / 收藏 / 设置）、设置页进阶私服入口、浅色/深色双版图标、镜像加速默认开启与长按切换 5 款签名工具。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.2.1-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 可自由改写\n- 默认主包 Bundle ID：`app.newworld.ios`（为保证已有源与链接连续性，本轮保留不改）\n- 默认分享扩展 Bundle ID：`app.newworld.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `newworld://import-source` URL Scheme 传参，不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响四页浏览、离线缓存、本地通知、转签名长按切换与手动添加自定义源等全\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.2.1/polaris-v0.2.1-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/120260579?v=4",
+      "tintColor": "3B82F6",
+      "size": "7668690",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/capbeard/polaris"
+      ]
+    },
+    {
       "name": "Provenance",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
@@ -26,27 +47,6 @@
         "https://provenance-emu.com/images/mockups/iphone-snes.png",
         "https://provenance-emu.com/images/mockups/iphone-n64.png",
         "https://provenance-emu.com/images/mockups/iphone-psx.png"
-      ]
-    },
-    {
-      "name": "新世界",
-      "type": "1",
-      "bundleIdentifier": "app.newworld.ios",
-      "developerName": "capbeard",
-      "version": "0.2.0",
-      "versionDate": "2026-12-23T16:23:59Z",
-      "versionDescription": "## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.2.0`（Tag：`ipa-v0.2.0`）\n- 附件：`polaris-v0.2.0-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.32 MB（7675231 字节）\n- SHA-256：`e46a3f02f7bf7c508f958f3566b37e89e31e8711b4d459abc0354dc699ee6fce`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.2.0）\n\n- 品牌升级为 Polaris，口号「跟着北极星，找好应用」，启用北极星浅色/深色双版图标（Xcode 16 Universal 1024x1024 自适应深浅外观；PWA 同步支持）。\n- 定位聚焦第三方应用发现、收藏与下载：底栏精简为四页（发现 / 应用 / 收藏 / 设置）；私服容器完整保留并收进「设置 -> 进阶 -> 私服容器」。\n- 修复 iOS 原生壳无扩展名路径回退根首页问题，四底栏、私服进阶入口、本地通知及分享导入全部自动适配 `/index.html`。\n- 转签名工具支持长按切换：短按使用默认工具（默认 LCSign），长按弹出已核验公开 URL Scheme 工具列表（LCSign / Feather / SideStore / AltStore / TrollStore），选择即记住为默认，未装保留复制直链回退。\n- 镜像下载加速默认开启并自动测速择优（全不可达时自动回退官方直连）；设置页清理为单一开关，移除 Bot 假绑定入口，保留「使用说明」站内弹窗，版本号构建期自动注入真实值。\n- 发现页缩短种草到收藏路径：卡片支持一键收藏，命中站内目录的应用支持「直达应用」直跳并自动展开详情。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.2.0-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 可自由改写\n- 默认主包 Bundle ID：`app.newworld.ios`（为保证已有源与链接连续性，本轮保留不改）\n- 默认分享扩展 Bundle ID：`app.newworld.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `newworld://import-source` URL Scheme 传参，不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响四页浏览、离线缓存、本地通知、转签名长按切换与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（https://newworld.finn199502.workers.dev）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源自建信息，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
-      "subtitle": "【实用工具】新世界 — 推开门，就是新世界。发现好东西，照着搭出来。",
-      "localizedDescription": "【实用工具】新世界 — 推开门，就是新世界。发现好东西，照着搭出来。\n\n项目主页：https://github.com/capbeard/newworld\n\n【最新版更新内容】\n## 版本信息\n\n- 应用名称：Polaris（跟着北极星，找好应用）\n- 版本号：`v0.2.0`（Tag：`ipa-v0.2.0`）\n- 附件：`polaris-v0.2.0-unsigned.ipa`（未签名 IPA）\n- 文件大小：7.32 MB（7675231 字节）\n- SHA-256：`e46a3f02f7bf7c508f958f3566b37e89e31e8711b4d459abc0354dc699ee6fce`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.2.0）\n\n- 品牌升级为 Polaris，口号「跟着北极星，找好应用」，启用北极星浅色/深色双版图标（Xcode 16 Universal 1024x1024 自适应深浅外观；PWA 同步支持）。\n- 定位聚焦第三方应用发现、收藏与下载：底栏精简为四页（发现 / 应用 / 收藏 / 设置）；私服容器完整保留并收进「设置 -> 进阶 -> 私服容器」。\n- 修复 iOS 原生壳无扩展名路径回退根首页问题，四底栏、私服进阶入口、本地通知及分享导入全部自动适配 `/index.html`。\n- 转签名工具支持长按切换：短按使用默认工具（默认 LCSign），长按弹出已核验公开 URL Scheme 工具列表（LCSign / Feather / SideStore / AltStore / TrollStore），选择即记住为默认，未装保留复制直链回退。\n- 镜像下载加速默认开启并自动测速择优（全不可达时自动回退官方直连）；设置页清理为单一开关，移除 Bot 假绑定入口，保留「使用说明」站内弹窗，版本号构建期自动注入真实值。\n- 发现页缩短种草到收藏路径：卡片支持一键收藏，命中站内目录的应用支持「直达应用」直跳并自动展开详情。\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.2.0-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 可自由改写\n- 默认主包 Bundle ID：`app.newworld.ios`（为保证已有源与链接连续性，本轮保留不改）\n- 默认分享扩展 Bundle ID：`app.newworld.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `newworld://import-source` URL Scheme 传参，不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响四页浏览、离线缓存、本\n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/capbeard/newworld/releases/download/ipa-v0.2.0/polaris-v0.2.0-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/120260579?v=4",
-      "tintColor": "3B82F6",
-      "size": "7675231",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/capbeard/newworld"
       ]
     },
     {
