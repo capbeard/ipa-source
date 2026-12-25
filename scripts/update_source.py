@@ -317,6 +317,7 @@ def main():
         "identifier": "capbeard.ipa-source",
         "sourceURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/lcsign.json",
         "sourceicon": src.get("iconURL", ""),
+        "iconURL": src.get("iconURL", ""),
         "message": src.get("description", ""),
         "apps": lc_apps,
     }
