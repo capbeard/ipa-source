@@ -388,13 +388,13 @@
       "bundleIdentifier": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
       "developerName": "lovegaoshi",
       "subtitle": "听 B 站音乐的播放器",
-      "localizedDescription": "用来听哔哩哔哩上音乐的播放器 App。\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-21",
+      "localizedDescription": "用来听哔哩哔哩上音乐的播放器 App。\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-25",
       "versions": [
         {
-          "version": "2026.12.21",
-          "date": "2026-12-21T04:08:54Z",
-          "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-21/APM.ipa",
-          "size": 39030933,
+          "version": "2026.12.25",
+          "date": "2026-12-25T21:38:42Z",
+          "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-25/APM.ipa",
+          "size": 39098158,
           "localizedDescription": "项目主页：https://github.com/lovegaoshi/azusa-player-mobile"
         }
       ],

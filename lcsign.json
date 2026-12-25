@@ -7,6 +7,29 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "azusa-player",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
+      "developerName": "lovegaoshi",
+      "version": "2026.12.25",
+      "versionDate": "2026-12-25T21:38:42Z",
+      "versionDescription": "项目主页：https://github.com/lovegaoshi/azusa-player-mobile",
+      "subtitle": "【今日更新 · 影音娱乐】听 B 站音乐的播放器",
+      "localizedDescription": "【今日更新 · 影音娱乐】用来听哔哩哔哩上音乐的播放器 App。\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-25",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-25/APM.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/ios/example/Images.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "F05060",
+      "size": "39098158",
+      "screenshots": [
+        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142623_APM.jpg",
+        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142629_APM.jpg",
+        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142636_APM.jpg"
+      ]
+    },
+    {
       "name": "Spotube",
       "type": "1",
       "bundleIdentifier": "org.spotube.spotube.Spotube",
@@ -338,29 +361,6 @@
       "size": "76612813",
       "screenshots": [
         "https://opengraph.githubassets.com/1/NihilDigit/piko"
-      ]
-    },
-    {
-      "name": "azusa-player",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.lovegaoshi-azusa-player-mobile",
-      "developerName": "lovegaoshi",
-      "version": "2026.12.21",
-      "versionDate": "2026-12-21T04:08:54Z",
-      "versionDescription": "项目主页：https://github.com/lovegaoshi/azusa-player-mobile",
-      "subtitle": "【影音娱乐】听 B 站音乐的播放器",
-      "localizedDescription": "【影音娱乐】用来听哔哩哔哩上音乐的播放器 App。\n\n项目主页：https://github.com/lovegaoshi/azusa-player-mobile\n当前 Release：https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/master-build-2026-12-21",
-      "category": "影音娱乐",
-      "lock": "0",
-      "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-21/APM.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/ios/example/Images.xcassets/AppIcon.appiconset/1024.png",
-      "tintColor": "F05060",
-      "size": "39030933",
-      "screenshots": [
-        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142623_APM.jpg",
-        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142629_APM.jpg",
-        "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/docs/docs/usage-tutorial/images/Screenshot_20230606_142636_APM.jpg"
       ]
     },
     {
