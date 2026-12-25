@@ -294,7 +294,8 @@ def main():
         "name": "GitHub 100",
         "identifier": "capbeard.github-100",
         "sourceURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/github-100-lcsign.json",
-        "sourceicon": "",
+        "sourceicon": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/source-icon.png",
+        "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/source-icon.png",
         "message": src["description"],
         "apps": lc_apps,
     }
