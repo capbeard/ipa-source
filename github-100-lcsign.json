@@ -2,7 +2,7 @@
   "name": "GitHub 100",
   "identifier": "capbeard.github-100",
   "sourceURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/github-100-lcsign.json",
-  "sourceicon": "",
+  "sourceicon": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/source-icon.png",
   "message": "由 capbeard 维护：按 GitHub 星标排序，汇集 Release 带 IPA 的前 100 个项目，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。每日自动刷新。",
   "apps": [
     {
@@ -2105,5 +2105,6 @@
         "https://opengraph.githubassets.com/1/MyNamesEMurray/LensLink"
       ]
     }
-  ]
+  ],
+  "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/source-icon.png"
 }
