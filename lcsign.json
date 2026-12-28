@@ -7,6 +7,94 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "lara-f2",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.ping-2o-lara-f2",
+      "developerName": "Ping-2o",
+      "version": "1.0.38",
+      "versionDate": "2026-12-28T06:21:25Z",
+      "versionDescription": "# lara-f2 v1.0.38\n\nMTE/wide-VA PTOV physical-aperture validation and raw alias readback fix (#157).\n\n## Changes\n- PTOV stride validation no longer rejects `virtualStart` values outside the profile's\n  normal kernel-image ranges (e.g. `0xfffffdf000000000` physical-aperture alias on\n  iPhone18,3/24A437); PA alignment/page count still validated.\n- Added `krw_kread64_alias()` raw alias read for the socket marker readback, trying\n  raw/normalized/preserved alias variants; only verified aliases are installed.\n- Retained detailed carrier failure diagnostics and fail-closed MTE `-14` behavior\n  (no risky degraded ANE fallback).\n- Version 1.0.38 (39). `darksword`=0, literal `\\n`=0.\n\n## Verification (iPhone 16e 24A435)\n- Release build `** BUILD SUCCEEDED **`.\n- `-lifetest -lifetestnsbar`: CONTEXT_VERIFY PASS, carrier ACTIVE, RemoteCall synthetic=1,\n  remote getpid=1250, NSBar apply/update/stop=1/1/1, DEINIT PASS.\n- A18/24A437 retest pending.\n\n## Assets\n- `lara-f2.ipa` — Release build (unsigned/stripped, 1.0.38 (39)).\n- `lara-f2.ipa.sha256` — SHA-256\n  `4ee50949baa959bdfc609554585898ca143c6fb275a4e8f8a2f304d15da6c6f7`.",
+      "subtitle": "【今日更新 · 实用工具】lara customization toolbox ported to the ANE kernel R/W expl",
+      "localizedDescription": "【今日更新 · 实用工具】lara customization toolbox ported to the ANE kernel R/W exploit.\n\n项目主页：https://github.com/Ping-2o/lara-f2\n\n【最新版更新内容】\n# lara-f2 v1.0.38\n\nMTE/wide-VA PTOV physical-aperture validation and raw alias readback fix (#157).\n\n## Changes\n- PTOV stride validation no longer rejects `virtualStart` values outside the profile's\n  normal kernel-image ranges (e.g. `0xfffffdf000000000` physical-aperture alias on\n  iPhone18,3/24A437); PA alignment/page count still validated.\n- Added `krw_kread64_alias()` raw alias read for the socket marker readback, trying\n  raw/normalized/preserved alias variants; only verified aliases are installed.\n- Retained detailed carrier failure diagnostics and fail-closed MTE `-14` behavior\n  (no risky degraded ANE fallback).\n- Version 1.0.38 (39). `darksword`=0, literal `\\n`=0.\n\n## Verification (iPhone 16e 24A435)\n- Release build `** BUILD SUCCEEDED **`.\n- `-lifetest -lifetestnsbar`: CONTEXT_VERIFY PASS, carrier ACTIVE, RemoteCall synthetic=1,\n  remote getpid=1250, NSBar apply/update/stop=1/1/1, DEINIT PASS.\n- A18/24A437 retest pending.\n\n## Assets\n- `lara-f2.ipa` — Release build (unsigned/stripped, 1.0.38 (39)).\n- `lara-f2.ipa.sha256` — SHA-256\n  `4ee50949baa959bdfc609554585898ca143c6fb275a4e8f8a2f304d15da6c6f7`.",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.38/lara-f2.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
+      "tintColor": "3B82F6",
+      "size": "12329139",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/Ping-2o/lara-f2"
+      ]
+    },
+    {
+      "name": "XMGO",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
+      "developerName": "juzinailao",
+      "version": "0.1.3",
+      "versionDate": "2026-12-28T05:56:50Z",
+      "versionDescription": "## 本次更新\n\n- 修复部分账号凭据异常导致应用无法启动的问题。保留原账号和收听记录，核对原设备后可用短信恢复登录。同一账号使用不同设备登录时，会先询问是否单独添加。\n- 减少登录失败时记录的网络信息，导出旧日志时过滤敏感字段。请勿直接分享旧版原始日志。\n- 恢复备份前检查下载设置，修复已保存的异常选项。加载失败时可重试，导出前会说明备份范围。\n- iOS 更换应用目录后，重新关联能确认归属的已下载音频。切到后台时及时保存下载偏好。\n- 减少收听历史较多时保存播放进度造成的界面停顿。\n- 修复横屏搜索时键盘遮挡分类的问题，统一分类筛选、登录方式和 iPad 导航的选中样式。\n\n## 安装与校验\n\n支持 iOS 15.0 及以上。下载附件 `XMGO.ipa` 后，请使用自己的签名安装。覆盖安装前建议先导出备份，并沿用原来的应用标识和签名配置。备份不含登录凭据和音频文件。\n\n在 macOS 上，可将 IPA 和 `XMGO.ipa.sha256` 放在同一目录，运行 `shasum -a 256 -c XMGO.ipa.sha256` 核对文件。\n\n**SHA-256**\n\n```text\nd252754e447c7c52eed57c923ab8d65c59f5f05176fb5a5c0339313c64b1a4f1\n```",
+      "subtitle": "【今日更新 · 影音娱乐】免费听喜马拉雅的 App",
+      "localizedDescription": "【今日更新 · 影音娱乐】第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.3\n\n【最新版更新内容】\n## 本次更新\n\n- 修复部分账号凭据异常导致应用无法启动的问题。保留原账号和收听记录，核对原设备后可用短信恢复登录。同一账号使用不同设备登录时，会先询问是否单独添加。\n- 减少登录失败时记录的网络信息，导出旧日志时过滤敏感字段。请勿直接分享旧版原始日志。\n- 恢复备份前检查下载设置，修复已保存的异常选项。加载失败时可重试，导出前会说明备份范围。\n- iOS 更换应用目录后，重新关联能确认归属的已下载音频。切到后台时及时保存下载偏好。\n- 减少收听历史较多时保存播放进度造成的界面停顿。\n- 修复横屏搜索时键盘遮挡分类的问题，统一分类筛选、登录方式和 iPad 导航的选中样式。\n\n## 安装与校验\n\n支持 iOS 15.0 及以上。下载附件 `XMGO.ipa` 后，请使用自己的签名安装。覆盖安装前建议先导出备份，并沿用原来的应用标识和签名配置。备份不含登录凭据和音频文件。\n\n在 macOS 上，可将 IPA 和 `XMGO.ipa.sha256` 放在同一目录，运行 `shasum -a 256 -c XMGO.ipa.sha256` 核对文件。\n\n**SHA-256**\n\n```text\nd252754e447c7c52eed57c923ab8d65c59f5f05176fb5a5c0339313c64b1a4f1\n```",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.3/XMGO.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
+      "tintColor": "34C759",
+      "size": "29118138",
+      "screenshots": [
+        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-light.jpg",
+        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-dark.jpg"
+      ]
+    },
+    {
+      "name": "OpenUU",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
+      "developerName": "onekb",
+      "version": "0.13.1-exp.1",
+      "versionDate": "2026-12-28T04:49:05Z",
+      "versionDescription": "### English\n\n**Added mobile floating input box & decoupled virtual shortcut drawer ([#106](https://github.com/onekb/OpenUU/issues/106)), automatic keyboard popup when tapping remote text fields (`I`-beam cursor), and 5-minute background/screen-off keep-alive with in-place auto-reconnect across all platforms.**\n\n#### 1. Mobile Floating Input Box & Decoupled Virtual Shortcut Drawer ([#106](https://github.com/onekb/OpenUU/issues/106), Android & iOS)\n- **Decoupled IME Focus & Full-Size Video Canvas.** Uncoupled `DirectRemoteImeHost` / `DirectRemoteIMEHost` from the virtual shortcut key panel so collapsing or closing the shortcut drawer never drops system soft-keyboard focus. Opening the keyboard no longer vertically squashes the remote video canvas; instead, a smart canvas lift smoothly shifts the viewport upward only when the tapped focus point would be occluded by the keyboard while preserving exact touch hit-testing coordinates.\n- **Floating Input Capsule (`Box` ⇄ `Direct` One-Tap Switch).** Tapping **Keyboard** (or 3-finger tap) now opens the system keyboard with a sleek translucent **Floating Input Capsule** hovering directly above it (without auto-expanding the multi-row `F1–F12` panel):\n  - **Floating Box Mode (Default):** Visible native editable input box supporting multi-word Pinyin composition, continuous voice dictation sentence revision, and local cursor editing; tap **Send** (or the soft keyboard's Send/Return key) to commit text to the remote host. When the floating box is empty, pressing soft-keyboard Backspace (`⌫`) or Return (`⏎`) passes directly through to the remote host.\n  - **Direct Live Mode:** One-tap switch to real-time character/voice pass-through with live IME composition preview inside the capsule.\n  - **Secondary Floating Shortcut Drawer:** Tap the `⌨️` button on the floating capsule to independently expand or collapse `Esc / Tab / ⌘ / ⌃ / ⌥ / ⇧ / Arrows / F1–F12`.\n\n#### 2. Automatic Keyboard Popup on Remote Text Input Click (`I`-Beam Cursor)\n- **Post-Click Host Cursor Confirmation (macOS & Windows Hosts).** `InputInjector` on macOS and Windows now emits an authoritative cursor receipt on left `mouseUp` and re-samples at `+45 ms` and `+85–100 ms` before `SilentMode` restores the host pointer, reliably catching asynchronous `ibeam` cursor updates in Electron / Chromium apps (Antigravity, Cursor, VS Code, browsers) even in direct-touch modes without prior hover movement.\n- **Zero-False-Trigger Mobile Auto-Popup (Android & iOS).** Single-tapping a remote text input (`ibeam` / `text` cursor) automatically opens the Floating Input Capsule and system soft keyboard (while scrolling, dragging, pinching, and right-clicking never trigger it). Includes an **Auto-open keyboard on text fields** toggle (enabled by default) in the mobile Session Control menu and backward compatibility with older Hosts.\n\n#### 3. 5-Minute Background / Screen-Off Keep-Alive, Idle Auto-Suspend & In-Place Auto-Reconnect\n- **5-Minute Temporary Keep-Alive & Aut\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 实用工具】开源小工具，详情看项目主页",
+      "localizedDescription": "【今日更新 · 实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.13.1-exp.1\n\n【最新版更新内容】\n### English\n\n**Added mobile floating input box & decoupled virtual shortcut drawer ([#106](https://github.com/onekb/OpenUU/issues/106)), automatic keyboard popup when tapping remote text fields (`I`-beam cursor), and 5-minute background/screen-off keep-alive with in-place auto-reconnect across all platforms.**\n\n#### 1. Mobile Floating Input Box & Decoupled Virtual Shortcut Drawer ([#106](https://github.com/onekb/OpenUU/issues/106), Android & iOS)\n- **Decoupled IME Focus & Full-Size Video Canvas.** Uncoupled `DirectRemoteImeHost` / `DirectRemoteIMEHost` from the virtual shortcut key panel so collapsing or closing the shortcut drawer never drops system soft-keyboard focus. Opening the keyboard no longer vertically squashes the remote video canvas; instead, a smart canvas lift smoothly shifts the viewport upward only when the tapped focus point would be occluded by the keyboard while preserving exact touch hit-testing coordinates.\n- **Floating Input Capsule (`Box` ⇄ `Direct` One-Tap Switch).** Tapping **Keyboard** (or 3-finger tap) now opens the system keyboard with a sleek translucent **Floating Input Capsule** hovering directly above it (without auto-expanding the multi-row `F1–F12` panel):\n  - **Floating Box Mode (Default):** Visible native editable input box supporting multi-word Pinyin composition, continuous voice dictation sentence revision, and local cursor editing; tap **Send** (or the soft keyboard's Send/Return key) to commit text to the remote host. When the floating\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.1-exp.1/OpenUU-v0.13.1-exp.1-iOS-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "007AFF",
+      "size": "13307811",
+      "screenshots": [
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
+      ]
+    },
+    {
+      "name": "Provenance",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
+      "developerName": "Provenance-Emu",
+      "version": "alpha",
+      "versionDate": "2026-12-28T04:40:04Z",
+      "versionDescription": "## Alpha Build `c7fd52c`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`c7fd52c`](https://github.com/Provenance-Emu/Provenance/commit/c7fd52c4c309e7d2d023037f0554acc1d975d86b) |\n| **Built** | 2026-12-28 04:38 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52220431221) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nc7fd52c4c update changelog.md\nb74bb6584 udpate mds\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.8 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.3 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
+      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `c7fd52c`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`c7fd52c`](https://github.com/Provenance-Emu/Provenance/commit/c7fd52c4c309e7d2d023037f0554acc1d975d86b) |\n| **Built** | 2026-12-28 04:38 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52220431221) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nc7fd52c4c update changelog.md\nb74bb6584 udpate mds\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtension\n…",
+      "category": "游戏",
+      "lock": "0",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
+      "tintColor": "FF9500",
+      "size": "1239530858",
+      "screenshots": [
+        "https://provenance-emu.com/images/mockups/iphone-snes.png",
+        "https://provenance-emu.com/images/mockups/iphone-n64.png",
+        "https://provenance-emu.com/images/mockups/iphone-psx.png"
+      ]
+    },
+    {
       "name": "Polaris",
       "type": "1",
       "bundleIdentifier": "app.polaris.ios",
@@ -51,27 +139,6 @@
       ]
     },
     {
-      "name": "lara-f2",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.ping-2o-lara-f2",
-      "developerName": "Ping-2o",
-      "version": "1.0.31",
-      "versionDate": "2026-12-27T19:07:23Z",
-      "versionDescription": "# lara-f2 v1.0.31\n\nP3 batch: emoji/font overwrite safety (#105), unsupported-build fail-closed (#106),\nGravity Lite iOS 27 live fallback, Cylinder-Reborn honest NOT WORKING labels,\nStatBar/force-quit lifecycle safety (#94), Powercuff safe restore (#99), wide-VA\nRemoteCall pointer equality (#92), 24A446 PTOV table >16 fix (#111), and stale\nnegative profile cache/retry fix (#109).\n\n## Changes\n- **#105 emoji/system-critical font safety:** shared `FontOverwriteSafety` blocks\n  emoji/CoreAddition/Keyboard/LastResort/Symbol targets, validates `.ttf/.otf/.ttc`\n  sfnt/CoreText faces, backs up originals, verifies readback and restores on failure,\n  flushes font caches via `lara_flush_font_caches()`. Emoji repo rows disabled with\n  warning; FontPatcher uses the same checks.\n- **#106 fail-closed unsupported build:** `laramgr.run()` revalidates the signed profile\n  every Run; `ds_run()` early-returns before `krw_init` without a ready profile; UI shows\n  a clear localized supported-build message and disables Run. No `PROFILE_INCOMPLETE`\n  attempt. Verified on 24A435 with `-profileclear -profilenetoffline`.\n- **Gravity Lite iOS 27:** rejects tiny helper candidate lists (23x743 scroll indicator),\n  retries snapshot, falls back to live icons and direct SpringBoard window SBIconView\n  capture. 24A435 `-lifetestgravity`: captured 55 live icons, apply=1, stop=1.\n- **Cylinder-Reborn:** visible localized “NOT WORKING” badge in Tweaks link and hub\n  (en / zh-Hans / zh-Hant); catalog, Lua preview, prefs and probe remain accessible with\n  an honest note that live per-frame SpringBoard animation is not applied.\n- **#94 background / app-switcher force-quit:** on `.inactive`/`.background` stops all\n  status overlays, destroys RemoteCall, restores/closes the kernel socket carrier\n  (`ds_suspend_carrier`); foreground reopens carrier and reinitializes RemoteCall only.\n  Verified `-holdrc` background + terminate stayed booted; `-lifetestbgstat` carrier\n  suspend/resume and RemoteCall reinit passed; NSBar apply/update/stop=1/1/1.\n- **#99 Powercuff:** original-thread session for thermalmonitord (avoids synthetic resume\n  timeout), and a 100 ms post-`statereply` settle before restoring JOP flags/actions so\n  the restored daemon thread no longer faults. 24A435 `-lifetestpowercuff`: heavy=1, off=1,\n  thermalmonitord alive after detach, no reboot; public thermal state effect retest\n  requested on A14/24A446.\n- **#92 wide-VA RemoteCall:** `rc_same_ptr` canonicalizes task/thread/action pointers via\n  `lara_profile_normalize_ptr` for equality only; stored tagged access pointers unchanged.\n- **#111 iPhone18,1 / 24A446 RemoteCall:** log showed `SOCKET_CARRIER setup failed: ptov\n  init` because PTOV table has 18 entries and `krw_ptov_init` capped at 16. Raised to 64\n  with diagnostics; socket carrier now sets up on 24A446 instead of ANE-only stall.\n- **#109 stale negative profile cache:** cache meta v2, purge stale `.negative`/`.meta`/\n  `.etag` on app update/version mismatch, 900 s negat\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【今日更新 · 实用工具】lara customization toolbox ported to the ANE kernel R/W expl",
-      "localizedDescription": "【今日更新 · 实用工具】lara customization toolbox ported to the ANE kernel R/W exploit.\n\n项目主页：https://github.com/Ping-2o/lara-f2\n\n【最新版更新内容】\n# lara-f2 v1.0.31\n\nP3 batch: emoji/font overwrite safety (#105), unsupported-build fail-closed (#106),\nGravity Lite iOS 27 live fallback, Cylinder-Reborn honest NOT WORKING labels,\nStatBar/force-quit lifecycle safety (#94), Powercuff safe restore (#99), wide-VA\nRemoteCall pointer equality (#92), 24A446 PTOV table >16 fix (#111), and stale\nnegative profile cache/retry fix (#109).\n\n## Changes\n- **#105 emoji/system-critical font safety:** shared `FontOverwriteSafety` blocks\n  emoji/CoreAddition/Keyboard/LastResort/Symbol targets, validates `.ttf/.otf/.ttc`\n  sfnt/CoreText faces, backs up originals, verifies readback and restores on failure,\n  flushes font caches via `lara_flush_font_caches()`. Emoji repo rows disabled with\n  warning; FontPatcher uses the same checks.\n- **#106 fail-closed unsupported build:** `laramgr.run()` revalidates the signed profile\n  every Run; `ds_run()` early-returns before `krw_init` without a ready profile; UI shows\n  a clear localized supported-build message and disables Run. No `PROFILE_INCOMPLETE`\n  attempt. Verified on 24A435 with `-profileclear -profilenetoffline`.\n- **Gravity Lite iOS 27:** rejects tiny helper candidate lists (23x743 scroll indicator),\n  retries snapshot, falls back to live icons and direct SpringBoard window SBIconView\n  capture. 24A435 `-lifetestgravity`: captured 55 live icons, apply=1, stop=1.\n- **Cylinder-Reborn:** visible localized “NOT WORKING” badge in Tweaks link and hub\n  (en / zh-Hans / zh-Hant); catalog, Lua preview, \n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.31/lara-f2.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/131540958?v=4",
-      "tintColor": "3B82F6",
-      "size": "11966175",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/Ping-2o/lara-f2"
-      ]
-    },
-    {
       "name": "MyDouyin",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
@@ -90,29 +157,6 @@
       "size": "22596887",
       "screenshots": [
         "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
-      ]
-    },
-    {
-      "name": "Provenance",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
-      "developerName": "Provenance-Emu",
-      "version": "alpha",
-      "versionDate": "2026-12-26T17:37:28Z",
-      "versionDescription": "## Alpha Build `08df5f1`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`08df5f1`](https://github.com/Provenance-Emu/Provenance/commit/08df5f1284c373cf4a4b89f9a0de6b8fc194197a) |\n| **Built** | 2026-12-26 17:36 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51980232403) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n08df5f128 fix: distinguish the PVPlists product in Catalyst archives before signing (#4175)\n```\n\n### Merged PRs\n- #4175: [Agent] fix: give the generated PVPlists wrapper a distinct Catalyst bundle ID\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.8 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.3 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, sn\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【游戏】在 iPhone 上玩老游戏机的模拟器",
-      "localizedDescription": "【游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `08df5f1`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`08df5f1`](https://github.com/Provenance-Emu/Provenance/commit/08df5f1284c373cf4a4b89f9a0de6b8fc194197a) |\n| **Built** | 2026-12-26 17:36 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/51980232403) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\n08df5f128 fix: distinguish the PVPlists product in Catalyst archives before signing (#4175)\n```\n\n### Merged PRs\n- #4175: [Agent] fix: give the generated PVPlists wrapper a distinct Catalyst bundle ID\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded ext\n…",
-      "category": "游戏",
-      "lock": "0",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
-      "tintColor": "FF9500",
-      "size": "1239334432",
-      "screenshots": [
-        "https://provenance-emu.com/images/mockups/iphone-snes.png",
-        "https://provenance-emu.com/images/mockups/iphone-n64.png",
-        "https://provenance-emu.com/images/mockups/iphone-psx.png"
       ]
     },
     {
@@ -208,28 +252,6 @@
       ]
     },
     {
-      "name": "OpenUU",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
-      "developerName": "onekb",
-      "version": "0.13.0",
-      "versionDate": "2026-12-25T10:19:14Z",
-      "versionDescription": "### English\n\n**Upgrading from v0.12.5?** Update **both ends** for the new **Remote File Manager** (Finder-grade macOS window & Web UI, bidirectional resumable streaming, headless control-only connect), **Remote Terminal** (native POSIX PTY / Windows ConPTY with 256 KiB credit flow control and `SwiftTerm` VT100/256-color rendering on macOS), opt-in **Direct/P2P Unlimited Quality (`quality_mode = 99`)** (`16–80 Mbps`, 1:1 physical pixels, uncapped refresh rate), **exact full-frame change detection & immediate input-triggered capture wakeup** across Windows, Linux, and macOS Hosts ([#98](https://github.com/onekb/OpenUU/issues/98)), **cross-platform voice input / dictation fixes** (macOS, Windows, iOS, Android), and **Linux Host bidirectional clipboard sync**.\n\n#### 1. Remote File Manager & Bidirectional Resumable File Transfer\n- **Unified Host File Service (`openuu-core`).** Added `FsRequest` / `FsResponse` RPCs (`get_roots`, `list_dir`, `stat`, `mkdir`, `rename`, `delete`, `preview`, `download`, `cancel_transfer`) across macOS, Windows, and Linux Hosts with path canonicalization, root-delete protection, and optional restricted-root sandboxing. Enabled by default (`allow_remote_files = true`) and live-toggleable anytime in **Security & Permissions**.\n- **Dedicated Resumable File Stream (`StreamType::FileTransfer`).** Low-priority (`-1`) QUIC streaming with byte-offset resume (`offset`), atomic `.openuu.part` commits, mid-transfer cancellation, and relay-aware pacing (~384 KiB/s when sharing a relay with active video; full speed on LAN/P2P or headless relay).\n- **Finder-Grade macOS File Manager, Web UI & Headless Direct Connect.** Built a native `NavigationSplitView` + sortable multi-select `Table` window on macOS (clickable/editable breadcrumb path bar via `⌘L`, Quick Look preview for text/code/images, right-click context menu, Safari-style transfer popover, drag-onto-folder upload, **\"Open Terminal Here\"**) and an interactive File Manager overlay in OpenUU Web. Clicking **Files (`📁`)** or **Terminal (`>_`)** on any macOS Device List card (even when disconnected) opens a headless control-only session without starting video streaming.\n\n#### 2. Remote Terminal (Native PTY / ConPTY) with Credit-Based Flow Control\n- **Cross-Platform Host PTY (`openuu-core`).** Zero-external-dependency native POSIX PTY on macOS & Linux (`posix_openpt` / `TIOCSWINSZ`) and native `ConPTY` on Windows (`CreatePseudoConsole`), automatically cleaning up child shell processes on session disconnect. Enabled by default (`allow_remote_terminal = true`) and live-toggleable in **Security & Permissions**.\n- **Credit-Based Backpressure (`TermFlowCredit`).** Each terminal session maintains an independent 256 KiB credit window so heavy stdout bursts (`find /`, `yes`) never head-of-line block mouse, keyboard, or control frames over QUIC, relay, or WebRTC DataChannels.\n- **macOS `SwiftTerm` & Web Multi-Tab Terminal.** Full ANSI / VT100 / xterm-256color interactive rendering on macOS via `\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【实用工具】开源小工具，详情看项目主页",
-      "localizedDescription": "【实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.13.0\n\n【最新版更新内容】\n### English\n\n**Upgrading from v0.12.5?** Update **both ends** for the new **Remote File Manager** (Finder-grade macOS window & Web UI, bidirectional resumable streaming, headless control-only connect), **Remote Terminal** (native POSIX PTY / Windows ConPTY with 256 KiB credit flow control and `SwiftTerm` VT100/256-color rendering on macOS), opt-in **Direct/P2P Unlimited Quality (`quality_mode = 99`)** (`16–80 Mbps`, 1:1 physical pixels, uncapped refresh rate), **exact full-frame change detection & immediate input-triggered capture wakeup** across Windows, Linux, and macOS Hosts ([#98](https://github.com/onekb/OpenUU/issues/98)), **cross-platform voice input / dictation fixes** (macOS, Windows, iOS, Android), and **Linux Host bidirectional clipboard sync**.\n\n#### 1. Remote File Manager & Bidirectional Resumable File Transfer\n- **Unified Host File Service (`openuu-core`).** Added `FsRequest` / `FsResponse` RPCs (`get_roots`, `list_dir`, `stat`, `mkdir`, `rename`, `delete`, `preview`, `download`, `cancel_transfer`) across macOS, Windows, and Linux Hosts with path canonicalization, root-delete protection, and optional restricted-root sandboxing. Enabled by default (`allow_remote_files = true`) and live-toggleable anytime in **Security & Permissions**.\n- **Dedicated Resumable File Stream (`StreamType::FileTransfer`).** Low-priority (`-1`) QUIC streaming with byte-offset resume (`offset`), atomic `.openuu.part` commits, mid-transfer cancellation, and relay-aware pacing (~384 KiB/s \n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.0/OpenUU-v0.13.0-iOS-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "007AFF",
-      "size": "13211631",
-      "screenshots": [
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
-      ]
-    },
-    {
       "name": "红果果",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.a54731037-hg-ios",
@@ -318,28 +340,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/05-player.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/07-danmaku.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/08-plugins.webp"
-      ]
-    },
-    {
-      "name": "XMGO",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.juzinailao-xmgo",
-      "developerName": "juzinailao",
-      "version": "0.1.2",
-      "versionDate": "2026-12-23T02:31:24Z",
-      "versionDescription": "本次更新修复了登录后选集或连续播放时仍提示导入登录信息的问题。\n\n### 播放与账号\n\n- 从游客状态登录后，选集、接播、历史续播和预加载会使用已登录账号。指定账号的队列保留原有归属。\n- 单次 HTTP 403 只提示本次访问受限。登录失效时，账号页和侧栏会及时更新状态，提供重新登录入口。\n- 重新登录原账号后，可继续播放被打断的章节，保留队列和进度。手动暂停或清空队列后不会自动播放。\n\n### 安装与校验\n\n适用于 iOS 15.0 及以上版本。请下载 `XMGO.ipa`。安装包由本机 Xcode 构建，未签名，安装前需自行签名。\n\n本地静态分析通过，265 项自动化测试全部通过。账号相关测试使用模拟数据，未进行真实账号的真机验证。\n\n`XMGO.ipa.sha256` 可用于核对下载文件。IPA 的 SHA-256 为\n\n```text\nfb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae\n```",
-      "subtitle": "【影音娱乐】免费听喜马拉雅的 App",
-      "localizedDescription": "【影音娱乐】第三方喜马拉雅听书 App，可以直接听书，跳过广告。\n\n项目主页：https://github.com/juzinailao/XMGO\n当前 Release：https://github.com/juzinailao/XMGO/releases/tag/v0.1.2\n\n【最新版更新内容】\n本次更新修复了登录后选集或连续播放时仍提示导入登录信息的问题。\n\n### 播放与账号\n\n- 从游客状态登录后，选集、接播、历史续播和预加载会使用已登录账号。指定账号的队列保留原有归属。\n- 单次 HTTP 403 只提示本次访问受限。登录失效时，账号页和侧栏会及时更新状态，提供重新登录入口。\n- 重新登录原账号后，可继续播放被打断的章节，保留队列和进度。手动暂停或清空队列后不会自动播放。\n\n### 安装与校验\n\n适用于 iOS 15.0 及以上版本。请下载 `XMGO.ipa`。安装包由本机 Xcode 构建，未签名，安装前需自行签名。\n\n本地静态分析通过，265 项自动化测试全部通过。账号相关测试使用模拟数据，未进行真实账号的真机验证。\n\n`XMGO.ipa.sha256` 可用于核对下载文件。IPA 的 SHA-256 为\n\n```text\nfb106a46e8a3a6df11751d9110149209deb19d900c39df81e3fec7e2cb2233ae\n```",
-      "category": "影音娱乐",
-      "lock": "0",
-      "downloadURL": "https://github.com/juzinailao/XMGO/releases/download/v0.1.2/XMGO.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/juzinailao/XMGO/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/XMGO-1024.png",
-      "tintColor": "34C759",
-      "size": "29114638",
-      "screenshots": [
-        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-light.jpg",
-        "https://raw.githubusercontent.com/juzinailao/XMGO/main/docs/screenshots/home-dark.jpg"
       ]
     },
     {
