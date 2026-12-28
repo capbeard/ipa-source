@@ -11,20 +11,107 @@
       "type": "1",
       "bundleIdentifier": "app.polaris.ios",
       "developerName": "capbeard",
-      "version": "0.5.1",
-      "versionDate": "2026-12-28T07:24:46Z",
-      "versionDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.5.1`（Tag：`ipa-v0.5.1`）\n- 附件：`polaris-v0.5.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.12 MB（2219518 字节）\n- SHA-256：`e3111b7910df33658ccf676da92bdc9f266f28ec69e1a8c69d9330e0345789c8`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.5.1）\n\n- **收藏页更新自动置顶**：打开收藏页即可在最上方直接看到「有新版本」区块，单手操作无需伸到顶部切换，有更新的应用一目了然。\n- **设置页收纳通知与提醒**：将「应用更新提醒」与「6 天重签提醒」收拢为单行「通知与提醒」半屏抽屉，默认关闭不打扰，按需开启且随时可关。\n- **全局搜索区分「本地 / GitHub」**：输入关键词秒出本地结果，单个分组超过 5 条默认折叠避免刷屏；点击「搜 GitHub」自动切到独立视图，从第一行直接看结果，告别翻到底部。\n\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.1-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响三页浏览、离线缓存、本地通知、转签名分裂按钮与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源应用动态，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
+      "version": "0.5.2",
+      "versionDate": "2026-12-28T11:22:48Z",
+      "versionDescription": "## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.5.2`（Tag：`ipa-v0.5.2`）\n- 附件：`polaris-v0.5.2-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.12 MB（2219295 字节）\n- SHA-256：`7f3472f599c77f29fd1552d5706287724ca89b6170fd39720b5f25e8e3891c20`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.5.2）\n\n- **目录与搜索命名更直观**：全站统一使用「开源库」与「软件源」，找应用和管源更清晰。\n- **分类标签精简为两字**：应用分类收束为「媒体 / 工具 / 网络 / 游戏 / 其他」，手机一屏完整展示无需横滑。\n\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.2-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响三页浏览、离线缓存、本地通知、转签名分裂按钮与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源应用动态，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
       "subtitle": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。",
-      "localizedDescription": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。\n\n项目主页：https://github.com/capbeard/polaris\n\n【最新版更新内容】\n## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.5.1`（Tag：`ipa-v0.5.1`）\n- 附件：`polaris-v0.5.1-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.12 MB（2219518 字节）\n- SHA-256：`e3111b7910df33658ccf676da92bdc9f266f28ec69e1a8c69d9330e0345789c8`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.5.1）\n\n- **收藏页更新自动置顶**：打开收藏页即可在最上方直接看到「有新版本」区块，单手操作无需伸到顶部切换，有更新的应用一目了然。\n- **设置页收纳通知与提醒**：将「应用更新提醒」与「6 天重签提醒」收拢为单行「通知与提醒」半屏抽屉，默认关闭不打扰，按需开启且随时可关。\n- **全局搜索区分「本地 / GitHub」**：输入关键词秒出本地结果，单个分组超过 5 条默认折叠避免刷屏；点击「搜 GitHub」自动切到独立视图，从第一行直接看结果，告别翻到底部。\n\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.1-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响三页浏览、离线缓存、本地通知、转签名分裂按钮与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源应用动态，不提供签名服务或证书销售；第三方社区源\n…",
+      "localizedDescription": "【今日更新 · 实用工具】Polaris — 跟着北极星，找好应用。第三方应用发现、收藏与下载。\n\n项目主页：https://github.com/capbeard/polaris\n\n【最新版更新内容】\n## 版本信息\n\n- 应用名称：Polaris（开源应用与侧载雷达）\n- 版本号：`v0.5.2`（Tag：`ipa-v0.5.2`）\n- 附件：`polaris-v0.5.2-unsigned.ipa`（未签名 IPA）\n- 文件大小：2.12 MB（2219295 字节）\n- SHA-256：`7f3472f599c77f29fd1552d5706287724ca89b6170fd39720b5f25e8e3891c20`\n- 最低系统：iOS 16.0\n- 技术基线：Capacitor 9 / SwiftUI 入口 / 纯 SPM（与 PWA 共用同一套 Astro 前端）\n\n## 本次变更（Polaris v0.5.2）\n\n- **目录与搜索命名更直观**：全站统一使用「开源库」与「软件源」，找应用和管源更清晰。\n- **分类标签精简为两字**：应用分类收束为「媒体 / 工具 / 网络 / 游戏 / 其他」，手机一屏完整展示无需横滑。\n\n\n## 签名与安装方法\n\n### 1. 支持的签名与安装工具\n- 下载本页 Assets 中的 `polaris-v0.5.2-unsigned.ipa`（切勿下载 Source code），或通过站长公开 `ipa-source` 源导入。\n- 可使用 **LCSign**、**Feather**、**SideStore**、**AltStore** 或 **TrollStore**（支持版本）直接导入安装；本包为纯未签名产物，已校验不含 `embedded.mobileprovision`。\n\n### 2. Bundle ID 与 URL Scheme\n- 默认主包 Bundle ID：`app.polaris.ios`\n- 默认分享扩展 Bundle ID：`app.polaris.ios.ShareExtension`\n- 显式 App ID 证书或 LCSign 签名时可自由改写主包 Bundle ID（保留扩展时需保持 `<主包ID>.ShareExtension` 同前缀）。\n- 分享扩展采用 `polaris://import-source` URL Scheme 传参（主包同时兼容 `newworld://` 过渡），不强依赖 App Group 能力。\n\n### 3. 移除 Embedded 与扩展说明\n- 若你的证书或免费自签工具不支持签名 App Extension，请在签名工具中移除 `PlugIns/ShareExtension.appex` 后仅签主包。\n- 移除扩展不影响三页浏览、离线缓存、本地通知、转签名分裂按钮与手动添加自定义源等全部核心功能。\n- 如提示存在旧的 Embedded 配置或扩展签名冲突，勾选「移除扩展 / 仅签主应用」或删除 `embedded.mobileprovision` 后重新签名即可。\n\n## 合规与定位说明\n\n- 线上 PWA（[polaris.finn199502.workers.dev](https://polaris.finn199502.workers.dev/)）继续作为免费免签入口长期维护，不停服、不降级。\n- 本项目仅聚合官方直链与开源应用动态，不提供签名服务或证书销售；第三方社区源仅支持用户自行粘贴或分享导入。",
       "category": "实用工具",
       "lock": "0",
-      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.1/polaris-v0.5.1-unsigned.ipa",
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.5.2/polaris-v0.5.2-unsigned.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://polaris.finn199502.workers.dev/apple-touch-icon.png",
       "tintColor": "3B82F6",
-      "size": "2219518",
+      "size": "2219295",
       "screenshots": [
         "https://opengraph.githubassets.com/1/capbeard/polaris"
+      ]
+    },
+    {
+      "name": "Gnoix",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.oilycn-gnoix",
+      "developerName": "oilycn",
+      "version": "1.3.42",
+      "versionDate": "2026-12-28T10:32:26Z",
+      "versionDescription": "• 新增多 Apple ID 账号管理与自动续签隔离，安装时可独立指定账号不串号，快捷指令支持一键续签全部账号\n• 升级内置 apple-auth 至 v0.1.6，移除硬编码序列号回退，优化云端证书管理（展示关联应用）与 -29004 容错重试\n• 合并社区贡献（@marshaha）：完善多容器数据隔离与多任务窗口展示，加固宿主与客态进程同步 Keychain 命名空间隔离\n• 微内核宿主瘦身：将「网络代理 (ProxyVPNPlugin)」与「远程 AI 调试 (MCPPlugin)」拆分为独立按需插件（支持与内置 VPN 扩展一键联动安装），彻底清理废弃自定义网页残留\n• 分享扩展「用 Gnoix 打开」常驻显示，全面支持 .ipa / .gnoixplugin / .gnoixvpnext / .dylib / .deb / .zip 与链接导入",
+      "subtitle": "【今日更新 · 实用工具】全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
+      "localizedDescription": "【今日更新 · 实用工具】全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器\n\n项目主页：https://github.com/oilycn/Gnoix\n\n【最新版更新内容】\n• 新增多 Apple ID 账号管理与自动续签隔离，安装时可独立指定账号不串号，快捷指令支持一键续签全部账号\n• 升级内置 apple-auth 至 v0.1.6，移除硬编码序列号回退，优化云端证书管理（展示关联应用）与 -29004 容错重试\n• 合并社区贡献（@marshaha）：完善多容器数据隔离与多任务窗口展示，加固宿主与客态进程同步 Keychain 命名空间隔离\n• 微内核宿主瘦身：将「网络代理 (ProxyVPNPlugin)」与「远程 AI 调试 (MCPPlugin)」拆分为独立按需插件（支持与内置 VPN 扩展一键联动安装），彻底清理废弃自定义网页残留\n• 分享扩展「用 Gnoix 打开」常驻显示，全面支持 .ipa / .gnoixplugin / .gnoixvpnext / .dylib / .deb / .zip 与链接导入",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.42/Gnoix_v1.3.42.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/47803745?v=4",
+      "tintColor": "3B82F6",
+      "size": "18854694",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/oilycn/Gnoix"
+      ]
+    },
+    {
+      "name": "MyDouyin",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
+      "developerName": "margbug01",
+      "version": "mobile-v0.4.21",
+      "versionDate": "2026-12-28T10:15:41Z",
+      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.21-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.21-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 内置多格式音频软解、封面加载修复与 SideStore 源（Android & iOS）** Android 与 TV 新增内置 LGPL 版 FFmpeg 8.1.4 音频解码器，在系统解码器之后兜底软解 MKV 等片源的 AC-3、E-AC-3、DTS、TrueHD、FLAC 音轨并折算立体声，解决老盒子播 1080P MKV 有画无声，诊断信息新增「音轨」一行；iOS 遇到不支持的音轨时改为明确说明声音格式（#1703）。修复部分 Android 14 TV 因系统离线误判或磁盘缓存只读导致全站封面空白的问题，并在「设置 → 诊断信息」新增脱敏封面失败统计（#1659）；同步修复豆瓣海报返回 200 HTML 污染 `covers-v2` 缓存导致的灰块（#1600）。iOS 发布同步自动生成 SideStore / AltStore 订阅源 `sidestore-source.json`（感谢 @lifengZero，#1734）；移动端共享内核同步支持纯 JS TVBox 源免引擎运行（感谢 @lifengZero，#1728）与 Emby 兼容客户端名开关（#1641）。\n- **抖音、小红书、B 站、TikTok 与红果体验全面升级（Android & iOS）** 竖屏页与底栏补回并统一仅图标平台切换胶囊与四列切换面板，「私信」并入顶栏标签排序与显隐设置（iOS 补齐顶栏标签设置页，#1699 #1709 #1708 #1717）；「自适应居中」不再把竖屏视频铺满裁剪（#1695）；推荐流弹幕默认回归顶栏下方并支持切换，「显示 AI 生成声明」默认关闭可在设置开启（#1700 #1698）；同步登录缺本机签名时改为明确提示「本机重新登录」而非误判验证码（#1704）。Android 手机小红书横屏视频改为默认保持竖屏、支持单条手动点「横屏」并与抖音共用自动横屏开关（#1723）；Android TikTok 点击博主头像/名称可进入作者主页（#1701）。B 站支持 9 类空降助手分段各自选择跳过/提示/忽略（Android 手机/平板/TV 与 iOS 同步补齐，#1716），从 UP 主页返回回到原播放视频（#1715）。红果短剧接入官方出品方页与上新提醒并恢复 Android 追剧角标（#1707）。\n- **iOS 专属补齐、番茄筛选、漫画跳页与 TV 伴侣域名输入** iOS 抖音补齐推荐页点击直播直接进房（#1694）、「关注」顶部正在直播栏与「我的 → 关注的人」账号列表（#1692 #1693），以及清屏隐藏细进度条与红果隐藏进度条开关（#1711）。修复番茄小说推荐页按完结/连载状态筛选频繁失败与卡片不足自动续翻（#1718）。漫画阅读器在 Android（手机/TV）与 iOS 同步新增输入页码直接跳转，并修复转屏、切后台或切阅读模式后跳回第 1 页的问题。Android TV 伴侣手动输入地址支持遥控器聚焦唤起系统输入法填写英文域名（#1712）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.21-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+      "subtitle": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
+      "localizedDescription": "【今日更新 · 实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.21-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.21-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 内置多格式音频软解、封面加载修复与 SideStore 源（Android & iOS）** Android 与 TV 新增内置 LGPL 版 FFmpeg 8.1.4 音频解码器，在系统解码器之后兜底软解 MKV 等片源的 AC-3、E-AC-3、DTS、TrueHD、FLAC 音轨并折算立体声，解决老盒子播 1080P MKV 有画无声，诊断信息新增「音轨」一行；iOS 遇到不支持的音轨时改为明确说明声音格式（#1703）。修复部分 Android 14 TV 因系统离线误判或磁盘缓存只读导致全站封面空白的问题，并在「设置 → 诊断信息」新增脱敏封面失败统计（#1659）；同步修复豆瓣海报返回 200 HTML 污染 `covers-v2` 缓存导致的灰块（#1600）。iOS 发布同步自动生成 SideStore / AltStore 订阅源 `sidestore-source.json`（感谢 @lifengZero，#1734）；移动端共享内核同步支持纯 JS TVBox 源免引擎运行（感谢 @lifengZero，#1728）与 Emby 兼容客户端名开关（#1641）。\n- **抖音、小红书、B 站、TikTok 与红果体验全面升级（Android & iOS）** 竖屏页与底栏补回并统一仅图标平台切换胶囊与四列切换面板，「私信」并入顶栏标签排序与显隐设置（iOS 补齐顶栏标签设置页，#1699 #1709 #1708 #1717）；「自适应居中」不再把竖屏视频铺满裁剪（#1695）；推荐流弹幕默认回归顶栏下方并支持切换，「显示 AI 生成声明」默认关闭可在设置开启（#1700 #1698）；同步登录缺本机签名时改为明确提示「本机重新登录」而非误判验证码（#1704）。Android 手机小红书横屏视频改为默认保持竖屏、支持单条手动点「横屏」并与抖音共用自动横屏开关（#1723）；Android TikTok 点击博主头像/名称可进入作者主页（#1701）。B 站支持 9 类空降助手分段各自选择跳过/提示/忽略（Android 手机/平板/TV 与 iOS 同步补齐，#1716），从 UP 主页返回回到原播放视频（#1715）。红果短剧接入官方出品方页与上新提醒并恢复 Android 追剧角标（#1707）。\n- **iOS 专属补齐、番茄筛选、漫画跳页与 TV 伴侣域名输入** iOS 抖音补齐推荐页点击直播直接进房（#1694）、「关注」顶部正在直播栏与「我的 → 关注的人」账号列表（#1692 #1693），以及清屏隐藏细进度条与红果隐藏进度条开关（#1711\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.21/mydouyin-ios-0.4.21-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
+      "tintColor": "3B82F6",
+      "size": "22698622",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
+      ]
+    },
+    {
+      "name": "OpenUU",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
+      "developerName": "onekb",
+      "version": "0.13.1-exp.2",
+      "versionDate": "2026-12-28T09:11:55Z",
+      "versionDescription": "### English\n\n**Fixed tablet external keyboard Chinese IME candidate selection (`Space`) and Pinyin deletion (`Backspace`) across Android and iPadOS so IME keys are no longer leaked directly to the remote host, plus multi-word partial composition commits and includes all `v0.13.1-exp.1` updates.**\n\n#### 1. Tablet External Keyboard Chinese IME Fix (Android & iPadOS)\n- **Android Post-IME Physical Key Routing (`DirectRemoteImeEditText`, `AndroidRemoteInputMapper`).** Stopped intercepting `ACTION_DOWN` in `dispatchKeyEventPreIme` before Android's `ImeInputStage`, allowing external-keyboard Chinese IMEs (Sogou, Baidu, iFlytek, WeType, Huawei Celia, Xiaomi, Samsung, Gboard) that maintain Pinyin in their own floating candidate bar without setting a composing span to receive `Space` (candidate selection), `1..9`, `Backspace` (Pinyin deletion), `Enter` (English commit), `Esc`, `Arrows`, and `Shift` / `Ctrl+Space` first. Unconsumed keys fall through cleanly to `dispatchKeyEvent` (`ViewPostImeInputStage`) for remote forwarding, orphan post-IME `ACTION_UP` events are absorbed without losing focus, and `beginBatchEdit` / `endBatchEdit` + incremental prefix diffing (`evaluateSentinelBufferDiff`) support multi-character partial commits without resetting `Editable` mid-composition.\n- **iPadOS Hardware Keyboard IME Pass-Through & Deferred Sentinel Reset (`DirectRemoteIMETextField`, `MobileRemoteCanvasView`).** Stopped intercepting plain `Space`, `Backspace`, and unmodified `Return` in `pressesBegan` when `markedTextRange == nil`, routing them through `super.pressesBegan` so third-party iPadOS keyboards (WeType, Sogou, Baidu, iFlytek) and System Wubi / Cangjie can select candidates on `Space`, delete letters on `Backspace`, and commit English letters on `Return` (while idle `Space` / `Backspace` / `Return` and modifier chords like `⌘Space`, `⌥⌫`, `⌘⌫`, `⇧⏎`, `⌘⏎` continue forwarding to the remote host). Deferred sentinel resets asynchronously off the `UITextInput` callback stack so partial multi-character Pinyin commits are never interrupted, and ensured canvas taps / trackpad clicks immediately restore hardware keyboard responder focus.\n\n#### 2. Includes All `v0.13.1-exp.1` Updates\n- **Mobile Floating Input Box & Decoupled Virtual Shortcut Drawer ([#106](https://github.com/onekb/OpenUU/issues/106)).** Translucent Floating Input Capsule (`Box` ⇄ `Direct` switch) decoupled from `Esc / Tab / ⌘ / ⌃ / ⌥ / ⇧ / Arrows / F1–F12` drawer without squashing the remote video canvas.\n- **Automatic Keyboard Popup on Remote Text Input Click (`I`-Beam Cursor).** Post-click Host cursor confirmation (`+45 ms` / `+85–100 ms` re-sampling on macOS & Windows) and zero-false-trigger mobile auto-IME popup.\n- **5-Minute Background / Screen-Off Keep-Alive & In-Place Auto-Reconnect.** Keeps active controller sessions alive for up to 5 minutes in the background or screen-off, then auto-suspends and reconnects in place on wake/foreground.\n\n### 简体中文\n\n**修复平板外接键盘（Android 平板与 iPadOS）输入法无法按空格选字、按退格\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 实用工具】开源小工具，详情看项目主页",
+      "localizedDescription": "【今日更新 · 实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.13.1-exp.2\n\n【最新版更新内容】\n### English\n\n**Fixed tablet external keyboard Chinese IME candidate selection (`Space`) and Pinyin deletion (`Backspace`) across Android and iPadOS so IME keys are no longer leaked directly to the remote host, plus multi-word partial composition commits and includes all `v0.13.1-exp.1` updates.**\n\n#### 1. Tablet External Keyboard Chinese IME Fix (Android & iPadOS)\n- **Android Post-IME Physical Key Routing (`DirectRemoteImeEditText`, `AndroidRemoteInputMapper`).** Stopped intercepting `ACTION_DOWN` in `dispatchKeyEventPreIme` before Android's `ImeInputStage`, allowing external-keyboard Chinese IMEs (Sogou, Baidu, iFlytek, WeType, Huawei Celia, Xiaomi, Samsung, Gboard) that maintain Pinyin in their own floating candidate bar without setting a composing span to receive `Space` (candidate selection), `1..9`, `Backspace` (Pinyin deletion), `Enter` (English commit), `Esc`, `Arrows`, and `Shift` / `Ctrl+Space` first. Unconsumed keys fall through cleanly to `dispatchKeyEvent` (`ViewPostImeInputStage`) for remote forwarding, orphan post-IME `ACTION_UP` events are absorbed without losing focus, and `beginBatchEdit` / `endBatchEdit` + incremental prefix diffing (`evaluateSentinelBufferDiff`) support multi-character partial commits without resetting `Editable` mid-composition.\n- **iPadOS Hardware Keyboard IME Pass-Through & Deferred Sentinel Reset (`DirectRemoteIMETextField`, `MobileRemoteCanvasView`).** Stopped intercepting plain `Space`, `Backspace`, and unmodified `Return` in `presses\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.1-exp.2/OpenUU-v0.13.1-exp.2-iOS-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "007AFF",
+      "size": "13312890",
+      "screenshots": [
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
+      ]
+    },
+    {
+      "name": "Provenance",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
+      "developerName": "Provenance-Emu",
+      "version": "alpha",
+      "versionDate": "2026-12-28T08:29:19Z",
+      "versionDescription": "## Alpha Build `d8e0c92`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`d8e0c92`](https://github.com/Provenance-Emu/Provenance/commit/d8e0c92f7dbe70891c9fd9292115b4d6818ccde4) |\n| **Built** | 2026-12-28 08:28 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52245918853) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nd8e0c92f7 [Agent] build(cores): update core engines (#4178)\ncc886ac37 [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\ndca0caa2e [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots (#4177)\n```\n\n### Merged PRs\n- #4176: [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD\n- #4177: [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots\n- #4178: [Agent] build(cores): update core engines\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.8 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.3 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
+      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `d8e0c92`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`d8e0c92`](https://github.com/Provenance-Emu/Provenance/commit/d8e0c92f7dbe70891c9fd9292115b4d6818ccde4) |\n| **Built** | 2026-12-28 08:28 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52245918853) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nd8e0c92f7 [Agent] build(cores): update core engines (#4178)\ncc886ac37 [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD (#4176)\ndca0caa2e [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots (#4177)\n```\n\n### Merged PRs\n- #4176: [Agent] build: drop MBProgressHUD for the shared themed PVProgressHUD\n- #4177: [Agent] build: align PVUI and PVLibraryServices for large ECS snapshots\n- #4178: [Agent] build(cores): update core engines\n\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.i\n…",
+      "category": "游戏",
+      "lock": "0",
+      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
+      "tintColor": "FF9500",
+      "size": "1239528761",
+      "screenshots": [
+        "https://provenance-emu.com/images/mockups/iphone-snes.png",
+        "https://provenance-emu.com/images/mockups/iphone-n64.png",
+        "https://provenance-emu.com/images/mockups/iphone-psx.png"
       ]
     },
     {
@@ -71,51 +158,6 @@
       ]
     },
     {
-      "name": "OpenUU",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
-      "developerName": "onekb",
-      "version": "0.13.1-exp.1",
-      "versionDate": "2026-12-28T04:49:05Z",
-      "versionDescription": "### English\n\n**Added mobile floating input box & decoupled virtual shortcut drawer ([#106](https://github.com/onekb/OpenUU/issues/106)), automatic keyboard popup when tapping remote text fields (`I`-beam cursor), and 5-minute background/screen-off keep-alive with in-place auto-reconnect across all platforms.**\n\n#### 1. Mobile Floating Input Box & Decoupled Virtual Shortcut Drawer ([#106](https://github.com/onekb/OpenUU/issues/106), Android & iOS)\n- **Decoupled IME Focus & Full-Size Video Canvas.** Uncoupled `DirectRemoteImeHost` / `DirectRemoteIMEHost` from the virtual shortcut key panel so collapsing or closing the shortcut drawer never drops system soft-keyboard focus. Opening the keyboard no longer vertically squashes the remote video canvas; instead, a smart canvas lift smoothly shifts the viewport upward only when the tapped focus point would be occluded by the keyboard while preserving exact touch hit-testing coordinates.\n- **Floating Input Capsule (`Box` ⇄ `Direct` One-Tap Switch).** Tapping **Keyboard** (or 3-finger tap) now opens the system keyboard with a sleek translucent **Floating Input Capsule** hovering directly above it (without auto-expanding the multi-row `F1–F12` panel):\n  - **Floating Box Mode (Default):** Visible native editable input box supporting multi-word Pinyin composition, continuous voice dictation sentence revision, and local cursor editing; tap **Send** (or the soft keyboard's Send/Return key) to commit text to the remote host. When the floating box is empty, pressing soft-keyboard Backspace (`⌫`) or Return (`⏎`) passes directly through to the remote host.\n  - **Direct Live Mode:** One-tap switch to real-time character/voice pass-through with live IME composition preview inside the capsule.\n  - **Secondary Floating Shortcut Drawer:** Tap the `⌨️` button on the floating capsule to independently expand or collapse `Esc / Tab / ⌘ / ⌃ / ⌥ / ⇧ / Arrows / F1–F12`.\n\n#### 2. Automatic Keyboard Popup on Remote Text Input Click (`I`-Beam Cursor)\n- **Post-Click Host Cursor Confirmation (macOS & Windows Hosts).** `InputInjector` on macOS and Windows now emits an authoritative cursor receipt on left `mouseUp` and re-samples at `+45 ms` and `+85–100 ms` before `SilentMode` restores the host pointer, reliably catching asynchronous `ibeam` cursor updates in Electron / Chromium apps (Antigravity, Cursor, VS Code, browsers) even in direct-touch modes without prior hover movement.\n- **Zero-False-Trigger Mobile Auto-Popup (Android & iOS).** Single-tapping a remote text input (`ibeam` / `text` cursor) automatically opens the Floating Input Capsule and system soft keyboard (while scrolling, dragging, pinching, and right-clicking never trigger it). Includes an **Auto-open keyboard on text fields** toggle (enabled by default) in the mobile Session Control menu and backward compatibility with older Hosts.\n\n#### 3. 5-Minute Background / Screen-Off Keep-Alive, Idle Auto-Suspend & In-Place Auto-Reconnect\n- **5-Minute Temporary Keep-Alive & Aut\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【今日更新 · 实用工具】开源小工具，详情看项目主页",
-      "localizedDescription": "【今日更新 · 实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.13.1-exp.1\n\n【最新版更新内容】\n### English\n\n**Added mobile floating input box & decoupled virtual shortcut drawer ([#106](https://github.com/onekb/OpenUU/issues/106)), automatic keyboard popup when tapping remote text fields (`I`-beam cursor), and 5-minute background/screen-off keep-alive with in-place auto-reconnect across all platforms.**\n\n#### 1. Mobile Floating Input Box & Decoupled Virtual Shortcut Drawer ([#106](https://github.com/onekb/OpenUU/issues/106), Android & iOS)\n- **Decoupled IME Focus & Full-Size Video Canvas.** Uncoupled `DirectRemoteImeHost` / `DirectRemoteIMEHost` from the virtual shortcut key panel so collapsing or closing the shortcut drawer never drops system soft-keyboard focus. Opening the keyboard no longer vertically squashes the remote video canvas; instead, a smart canvas lift smoothly shifts the viewport upward only when the tapped focus point would be occluded by the keyboard while preserving exact touch hit-testing coordinates.\n- **Floating Input Capsule (`Box` ⇄ `Direct` One-Tap Switch).** Tapping **Keyboard** (or 3-finger tap) now opens the system keyboard with a sleek translucent **Floating Input Capsule** hovering directly above it (without auto-expanding the multi-row `F1–F12` panel):\n  - **Floating Box Mode (Default):** Visible native editable input box supporting multi-word Pinyin composition, continuous voice dictation sentence revision, and local cursor editing; tap **Send** (or the soft keyboard's Send/Return key) to commit text to the remote host. When the floating\n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.13.1-exp.1/OpenUU-v0.13.1-exp.1-iOS-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "007AFF",
-      "size": "13307811",
-      "screenshots": [
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
-      ]
-    },
-    {
-      "name": "Provenance",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.provenance-emu-provenance",
-      "developerName": "Provenance-Emu",
-      "version": "alpha",
-      "versionDate": "2026-12-28T04:40:04Z",
-      "versionDescription": "## Alpha Build `c7fd52c`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`c7fd52c`](https://github.com/Provenance-Emu/Provenance/commit/c7fd52c4c309e7d2d023037f0554acc1d975d86b) |\n| **Built** | 2026-12-28 04:38 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52220431221) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nc7fd52c4c update changelog.md\nb74bb6584 udpate mds\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtensions build** for that reason; grab the full IPA above if you\nhave a paid developer account or want the extensions.\n\n> This release is automatically updated on every successful develop push.\n\n<details><summary><b>Embedded cores</b> (per-IPA sizes)</summary>\n\n\nCores found inside each built IPA, with their installed size. A core that failed to build usually still ships a framework, so a size far below its siblings is the signal to look for.\n\n## Provenance-iOS-NoExtensions.ipa\n\n| | |\n|---|---|\n| **App** | `Provenance-iOS.app` |\n| **Uncompressed size** | 1.9 GB |\n| **Native cores** | 20 |\n| **libretro cores** | 114 |\n| **Support frameworks** | 96 (107.8 MB) |\n\n### Native cores\n\n| Core | Size | Systems | Version |\n|---|---:|---|---|\n| Azahar | 36.0 MB | 3ds | 2126.1.2+provenance |\n| 4DO/FreeDO | 446.9 KB | 3DO | 0 |\n| Atari 800 | 591.4 KB | 5200, atari8bit | 7.2.1 98cc2dc7 |\n| Bliss | 351.2 KB | intellivision | 2.1.2 |\n| Bliss | 18.6 KB | intellivision | 2.1.2 |\n| CrabEMU | 285.3 KB | sms, sg1000, colecovision | 0.2.0 |\n| Dolphin | 799.1 KB | gamecube, wii | 14.3 |\n| FCEUX | 1.2 MB | nes, fds | 2.8.2 |\n| Gambatte | 1.7 KB | gb, gbc | 0.5.0-core.d11e2ff |\n| Genesis Plus GX | 3.0 MB | genesis, gamegear, mastersystem, sg1000, segacd | v1.7.4 |\n| Mednafen | 15.1 MB | saturn, psx, lynx, ngp, ngpc, pce, pcecd, pcfx, sgfx, vb, ws, wsc, nes, fds, snes, gb, gbc, gba | 1.32.1 |\n| PicoDrive | 1.3 MB | 32X | 2.04 |\n| PPSSPP | 21.5 MB | psp | v1.20.4 |\n| ProSystem | 262.1 KB | 7800 | 1.3 |\n| Snes9\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【今日更新 · 游戏】在 iPhone 上玩老游戏机的模拟器",
-      "localizedDescription": "【今日更新 · 游戏】游戏模拟器，可以在 iPhone 和 Apple TV 上玩以前的游戏机游戏，比如任天堂、世嘉、索尼等老主机的游戏。需要自己准备游戏文件。\n\n项目主页：https://github.com/Provenance-Emu/Provenance\n当前 Release：https://github.com/Provenance-Emu/Provenance/releases/tag/alpha\n\n【最新版更新内容】\n## Alpha Build `c7fd52c`\n\n**Automated alpha build from `develop` branch**\n\n| | |\n|---|---|\n| **Commit** | [`c7fd52c`](https://github.com/Provenance-Emu/Provenance/commit/c7fd52c4c309e7d2d023037f0554acc1d975d86b) |\n| **Built** | 2026-12-28 04:38 UTC |\n| **CI Run** | [View build log](https://github.com/Provenance-Emu/Provenance/actions/runs/52220431221) |\n| **Bundle ID** | `org.provenance-emu.provenance.alpha` |\n\n> **Note:** This alpha build uses a separate bundle ID so it can be installed alongside the stable release.\n\n### Commits since last alpha\n```\nc7fd52c4c update changelog.md\nb74bb6584 udpate mds\n```\n\n---\nThese builds are unsigned and intended for sideloading via AltStore/SideStore.\nInstall the **Provenance Alpha** app (separate from stable) by adding the\n[sideload feed](https://provenance-emu.com/apps.json) — or tap\n[Add to AltStore](https://provenance-emu.com/altstore) /\n[Add to SideStore](https://provenance-emu.com/sidestore) on your device to add it directly.\n\n### Which iOS IPA?\n\n| File | App IDs used | Trade-off |\n|---|---|---|\n| `Provenance-iOS-NoExtensions.ipa` | **1** | No widgets, Spotlight, QuickLook, stickers, or Files.app ROM provider. Import ROMs via the built-in web server. |\n| `Provenance-iOS.ipa` | **~9** | Everything included. |\n\nA free Apple ID can register only **10 App IDs per 7 days**, and every\nembedded extension consumes one — so the full build can use up almost\nyour entire weekly quota in a single install. **The sideload feed serves\nthe NoExtension\n…",
-      "category": "游戏",
-      "lock": "0",
-      "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/develop/PVUI/Sources/PVUIBase/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
-      "tintColor": "FF9500",
-      "size": "1239530858",
-      "screenshots": [
-        "https://provenance-emu.com/images/mockups/iphone-snes.png",
-        "https://provenance-emu.com/images/mockups/iphone-n64.png",
-        "https://provenance-emu.com/images/mockups/iphone-psx.png"
-      ]
-    },
-    {
       "name": "Hentai-Park",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.twobirdsfly-hentai-park",
@@ -139,27 +181,6 @@
       ]
     },
     {
-      "name": "MyDouyin",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.margbug01-mydouyin",
-      "developerName": "margbug01",
-      "version": "mobile-v0.4.20",
-      "versionDate": "2026-12-27T16:18:33Z",
-      "versionDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.20-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.20-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **自定义应用图标、按平台无痕与 WebDAV 自动同步（Android & iOS）** 设置页新增「应用图标」，支持在 10 个内置模式图标间自由切换（Android 通过 `activity-alias` 保留原桌面快捷方式并同步更换 TV 横幅，iOS 内置 9 套备用图标，#1650）。新增「按平台设置无痕模式」（Android 手机 / 平板 / TV 与 iOS 同步补齐，iOS 同步补齐无痕总开关，#1645）；双端支持坚果云 / WebDAV 自动双向同步，并接入 `MyWebDAV`、`MyAcFun`、Kick、SOOP 与插件文件夹浏览、多集批量下载及小红书三行标题（#1668 #1671 #1288）。\n- **抖音短视频交互与评论区全面升级（Android & iOS）** 同一视频评论区关闭再打开记忆列表与滚动位置（#1684）；竖屏打开评论时上方视频自动缩入 / 上推至可视区不再被遮挡（#1686）；评论顶栏新增可点击的「大家都在搜」（#1683）；设置新增「左滑进入作者主页」开关，关闭后画面中间左右滑直接拖进度条（#1689）。视频底部文案下新增「合集 · 名称 · 第 N 集」入口条支持选集连播（#1687）与官方「内容由 AI 生成」声明提示（#1685）；新增「过滤图文」（#1681）与「隐藏作者与标题」（保留右侧栏，#1673），推荐流弹幕默认贴屏顶并支持切回顶栏下方（#1639）。Android 手机新增左滑进入作者主页跟手推入动画（#1660），修复「我的」关注列表为空、作者页合集为空、本人主页缺失作品及卡片重复时长角标（#1658 #1655 #1657 #1664）；修复 iOS 伴侣同步误清本机抖音登录（感谢 @dowevip，#1629）。\n- **红果、番茄、YouTube、TikTok 与伴侣同步修复（Android & iOS）** 红果短剧修复全屏返回刷剧流回到当前集（#1654）、伴侣同步不再回灌已删记录并补齐手机端长按删除（#1679）、接入官方同 IP 关联与「出品方 / 看完」筛选（#1626 #1651），TV 端支持追剧更新提醒与自动连播未看集；番茄小说支持自定义书源，漫画支持章节离线下载（#1652）。YouTube 与 TikTok 支持标题 / 评论自动翻译（#1651）；YouTube 双语字幕优先匹配实际语音轨并按语言分行合并（#1669），同步受益于 SABR `poToken` 后台提前刷新（#1642）。\n- **Android 播放稳定性与界面修正** 修复网盘 MKV 等单文件片源遇瞬时 502 时因 PGS 字幕轨提前报错导致有缓冲仍中断（#1640）；修复 Android 伴侣页与诊断信息「上次同步」显示 UTC 慢 8 小时的问题（#1677）；同步对齐 Android 手机端顶栏、模式切换与短视频控件布局（#1632 #1644 #1646）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.20-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
-      "subtitle": "【实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、",
-      "localizedDescription": "【实用工具】开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client\n\n项目主页：https://github.com/margbug01/MyDouyin\n\n【最新版更新内容】\n> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.20-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.20-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **自定义应用图标、按平台无痕与 WebDAV 自动同步（Android & iOS）** 设置页新增「应用图标」，支持在 10 个内置模式图标间自由切换（Android 通过 `activity-alias` 保留原桌面快捷方式并同步更换 TV 横幅，iOS 内置 9 套备用图标，#1650）。新增「按平台设置无痕模式」（Android 手机 / 平板 / TV 与 iOS 同步补齐，iOS 同步补齐无痕总开关，#1645）；双端支持坚果云 / WebDAV 自动双向同步，并接入 `MyWebDAV`、`MyAcFun`、Kick、SOOP 与插件文件夹浏览、多集批量下载及小红书三行标题（#1668 #1671 #1288）。\n- **抖音短视频交互与评论区全面升级（Android & iOS）** 同一视频评论区关闭再打开记忆列表与滚动位置（#1684）；竖屏打开评论时上方视频自动缩入 / 上推至可视区不再被遮挡（#1686）；评论顶栏新增可点击的「大家都在搜」（#1683）；设置新增「左滑进入作者主页」开关，关闭后画面中间左右滑直接拖进度条（#1689）。视频底部文案下新增「合集 · 名称 · 第 N 集」入口条支持选集连播（#1687）与官方「内容由 AI 生成」声明提示（#1685）；新增「过滤图文」（#1681）与「隐藏作者与标题」（保留右侧栏，#1673），推荐流弹幕默认贴屏顶并支持切回顶栏下方（#1639）。Android 手机新增左滑进入作者主页跟手推入动画（#1660），修复「我的」关注列表为空、作者页合集为空、本人主页缺失作品及卡片重复时长角标（#1658 #1655 #1657 #1664）；修复 iOS 伴侣同步误清本机抖音登录（感谢 @dowevip，#1629）。\n- **红果、番茄、YouTube、TikTok 与伴侣同步修复（Android & iOS）** 红果短剧修复全屏返回刷剧流回到当前集（#1654）、伴侣同步不再回灌已删记录并补齐手机端长按删除（#1679）、接入官方同 IP 关联与「出品方 / 看完」筛选（#1626 #1651），TV 端支持追剧更新提醒与自动连播未看集；番茄小说支持自定义书源，漫画支持章节离线下载（#1652）。YouTube 与 TikTok 支持标题 / 评论自动翻译（#1651）；YouTube 双语字幕优先匹配实际语音轨并按语言分行合并（#1669），同步受益于 SABR `poToken` 后台提前刷新（#1642）。\n- **Android 播放稳定性与界面修正** 修复网盘 MKV 等单文件片源遇瞬时 502 时因 PG\n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.20/mydouyin-ios-0.4.20-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/130819525?v=4",
-      "tintColor": "3B82F6",
-      "size": "22596887",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/margbug01/MyDouyin"
-      ]
-    },
-    {
       "name": "HGhubX",
       "type": "1",
       "bundleIdentifier": "com.hghubx.app",
@@ -180,27 +201,6 @@
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/category.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HGhubX/images/import.webp"
-      ]
-    },
-    {
-      "name": "Gnoix",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.oilycn-gnoix",
-      "developerName": "oilycn",
-      "version": "1.3.41",
-      "versionDate": "2026-12-26T00:58:43Z",
-      "versionDescription": "• 适配 Apple 最新登录认证变动，修复登录报错 -20970 与 -29004 新设备身份拒签，增强端内 Anisette 瞬断重连\n• 重做 Apple ID 登录与双重认证界面：实时展示登录与身份匹配进度，登录中自动收起键盘\n• 新增单开模式内置真 JIT 支持，并优化宿主与插件首次切换流畅度\n• 优化双协议配对异常与 InvalidHostID 处理，减少无效重签并自动清理失效半边凭证\n• 精准对齐系统设置存储空间统计口径",
-      "subtitle": "【实用工具】全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器",
-      "localizedDescription": "【实用工具】全能型 iOS 生态聚合神器：流媒体点播 · 电视直播 · 小说阅读 · 端内无电脑自签 · 免名额应用容器\n\n项目主页：https://github.com/oilycn/Gnoix\n\n【最新版更新内容】\n• 适配 Apple 最新登录认证变动，修复登录报错 -20970 与 -29004 新设备身份拒签，增强端内 Anisette 瞬断重连\n• 重做 Apple ID 登录与双重认证界面：实时展示登录与身份匹配进度，登录中自动收起键盘\n• 新增单开模式内置真 JIT 支持，并优化宿主与插件首次切换流畅度\n• 优化双协议配对异常与 InvalidHostID 处理，减少无效重签并自动清理失效半边凭证\n• 精准对齐系统设置存储空间统计口径",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/oilycn/Gnoix/releases/download/v1.3.41/Gnoix_v1.3.41.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/47803745?v=4",
-      "tintColor": "3B82F6",
-      "size": "19166797",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/oilycn/Gnoix"
       ]
     },
     {
