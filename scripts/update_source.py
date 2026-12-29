@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Refresh apps.json from each project's latest GitHub Release (incl. prereleases).
 
-Metadata (icon, description, category, screenshots) is preserved from the
-existing apps.json; only version/date/downloadURL/size and news are updated.
+Metadata (icon, category, screenshots) is preserved from the existing
+apps.json; version/date/downloadURL/size update from releases, and each
+app subtitle syncs from the repo's current GitHub description.
 Membership is synced with the owner's GitHub stars: newly starred repos
 whose releases carry an IPA are added with placeholder metadata (avatar
 icon, repo description), and repos no longer starred are removed. Set
@@ -183,6 +184,12 @@ def main():
         if not full:
             continue
         apply_overrides(app, full)
+        try:
+            desc = (api(f"/repos/{full}").get("description") or "").strip()
+            if desc:
+                app["subtitle"] = desc[:60]
+        except Exception as e:
+            print(f"WARN {full} description: {e}", file=sys.stderr)
         try:
             releases = api(f"/repos/{full}/releases?per_page=10")
         except Exception as e:
