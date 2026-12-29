@@ -188,6 +188,12 @@ def main():
             desc = (api(f"/repos/{full}").get("description") or "").strip()
             if desc:
                 app["subtitle"] = desc[:60]
+                # Keep the long description head in sync too: replace the
+                # curated first paragraph, keep homepage/release markers.
+                ld = app.get("localizedDescription", "")
+                m = re.search(r"项目主页：https://github\.com/\S+", ld)
+                tail = ld[m.start():] if m else f"项目主页：https://github.com/{full}"
+                app["localizedDescription"] = desc + "\n\n" + tail
         except Exception as e:
             print(f"WARN {full} description: {e}", file=sys.stderr)
         try:
