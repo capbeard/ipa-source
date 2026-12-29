@@ -10,10 +10,17 @@
 
 自维护的 IPA 软件源：汇集 GitHub 星标项目中带 IPA 的官方 Release（当前 35 个），自动刷新版本，供 LCSign / AltStore / SideStore 等工具订阅、监控更新与下载签名。
 
-| 格式 | 订阅地址 | 适用工具 |
-| :--- | :--- | :--- |
-| LCSign（推荐） | `https://raw.githubusercontent.com/capbeard/ipa-source/main/lcsign.json` | LCSign |
-| AltSource | `https://raw.githubusercontent.com/capbeard/ipa-source/main/apps.json` | AltStore / SideStore |
+**LCSign 格式（推荐）**
+
+```text
+https://raw.githubusercontent.com/capbeard/ipa-source/main/lcsign.json
+```
+
+**AltSource 格式（AltStore / SideStore）**
+
+```text
+https://raw.githubusercontent.com/capbeard/ipa-source/main/apps.json
+```
 
 在签名工具的「软件源」里添加上面的地址即可。
 
@@ -30,10 +37,17 @@
 
 A self-maintained IPA source indexing official GitHub Release unsigned IPAs from starred open-source projects (currently 35 apps), auto-refreshed for LCSign / AltStore / SideStore subscription, update tracking, and sign-and-install.
 
-| Format | Source URL | Works with |
-| :--- | :--- | :--- |
-| LCSign (recommended) | `https://raw.githubusercontent.com/capbeard/ipa-source/main/lcsign.json` | LCSign |
-| AltSource | `https://raw.githubusercontent.com/capbeard/ipa-source/main/apps.json` | AltStore / SideStore |
+**LCSign format (recommended)**
+
+```text
+https://raw.githubusercontent.com/capbeard/ipa-source/main/lcsign.json
+```
+
+**AltSource format (AltStore / SideStore)**
+
+```text
+https://raw.githubusercontent.com/capbeard/ipa-source/main/apps.json
+```
 
 Add either URL under Sources in your signing tool.
 
