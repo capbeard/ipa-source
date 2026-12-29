@@ -1,5 +1,7 @@
 # capbeard IPA 源
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![GitHub stars](https://img.shields.io/github/stars/capbeard/ipa-source?style=flat)](https://github.com/capbeard/ipa-source/stargazers)
+
 自维护的 IPA 软件源：汇集 GitHub 星标项目中带 IPA 的官方 Release（当前 35 个），自动刷新版本，供 LCSign / AltStore / SideStore 等工具订阅、监控更新与下载签名。
 
 ## 订阅地址
