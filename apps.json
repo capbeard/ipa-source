@@ -638,14 +638,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.huami1314-facet",
       "developerName": "huami1314",
       "subtitle": "iOS Wallet card face, status bar & system customization util",
-      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)\n\n项目主页：https://github.com/huami1314/Facet\n\n【最新版更新内容】\nEnglish | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview.",
+      "localizedDescription": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)\n\n项目主页：https://github.com/huami1314/Facet\n\n【最新版更新内容】\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。",
       "versions": [
         {
-          "version": "0.4.5",
-          "date": "2026-12-29T18:09:42Z",
-          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.5/Facet_0.4.5.ipa",
-          "size": 4176267,
-          "localizedDescription": "English | [简体中文](https://github.com/huami1314/Facet/blob/v0.4.5/CHANGELOG_ZH-CN.md)\n\nSupports iOS/iPadOS 27.0–27.2.1.\n\n### Added\n\n- Lock Screen clock font: import any font to restyle the Lock Screen clock digits, with adjustable size and spacing and a live preview."
+          "version": "0.4.8",
+          "date": "2026-12-30T20:09:16Z",
+          "downloadURL": "https://github.com/huami1314/Facet/releases/download/v0.4.8/Facet_0.4.8.ipa",
+          "size": 4244344,
+          "localizedDescription": "Supports iOS/iPadOS 27.0–27.2.1.\n\n### Fixed\n\n- Fixed some symbols showing up blank after applying a font.\n\n---\n\n### 修复\n\n- 修复应用字体后部分符号显示为空白的问题。"
         }
       ],
       "iconURL": "https://avatars.githubusercontent.com/u/99124359?v=4",
@@ -792,14 +792,14 @@
       "bundleIdentifier": "com.capbeard.ipasource.soci-art-3ufpsync-ios",
       "developerName": "soci-art",
       "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环",
-      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.\n\n项目主页：https://github.com/soci-art/3uFPSync-iOS\n\n【最新版更新内容】\n简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build7.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build7-unsigned.ipa`，build 7）：\n`cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71`",
+      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.\n\n项目主页：https://github.com/soci-art/3uFPSync-iOS\n\n【最新版更新内容】\n简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build8.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build8-unsigned.ipa`，build 8）：\n`ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24`",
       "versions": [
         {
-          "version": "1.1.0-build7",
-          "date": "2026-12-30T12:30:32Z",
-          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build7/3uFPSync-iOS-1.1.0-build7-unsigned.ipa",
-          "size": 9893886,
-          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build7.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build7-unsigned.ipa`，build 7）：\n`cc6d747f14c9c632e9925f069a4f8a4acbd5b6de764c8b888732ab0b3d4f6b71`"
+          "version": "1.1.0-build8",
+          "date": "2026-12-30T15:48:09Z",
+          "downloadURL": "https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build8/3uFPSync-iOS-1.1.0-build8-unsigned.ipa",
+          "size": 9883945,
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build8.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build8-unsigned.ipa`，build 8）：\n`ccb62a90323de7495dbe83bbf8f9a35863953a4169bbe2488760d4d314e59c24`"
         }
       ],
       "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
