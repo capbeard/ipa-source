@@ -852,6 +852,29 @@
       "screenshots": [
         "https://opengraph.githubassets.com/1/SideStore/SideStore"
       ]
+    },
+    {
+      "name": "映匣 Yingxia",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "subtitle": "苹果全家桶原生 TVBox 播放器，免费开源",
+      "localizedDescription": "映匣是为 iPhone、iPad、Apple TV 和 Mac 打造的原生 TVBox 播放器：导入 TVBox JSON 订阅看直播与点播，跨片源一次搜索，支持 Python、JavaScript、JAR 爬虫源与网盘。免费开源（GPL-3.0），需 iOS 17 以上；IPA 由官方 CDN 发布，本源每小时自动跟官方版本。\n\n项目主页：https://github.com/jo32/tvbox-silicon",
+      "versions": [
+        {
+          "version": "1.8.72",
+          "buildVersion": "111",
+          "date": "2027-01-01T00:00:00Z",
+          "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
+          "size": 210733698,
+          "localizedDescription": "项目主页：https://github.com/jo32/tvbox-silicon"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/yingxia.png",
+      "category": "entertainment",
+      "tintColor": "#3B82F6",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/jo32/tvbox-silicon"
+      ]
     }
   ],
   "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/source-icon.png",
