@@ -27,7 +27,13 @@ SYNC_MEMBERSHIP = os.environ.get("IPA_SOURCE_SYNC", "1") != "0"
 # bundleIdentifier must be the real ID inside the IPA, name the display name.
 APP_OVERRIDES = {
     "capbeard/polaris": {"name": "Polaris", "bundleIdentifier": "app.polaris.ios", "iconURL": "https://polaris.finn199502.workers.dev/apple-touch-icon.png"},
+    "jo32/tvbox-silicon": {"name": "映匣 Yingxia", "bundleIdentifier": "com.jo32.yingxia.ios", "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/yingxia.png"},
 }
+
+# Curated apps whose IPA is not a GitHub Release asset (Yingxia ships its
+# IPA from its own CDN; GitHub releases only carry the CLI). These are
+# exempt from star-based removal and refreshed from the vendor feed.
+EXTERNAL_REPOS = {"jo32/tvbox-silicon"}
 
 
 def apply_overrides(app, full):
@@ -152,7 +158,7 @@ def sync_membership(src):
     kept = []
     for app in src["apps"]:
         full = repo_of(app)
-        if full and full not in starred_names:
+        if full and full not in starred_names and full not in EXTERNAL_REPOS:
             print(f"removed (no longer starred): {full}")
         else:
             kept.append(app)
@@ -172,6 +178,71 @@ def sync_membership(src):
             print(f"added (newly starred IPA repo): {full}")
 
 
+def refresh_yingxia(app):
+    """Update the Yingxia entry from the vendor release feed.
+
+    Returns a change note or None; raises on fetch/verify failure so the
+    caller keeps the existing entry untouched.
+    """
+    req = urllib.request.Request(
+        "https://yingxia.getmegaportal.com/releases.json",
+        headers={"User-Agent": "capbeard-ipa-source-updater"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        latest = json.load(r)["releases"][0]
+    version = latest["version"]
+    build = latest.get("build")
+    url = (
+        f"https://download.getmegaportal.com/yingxia/{version}"
+        f"/Yingxia-{version}-ios.ipa"
+    )
+    # Verify the IPA link and learn its size without downloading it.
+    probe = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "capbeard-ipa-source-updater",
+            "Range": "bytes=0-0",
+        },
+    )
+    with urllib.request.urlopen(probe, timeout=30) as r:
+        if r.status not in (200, 206):
+            raise RuntimeError(f"IPA probe HTTP {r.status}")
+        size = 0
+        cr = r.headers.get("Content-Range", "")
+        m = re.search(r"/(\d+)$", cr)
+        if m:
+            size = int(m.group(1))
+        elif r.headers.get("Content-Length"):
+            size = int(r.headers["Content-Length"])
+    date = latest.get("date") or ""
+    if len(date) == 10:
+        date += "T00:00:00Z"
+    notes = "\n".join(
+        f"- {f.get('title', {}).get('zh-Hans', '')}："
+        f"{f.get('detail', {}).get('zh-Hans', '')}"
+        for f in latest.get("features", [])
+        if f.get("title", {}).get("zh-Hans")
+    )
+    old = app["versions"][0]
+    new = {
+        "version": version,
+        "buildVersion": str(build) if build else "",
+        "date": date,
+        "downloadURL": url,
+        "size": size or old.get("size") or 0,
+        "localizedDescription": notes
+        or "项目主页：https://github.com/jo32/tvbox-silicon",
+    }
+    app["versions"] = [new]
+    desc = app.get("localizedDescription", "").split("\n\n【最新版更新内容】")[0]
+    if notes:
+        desc += f"\n\n【最新版更新内容】\n{notes[:1500]}"
+    app["localizedDescription"] = desc
+    if old.get("downloadURL") != url or old.get("version") != version:
+        return f"{app['name']} {old.get('version')} -> {version}"
+    return None
+
+
 def main():
     with open(APPS_JSON, encoding="utf-8") as f:
         src = json.load(f)
@@ -184,6 +255,14 @@ def main():
         if not full:
             continue
         apply_overrides(app, full)
+        if full in EXTERNAL_REPOS:
+            try:
+                note = refresh_yingxia(app)
+                if note:
+                    changed.append(note)
+            except Exception as e:
+                print(f"WARN {full} external refresh: {e}", file=sys.stderr)
+            continue
         try:
             desc = (api(f"/repos/{full}").get("description") or "").strip()
             if desc:
