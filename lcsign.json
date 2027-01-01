@@ -7,6 +7,49 @@
   "message": "由 capbeard 维护：汇集 GitHub 星标项目中带 IPA 的 Release，供 Getipa / LCSign 等工具订阅监控与下载签名。IPA 均来自各项目官方 Release，未签名，需自行签名安装。",
   "apps": [
     {
+      "name": "dsh-Go",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
+      "developerName": "ccch1mneyyy",
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T15:49:15Z",
+      "versionDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动补连。\n- **本机引擎** 修复长任务、安装和切回前台时引擎被重启的问题。iOS 会按可用内存放宽引擎的内存上限。\n- **蜂巢跨设备** 手机和电脑能更准确地认出同一台设备，也能发现电脑上已安装的 Agent。\n\niOS 和鸿蒙安装包未签名，需要自己签名后安装。Mac 版未经 Apple 公证，第一次打开请在「系统设置 › 隐私与安全性」里放行。\n\n### English\n\n- **New dialogs** Dialogs and notices are now frosted glass. They spring open from a smaller size and shrink away as they fade. On Android, the old black-framed prompts for keyboard diagnostics, updates, root access and phone control now share one rounded card.\n- **Easier to dismiss** Tap beside a dialog to cancel. If you have unsaved changes, the app asks first. On a computer, Esc closes the top dialog, then goes back one page at a time.\n- **Notices stay out of the way** Notices sit above the message box and microphone, disappear on their own, and close with a tap.\n- **Wide tables** Swiping a table or code block sideways no longer opens the sidebar. The first column is narrower, and the right edge fades when there is more to see.\n- **Shorter text** Explanations across the app are cut down to what matters. Warnings about deletion, costs, privacy and permissions remain. The update, diagnostics and feedback pages have a cleaner layout.\n- **File previews** Tap a file card in a chat to preview it. Files produced by Hive tasks open in a full page, with support for web pages, large files, and the text of Word and PowerPoint files.\n- **Connections** Fixed stale content after switching hosts or chats,\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 实用工具】dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen",
+      "localizedDescription": "【今日更新 · 实用工具】dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n\n【最新版更新内容】\n**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件\n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
+      "tintColor": "3B82F6",
+      "size": "173999024",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go"
+      ]
+    },
+    {
+      "name": "OpenUU",
+      "type": "1",
+      "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
+      "developerName": "onekb",
+      "version": "0.14.0-exp.3",
+      "versionDate": "2027-01-01T14:24:58Z",
+      "versionDescription": "### English\n\n**Beta update (`exp.3`) fixing two Windows keyboard typing regressions ([#109](https://github.com/onekb/OpenUU/issues/109)): restoring printable character & IME text commits on the Windows Controller (`ImeTextSink`), and fixing PIN / password typing on the Windows Host Lock Screen (`Winlogon` / `LogonUI.exe`) — alongside all `v0.14.0` Beta features (WeChat / remote-app file drag-out & live in-window drag follower, cloud direct-IP backup relays, native Remote File Manager folder drag-out/drop-in, key-hold auto-repeat, and `A → B → A` clipboard sync).**\n\n> **Important:** Please update **both the Controller and the Host** to `v0.14.0-exp.3` when controlling Windows devices so both the Controller-side `ImeTextSink` commit fix and Host-side `Winlogon` lock-screen hardware key injection take effect.\n\n#### What's New & Fixed in `v0.14.0-exp.3`\n- **Restore Printable Character & IME Typing on Windows Controller ([#109](https://github.com/onekb/OpenUU/issues/109), `ProxyWindow`).** Fixed a `v0.13.0` regression where `ImeTextSink` (WPF `TextBox`) set `_isImeComposing = true` on `PreviewTextInputStart` even for direct English/number/punctuation keystrokes while marking `TextInputEvent` `Handled = true`, blocking both `OnSurfaceTextInput` and `OnImeTextSinkTextChanged` from emitting `text_commit`. `InteractiveSurface` now subscribes to `TextInputEvent` with `handledEventsToo: true`, advances `_imeSinkCommittedLen` in lockstep to prevent double commits with `TextChanged`, and safely clears `_isImeComposing` via generation-checked deferred checks when IME composition is canceled (`Esc` / `Backspace`) while preserving `Win+H` / TSF voice dictation.\n- **Fix PIN & Password Typing on Windows Lock Screen (`Winlogon` / `LogonUI.exe`) ([#109](https://github.com/onekb/OpenUU/issues/109), `InputInjector`, `Win32Interop`).** Windows Lock Screen credential inputs (`WinSta0\\Winlogon`) ignore `KEYEVENTF_UNICODE` (`VK_PACKET`). When the Windows Host input worker is attached to a non-`Default` secure desktop (`Winlogon`), `text_commit` now translates printable characters to hardware virtual-key + scan-code strokes via `GetKeyboardLayout` + `VkKeyScanExW` / `VkKeyScanW` (with a full US-QWERTY ASCII fallback table and automatic `CapsLock` case compensation for letters), keeping `KEYEVENTF_UNICODE` on the `Default` desktop and adding redacted `[INPUT]` character-count diagnostics (never logging plaintext credentials).\n- **Windows E2E Real `ImeTextSink` Coverage (`App.xaml.cs`, `ProxyWindow`).** Updated `--e2e-autotest` to drive real WPF `TextComposition` lifecycles through `ImeTextSink` rather than bypassing UI input via FFI.\n\n#### `v0.14.0` Beta Feature Highlights (Carried Forward from `exp.1`–`exp.2`)\n- **WeChat / Remote-App File Drag-Out & Live In-Window Visual Follower (`exp.2`).** Instant `.drag` pasteboard probing on drag start across Single-Window and Full-Desktop modes, sub-pixel `< 0.5pt` drag remainder preservation, `file:///.file/id=...` reference resolut\n…（更新内容较长，完整版见 Release 页面）",
+      "subtitle": "【今日更新 · 实用工具】开源小工具，详情看项目主页",
+      "localizedDescription": "【今日更新 · 实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.14.0-exp.3\n\n【最新版更新内容】\n### English\n\n**Beta update (`exp.3`) fixing two Windows keyboard typing regressions ([#109](https://github.com/onekb/OpenUU/issues/109)): restoring printable character & IME text commits on the Windows Controller (`ImeTextSink`), and fixing PIN / password typing on the Windows Host Lock Screen (`Winlogon` / `LogonUI.exe`) — alongside all `v0.14.0` Beta features (WeChat / remote-app file drag-out & live in-window drag follower, cloud direct-IP backup relays, native Remote File Manager folder drag-out/drop-in, key-hold auto-repeat, and `A → B → A` clipboard sync).**\n\n> **Important:** Please update **both the Controller and the Host** to `v0.14.0-exp.3` when controlling Windows devices so both the Controller-side `ImeTextSink` commit fix and Host-side `Winlogon` lock-screen hardware key injection take effect.\n\n#### What's New & Fixed in `v0.14.0-exp.3`\n- **Restore Printable Character & IME Typing on Windows Controller ([#109](https://github.com/onekb/OpenUU/issues/109), `ProxyWindow`).** Fixed a `v0.13.0` regression where `ImeTextSink` (WPF `TextBox`) set `_isImeComposing = true` on `PreviewTextInputStart` even for direct English/number/punctuation keystrokes while marking `TextInputEvent` `Handled = true`, blocking both `OnSurfaceTextInput` and `OnImeTextSinkTextChanged` from emitting `text_commit`. `InteractiveSurface` now subscribes to `TextInputEvent` with `handledEventsToo: true`, advances `_imeSinkCommittedLen` in lockstep to prevent double commits with `TextChanged`, and \n…",
+      "category": "实用工具",
+      "lock": "0",
+      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.14.0-exp.3/OpenUU-v0.14.0-exp.3-iOS-unsigned.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "007AFF",
+      "size": "13393839",
+      "screenshots": [
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
+      ]
+    },
+    {
       "name": "随身听书",
       "type": "1",
       "bundleIdentifier": "com.capbeard.ipasource.whykang-ssts-android",
@@ -48,6 +91,27 @@
       "size": "2097589",
       "screenshots": [
         "https://opengraph.githubassets.com/1/capbeard/polaris"
+      ]
+    },
+    {
+      "name": "映匣 Yingxia",
+      "type": "1",
+      "bundleIdentifier": "com.jo32.yingxia.ios",
+      "developerName": "jo32",
+      "version": "1.8.72",
+      "versionDate": "2027-01-01T00:00:00Z",
+      "versionDescription": "- 3D 音乐和书架：布局现在还能重画音乐页、书架，专辑、艺人、小说和漫画的详情页，以及音乐播放器。示例里有唱机、唱片，还有可以翻开的书。在“点播源 › 布局”里选“新建项目”即可试用。以前建过示例的，需要重新建一个才能看到新页面。\n- 继续观看更清爽：可以把影片从“继续观看”中移除，而不会丢失进度：它仍在播放历史里，再次播放就会回来。“现在观看”里的漫画和小说会从上次的位置打开。\n- 字幕放进黑边：影片上下有黑边时，在字幕设置里打开“使用黑边”，字幕就能放到画面外。默认关闭。弹幕现在可以统一显示为简体或繁体中文。\n- 播放器更顺手：拖动进度条时，时间会在手指上方放大显示。全屏播放时，从左边缘向右滑即可退出。选集很多时可以展开成网格，也可以打开“循环播放”重复播放。\n- Apple TV 更好用：一个源的线路全部失效时，可以换到有同一集的其他源（默认关闭，在播放设置里打开）。在源内搜索有了清晰的独立界面，选“完成”就会开始搜索。字幕集中在一个菜单里，主屏幕顶部最新的影片也会显示海报。\n- 直播换台更直接：播放器里的频道列表现在显示你打开直播间时所在的分类；从收藏或最近打开时，只显示这两项。分类可以竖着排列。自动播放上次的频道时，打开“不等待播放列表”就不必等列表加载完。\n- 音乐更多玩法：可以为正在播放的歌曲导入 LRC 或 TTML 歌词文件。MV 可以连续播放，并能切换上一首和下一首。专辑搜索结果可以按年份排序。\n- 漫画、小说与听书：拖动漫画进度条时可以先预览那一页，还能一次缓存多部漫画的全部章节。朗读可以在读完指定章数后停止。听书页的搜索现在也会搜索你的听书源。\n- Mac 触摸与拖动：使用触摸屏时，可以滑动“现在观看”和“发现”的大图，轻点视频会显示控制按钮。拖动进度条会从按下的位置开始。侧边栏里的“设置”会在下方展开各个分类。\n- 修复与数据保护：修复了自动播放下一集时只有声音没有画面，以及“现在观看”打开时偏移的问题。列表损坏时会单独留存，不会被当成空列表而从其他设备上删除。日志和备份里会隐去更多隐私信息。",
+      "subtitle": "【今日更新 · 影音娱乐】苹果全家桶原生 TVBox 播放器，免费开源",
+      "localizedDescription": "【今日更新 · 影音娱乐】映匣是为 iPhone、iPad、Apple TV 和 Mac 打造的原生 TVBox 播放器：导入 TVBox JSON 订阅看直播与点播，跨片源一次搜索，支持 Python、JavaScript、JAR 爬虫源与网盘。免费开源（GPL-3.0），需 iOS 17 以上；IPA 由官方 CDN 发布，本源每小时自动跟官方版本。\n\n项目主页：https://github.com/jo32/tvbox-silicon\n\n【最新版更新内容】\n- 3D 音乐和书架：布局现在还能重画音乐页、书架，专辑、艺人、小说和漫画的详情页，以及音乐播放器。示例里有唱机、唱片，还有可以翻开的书。在“点播源 › 布局”里选“新建项目”即可试用。以前建过示例的，需要重新建一个才能看到新页面。\n- 继续观看更清爽：可以把影片从“继续观看”中移除，而不会丢失进度：它仍在播放历史里，再次播放就会回来。“现在观看”里的漫画和小说会从上次的位置打开。\n- 字幕放进黑边：影片上下有黑边时，在字幕设置里打开“使用黑边”，字幕就能放到画面外。默认关闭。弹幕现在可以统一显示为简体或繁体中文。\n- 播放器更顺手：拖动进度条时，时间会在手指上方放大显示。全屏播放时，从左边缘向右滑即可退出。选集很多时可以展开成网格，也可以打开“循环播放”重复播放。\n- Apple TV 更好用：一个源的线路全部失效时，可以换到有同一集的其他源（默认关闭，在播放设置里打开）。在源内搜索有了清晰的独立界面，选“完成”就会开始搜索。字幕集中在一个菜单里，主屏幕顶部最新的影片也会显示海报。\n- 直播换台更直接：播放器里的频道列表现在显示你打开直播间时所在的分类；从收藏或最近打开时，只显示这两项。分类可以竖着排列。自动播放上次的频道时，打开“不等待播放列表”就不必等列表加载完。\n- 音乐更多玩法：可以为正在播放的歌曲导入 LRC 或 TTML 歌词文件。MV 可以连续播放，并能切换上一首和下一首。专辑搜索结果可以按年份排序。\n- 漫画、小说与听书：拖动漫画进度条时可以先预览那一页，还能一次缓存多部漫画的全部章节。朗读可以在读完指定章数后停止。听书页的搜索现在也会搜索你的听书源。\n- Mac 触摸与拖动：使用触摸屏时，可以滑动“现在观看”和“发现”的大图，轻点视频会显示控制按钮。拖动进度条会从按下的位置开始。侧边栏里的“设置”会在下方展开各个分类。\n- 修复与数据保护：修复了自动播放下一集时只有声音没有画面，以及“现在观看”打开时偏移的问题。列表损坏时会单独留存，不会被当成空列表而从其他设备上删除。日志和备份里会隐去更多隐私信息。",
+      "category": "影音娱乐",
+      "lock": "0",
+      "downloadURL": "https://download.getmegaportal.com/yingxia/1.8.72/Yingxia-1.8.72-ios.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://raw.githubusercontent.com/capbeard/ipa-source/main/icons/yingxia.png",
+      "tintColor": "3B82F6",
+      "size": "210733698",
+      "screenshots": [
+        "https://opengraph.githubassets.com/1/jo32/tvbox-silicon"
       ]
     },
     {
@@ -157,28 +221,6 @@
       "size": "4251661",
       "screenshots": [
         "https://opengraph.githubassets.com/1/huami1314/Facet"
-      ]
-    },
-    {
-      "name": "OpenUU",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.onekb-openuu",
-      "developerName": "onekb",
-      "version": "0.14.0-exp.2",
-      "versionDate": "2026-12-31T06:29:44Z",
-      "versionDescription": "### English\n\n**Beta update (`exp.2`) restoring instant WeChat / remote-app file drag-out detection (including Full Desktop mode), adding a live in-window visual drag follower (\"follows cursor\") before border handoff, and fixing 120Hz sub-pixel drag delta truncation & `file:///.file/id=...` file-reference URL extraction — alongside all `v0.14.0` Beta features (cloud direct-IP backup relays, native Remote File Manager folder drag-out/drop-in, key-hold auto-repeat, and `A → B → A` clipboard sync).**\n\n> **Important:** Please update **both the Controller and the Host** to `v0.14.0-exp.2` so the Host-side `.drag` pasteboard & sub-pixel drag fixes and Client-side visual drag follower work together seamlessly.\n\n#### What's New & Fixed in `v0.14.0-exp.2`\n- **Instant Drag-Out Pasteboard Probing & Full-Desktop Support (macOS Host, `InputInjector`).** Removed the outer-`56pt` edge gate and one-shot probe latch introduced in `exp.1` that caused WeChat file/image drag-outs to miss `.drag` detection or arrive after the cursor had already exited the proxy window; `.drag` probing now begins immediately on left-button drag (with re-armable `[35, 90, 180, 320] ms` polling waves) in both Single-Window Coherence and Full-Desktop modes.\n- **Live In-Window File Drag Follower & Seamless Border Handoff (macOS & Windows Clients, `ProxyWindowController`, `ProxyWindow`).** Added a click-through floating file-icon + filename drag badge (`InWindowDragPreviewView` + `dragCopy` cursor) that smoothly tracks the cursor inside single-window streams (where macOS `ScreenCaptureKit` omits system-level `CoreDrag` overlays) without hijacking internal drags (e.g., forwarding between WeChat conversations), handing off cleanly to native Finder / Explorer drag-and-drop at the window border.\n- **Sub-Pixel Drag Delta Preservation & File-Reference URL Resolution (`InputInjector`).** Preserved fractional `< 0.5pt` drag remainders across 120Hz trackpad / scaled-window ticks so `mouseEventDeltaX/Y` never rounds to `0` on slow drags, resolved macOS `file:///.file/id=...` reference URLs on `.drag`, and enabled `0`-byte empty file drag-out.\n\n#### `v0.14.0` Beta Feature Highlights (Carried Forward from `exp.1`)\n- **Cloud-Dispatched Direct-IP Backup Relays & Daily Side-by-Side Diff Prompt.** Multi-node backup relays supporting bare `IP` / `IP:port` endpoints, widened inline `[ Endpoint / Bare IP ]  [ Per-Node Auth Token ]` dual-box inputs across all platforms, first-launch silent auto-claim from `/v1/relay-pool`, and a custom side-by-side comparison dialog (**Apply Changes / Cancel / Don't Remind Again**) on 24-hour checks.\n- **Native Folder Drag-Out / Drop-In in Remote File Manager & Video-Aware Pacing.** Drag entire remote folders or files directly to macOS Finder / Desktop via `NSFilePromiseProvider` (or drop local folders into remote directories), paired with video-aware background upload pacing (`~3 Mbps` Relay, `24 Mbps` WAN Direct).\n- **macOS Mouse Release Recovery, Double-Click Coalescing, Th\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【实用工具】开源小工具，详情看项目主页",
-      "localizedDescription": "【实用工具】一个开源项目，具体功能请点下面链接到项目主页查看。\n\n项目主页：https://github.com/onekb/OpenUU\n当前 Release：https://github.com/onekb/OpenUU/releases/tag/v0.14.0-exp.2\n\n【最新版更新内容】\n### English\n\n**Beta update (`exp.2`) restoring instant WeChat / remote-app file drag-out detection (including Full Desktop mode), adding a live in-window visual drag follower (\"follows cursor\") before border handoff, and fixing 120Hz sub-pixel drag delta truncation & `file:///.file/id=...` file-reference URL extraction — alongside all `v0.14.0` Beta features (cloud direct-IP backup relays, native Remote File Manager folder drag-out/drop-in, key-hold auto-repeat, and `A → B → A` clipboard sync).**\n\n> **Important:** Please update **both the Controller and the Host** to `v0.14.0-exp.2` so the Host-side `.drag` pasteboard & sub-pixel drag fixes and Client-side visual drag follower work together seamlessly.\n\n#### What's New & Fixed in `v0.14.0-exp.2`\n- **Instant Drag-Out Pasteboard Probing & Full-Desktop Support (macOS Host, `InputInjector`).** Removed the outer-`56pt` edge gate and one-shot probe latch introduced in `exp.1` that caused WeChat file/image drag-outs to miss `.drag` detection or arrive after the cursor had already exited the proxy window; `.drag` probing now begins immediately on left-button drag (with re-armable `[35, 90, 180, 320] ms` polling waves) in both Single-Window Coherence and Full-Desktop modes.\n- **Live In-Window File Drag Follower & Seamless Border Handoff (macOS & Windows Clients, `ProxyWindowController`, `ProxyWindow`).** Added a click-through floating file-icon + filename drag badge (`InWindowDragPreviewView` + `dragCopy` cursor) that smoothly tracks \n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/onekb/OpenUU/releases/download/v0.14.0-exp.2/OpenUU-v0.14.0-exp.2-iOS-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
-      "tintColor": "007AFF",
-      "size": "13393840",
-      "screenshots": [
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-zh.png",
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-zh.png"
       ]
     },
     {
@@ -408,27 +450,6 @@
       ]
     },
     {
-      "name": "Getipa",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.sngxpro3-getipa",
-      "developerName": "sngxpro3",
-      "version": "1.5.9",
-      "versionDate": "2026-12-24T14:54:28Z",
-      "versionDescription": "Getipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-      "subtitle": "【实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign ",
-      "localizedDescription": "【实用工具】Getipa — iOS IPA 商店客户端：浏览 GitHub Release 中的 IPA，一键转入 LCSign 签名安装，监控版本更新。开发者：公众号少年歌行pro\n\n项目主页：https://github.com/sngxpro3/Getipa\n\n【最新版更新内容】\nGetipa v1.5.9 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.9/Getipa-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://raw.githubusercontent.com/sngxpro3/Getipa/main/Getipa/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "tintColor": "3B82F6",
-      "size": "3355627",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/sngxpro3/Getipa"
-      ]
-    },
-    {
       "name": "GestaltX",
       "type": "1",
       "bundleIdentifier": "com.huami.gestultx",
@@ -447,27 +468,6 @@
       "size": "7142403",
       "screenshots": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/images/home.webp"
-      ]
-    },
-    {
-      "name": "dsh-Go",
-      "type": "1",
-      "bundleIdentifier": "com.capbeard.ipasource.ccch1mneyyy-dsh-go",
-      "developerName": "ccch1mneyyy",
-      "version": "2.3.0",
-      "versionDate": "2026-12-22T17:28:23Z",
-      "versionDescription": "**手机与平板安装：**\r\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\r\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\r\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\r\n\r\n**桌面端安装（Windows / macOS / Linux 三端齐发）：**\r\n- Windows x64 一键安装包（推荐，支持自动更新）：[`dsh-go-windows-x64-2.3.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0-setup.exe)（72.0 MiB）· 便携版：[`dsh-go-windows-x64-2.3.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0.zip)（103.6 MiB）\r\n- macOS（macOS 13+，支持应用内 `.dmg` 更新）：Apple 芯片 [`dsh-go-macos-arm64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-arm64-2.3.0.dmg)（97.1 MiB）· Intel [`dsh-go-macos-x64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-x64-2.3.0.dmg)（102.9 MiB）\r\n- Linux x64（Ubuntu 22.04+）：[`dsh-go-linux-x64-2.3.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.AppImage)（98.4 MiB）· 压缩包 [`dsh-go-linux-x64-2.3.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.tar.gz)（107.3 MiB）\r\n\r\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\r\n\r\n---\r\n\r\n**Mobile & Tablet:**\r\n- Android (recommended): [`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk) (279.3 MiB)\r\n- iOS unsigned IPA (sideload): [`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa) (164.0 MiB)\r\n- HarmonyOS unsigned HAP (sideload): [`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap) (159.8 MiB)\r\n\r\n**Desktop Trio (Windows / macOS / Linux):**\r\n- Windows x64 one-click installer (recommended, auto-updates): [`dsh-go-windows-x64-2.3.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0-setup.exe) (72.0 MiB) · portable zip: [`dsh-go-windows-x64-2.3.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0.zip) (103.6 MiB)\r\n- macOS (macOS 13+, in-app `.dmg` updates): Apple Silicon [`dsh-go-macos-arm64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-arm64-2.3.0.dmg) (97.1 MiB) · Intel [`dsh-go-macos-x64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-x64-2.3.0.dmg) (102.9 MiB)\r\n- Linux x64 (Ubuntu 22.04+): [`dsh-go-linux-x64-2.3.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2\n…（更新内容较长，完整版见 Release 页面）",
-      "subtitle": "【实用工具】dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen",
-      "localizedDescription": "【实用工具】dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n项目主页：https://github.com/ccch1mneyyy/dsh-Go\n\n【最新版更新内容】\n**手机与平板安装：**\r\n- Android（推荐）：[`dsh-go-2.3.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-arm64.apk)（279.3 MiB）\r\n- iOS 未签名包（自签安装）：[`dsh-go-2.3.0-ios-unsigned.ipa`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa)（164.0 MiB）\r\n- 鸿蒙 HarmonyOS 未签名包（自签安装）：[`dsh-go-2.3.0-ohos-unsigned.hap`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-2.3.0-ohos-unsigned.hap)（159.8 MiB）\r\n\r\n**桌面端安装（Windows / macOS / Linux 三端齐发）：**\r\n- Windows x64 一键安装包（推荐，支持自动更新）：[`dsh-go-windows-x64-2.3.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0-setup.exe)（72.0 MiB）· 便携版：[`dsh-go-windows-x64-2.3.0.zip`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-windows-x64-2.3.0.zip)（103.6 MiB）\r\n- macOS（macOS 13+，支持应用内 `.dmg` 更新）：Apple 芯片 [`dsh-go-macos-arm64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-arm64-2.3.0.dmg)（97.1 MiB）· Intel [`dsh-go-macos-x64-2.3.0.dmg`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-macos-x64-2.3.0.dmg)（102.9 MiB）\r\n- Linux x64（Ubuntu 22.04+）：[`dsh-go-linux-x64-2.3.0.AppImage`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.AppImage)（98.4 MiB）· 压缩包 [`dsh-go-linux-x64-2.3.0.tar.gz`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.3.0/dsh-go-linux-x64-2.3.0.tar.gz)（107.3 MiB）\r\n\r\n`update.json` 和 `S\n…",
-      "category": "实用工具",
-      "lock": "0",
-      "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-      "isLanZouCloud": "0",
-      "iconURL": "https://avatars.githubusercontent.com/u/268149062?v=4",
-      "tintColor": "3B82F6",
-      "size": "171934776",
-      "screenshots": [
-        "https://opengraph.githubassets.com/1/ccch1mneyyy/dsh-Go"
       ]
     },
     {
